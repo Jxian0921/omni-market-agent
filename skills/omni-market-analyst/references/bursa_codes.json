@@ -1,0 +1,6884 @@
+{
+  "CAPITALA": {
+    "code": "5099",
+    "short_name": "CAPITALA",
+    "full_name": "CAPITAL A BERHAD",
+    "shariah": true
+  },
+  "DYNAFNT": {
+    "code": "03046",
+    "short_name": "DYNAFNT",
+    "full_name": "DYNAFRONT HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "ZELAN": {
+    "code": "2283",
+    "short_name": "ZELAN",
+    "full_name": "ZELAN BHD",
+    "shariah": true
+  },
+  "KHEESAN": {
+    "code": "6203",
+    "short_name": "KHEESAN",
+    "full_name": "KHEE SAN BERHAD",
+    "shariah": false
+  },
+  "HENGYUAN": {
+    "code": "4324",
+    "short_name": "HENGYUAN",
+    "full_name": "HENGYUAN REFINING COMPANY BERHAD",
+    "shariah": true
+  },
+  "HEIM": {
+    "code": "3255",
+    "short_name": "HEIM",
+    "full_name": "HEINEKEN MALAYSIA BERHAD",
+    "shariah": false
+  },
+  "CARLSBG": {
+    "code": "2836",
+    "short_name": "CARLSBG",
+    "full_name": "CARLSBERG BREWERY MALAYSIA BHD",
+    "shariah": false
+  },
+  "NESTLE": {
+    "code": "4707",
+    "short_name": "NESTLE",
+    "full_name": "NESTLE (MALAYSIA) BERHAD",
+    "shariah": true
+  },
+  "IDBTECH": {
+    "code": "03030",
+    "short_name": "IDBTECH",
+    "full_name": "IDB TECHNOLOGIES BERHAD",
+    "shariah": false
+  },
+  "TPTEC": {
+    "code": "03061",
+    "short_name": "TPTEC",
+    "full_name": "TP TEC HOLDING BERHAD",
+    "shariah": true
+  },
+  "SUNCON": {
+    "code": "5263",
+    "short_name": "SUNCON",
+    "full_name": "SUNWAY CONSTRUCTION GROUP BERHAD",
+    "shariah": true
+  },
+  "CLOUD": {
+    "code": "03001",
+    "short_name": "CLOUD",
+    "full_name": "CLOUDARON GROUP BERHAD",
+    "shariah": false
+  },
+  "TXCD": {
+    "code": "7145",
+    "short_name": "TXCD",
+    "full_name": "TXCD BERHAD",
+    "shariah": true
+  },
+  "VSTECS": {
+    "code": "5162",
+    "short_name": "VSTECS",
+    "full_name": "VSTECS BERHAD",
+    "shariah": true
+  },
+  "UCHITEC": {
+    "code": "7100",
+    "short_name": "UCHITEC",
+    "full_name": "UCHI TECHNOLOGIES BERHAD",
+    "shariah": true
+  },
+  "JASKITA": {
+    "code": "8648",
+    "short_name": "JASKITA",
+    "full_name": "JASA KITA BERHAD",
+    "shariah": false
+  },
+  "ALAM": {
+    "code": "5115",
+    "short_name": "ALAM",
+    "full_name": "ALAM MARITIM RESOURCES BHD",
+    "shariah": true
+  },
+  "SUNWAY": {
+    "code": "5211",
+    "short_name": "SUNWAY",
+    "full_name": "SUNWAY BERHAD",
+    "shariah": true
+  },
+  "OLYMPIA": {
+    "code": "3018",
+    "short_name": "OLYMPIA",
+    "full_name": "OLYMPIA INDUSTRIES BERHAD",
+    "shariah": false
+  },
+  "DYNAMIC": {
+    "code": "03058",
+    "short_name": "DYNAMIC",
+    "full_name": "TOTAL DYNAMIC HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "BNASTRA": {
+    "code": "7195",
+    "short_name": "BNASTRA",
+    "full_name": "BINASTRA CORPORATION BERHAD",
+    "shariah": true
+  },
+  "PRKCORP": {
+    "code": "8346",
+    "short_name": "PRKCORP",
+    "full_name": "PERAK CORPORATION BERHAD",
+    "shariah": true
+  },
+  "MMIS": {
+    "code": "03027",
+    "short_name": "MMIS",
+    "full_name": "MMIS BERHAD",
+    "shariah": true
+  },
+  "AUTORIS": {
+    "code": "03059",
+    "short_name": "AUTORIS",
+    "full_name": "AUTORIS GROUP HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "HUMEIND": {
+    "code": "5000",
+    "short_name": "HUMEIND",
+    "full_name": "HUME CEMENT INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "SCICOM": {
+    "code": "0099",
+    "short_name": "SCICOM",
+    "full_name": "SCICOM (MSC) BHD",
+    "shariah": false
+  },
+  "MRDIY": {
+    "code": "5296",
+    "short_name": "MRDIY",
+    "full_name": "MR D.I.Y. GROUP (M) BERHAD",
+    "shariah": true
+  },
+  "BURSA": {
+    "code": "1818",
+    "short_name": "BURSA",
+    "full_name": "BURSA MALAYSIA BERHAD",
+    "shariah": true
+  },
+  "MYAXIS": {
+    "code": "03064",
+    "short_name": "MYAXIS",
+    "full_name": "MYAXIS GROUP BERHAD",
+    "shariah": true
+  },
+  "KEEMING": {
+    "code": "0392",
+    "short_name": "KEEMING",
+    "full_name": "KEE MING GROUP BERHAD",
+    "shariah": true
+  },
+  "99SMART": {
+    "code": "5326",
+    "short_name": "99SMART",
+    "full_name": "99 SPEED MART RETAIL HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "SSB8": {
+    "code": "0045",
+    "short_name": "SSB8",
+    "full_name": "SOUTHERN SCORE BUILDERS BERHAD",
+    "shariah": true
+  },
+  "EXSIMHB": {
+    "code": "1287",
+    "short_name": "EXSIMHB",
+    "full_name": "EXSIM HOSPITALITY BERHAD",
+    "shariah": true
+  },
+  "ENRA": {
+    "code": "8613",
+    "short_name": "ENRA",
+    "full_name": "ENRA GROUP BERHAD",
+    "shariah": true
+  },
+  "CBHB": {
+    "code": "0339",
+    "short_name": "CBHB",
+    "full_name": "CBH ENGINEERING HOLDING BERHAD",
+    "shariah": false
+  },
+  "MILOLO": {
+    "code": "03072",
+    "short_name": "MILOLO",
+    "full_name": "MILOLO BERHAD",
+    "shariah": true
+  },
+  "IAB": {
+    "code": "0376",
+    "short_name": "IAB",
+    "full_name": "INSIGHTS ANALYTICS BERHAD",
+    "shariah": true
+  },
+  "BAT": {
+    "code": "4162",
+    "short_name": "BAT",
+    "full_name": "BRITISH AMERICAN TOBACCO (MALAYSIA) BERHAD",
+    "shariah": false
+  },
+  "SLIC": {
+    "code": "03008",
+    "short_name": "SLIC",
+    "full_name": "SL INNOVATION CAPITAL BERHAD",
+    "shariah": true
+  },
+  "WPRTS": {
+    "code": "5246",
+    "short_name": "WPRTS",
+    "full_name": "WESTPORTS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MNHLDG": {
+    "code": "0245",
+    "short_name": "MNHLDG",
+    "full_name": "MN HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "UTDPLT": {
+    "code": "2089",
+    "short_name": "UTDPLT",
+    "full_name": "UNITED PLANTATIONS BERHAD",
+    "shariah": true
+  },
+  "MPSOL": {
+    "code": "03019",
+    "short_name": "MPSOL",
+    "full_name": "MATRIX PARKING SOLUTION HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "PWRWELL": {
+    "code": "0217",
+    "short_name": "PWRWELL",
+    "full_name": "POWERWELL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ECOGRP": {
+    "code": "0472",
+    "short_name": "ECOGRP",
+    "full_name": "EGH INTERNATIONAL BERHAD",
+    "shariah": false
+  },
+  "ALPHA": {
+    "code": "0303",
+    "short_name": "ALPHA",
+    "full_name": "ALPHA IVF GROUP BERHAD",
+    "shariah": true
+  },
+  "HUPSENG": {
+    "code": "5024",
+    "short_name": "HUPSENG",
+    "full_name": "HUP SENG INDUSTRIES BHD",
+    "shariah": true
+  },
+  "PMETAL": {
+    "code": "8869",
+    "short_name": "PMETAL",
+    "full_name": "PRESS METAL ALUMINIUM HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SANCY": {
+    "code": "03057",
+    "short_name": "SANCY",
+    "full_name": "SANCY BERHAD",
+    "shariah": true
+  },
+  "MAXIS": {
+    "code": "6012",
+    "short_name": "MAXIS",
+    "full_name": "MAXIS BERHAD",
+    "shariah": true
+  },
+  "KGB": {
+    "code": "0151",
+    "short_name": "KGB",
+    "full_name": "KELINGTON GROUP BERHAD",
+    "shariah": true
+  },
+  "ISF": {
+    "code": "0390",
+    "short_name": "ISF",
+    "full_name": "ISF GROUP BERHAD",
+    "shariah": true
+  },
+  "GCB": {
+    "code": "5102",
+    "short_name": "GCB",
+    "full_name": "GUAN CHONG BERHAD",
+    "shariah": true
+  },
+  "ADNEX": {
+    "code": "0396",
+    "short_name": "ADNEX",
+    "full_name": "ADNEX GROUP BERHAD",
+    "shariah": true
+  },
+  "ADB": {
+    "code": "0276",
+    "short_name": "ADB",
+    "full_name": "AUTOCOUNT DOTCOM BERHAD",
+    "shariah": true
+  },
+  "TAFI": {
+    "code": "7211",
+    "short_name": "TAFI",
+    "full_name": "TAFI INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "FOODIE": {
+    "code": "0382",
+    "short_name": "FOODIE",
+    "full_name": "FOODIE MEDIA BERHAD",
+    "shariah": false
+  },
+  "CHEEDING": {
+    "code": "0372",
+    "short_name": "CHEEDING",
+    "full_name": "CHEEDING HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "IGBB": {
+    "code": "5606",
+    "short_name": "IGBB",
+    "full_name": "IGB BERHAD",
+    "shariah": false
+  },
+  "PBSB": {
+    "code": "5231",
+    "short_name": "PBSB",
+    "full_name": "PBS BERHAD",
+    "shariah": false
+  },
+  "MCLEAN": {
+    "code": "0167",
+    "short_name": "MCLEAN",
+    "full_name": "MCLEAN TECHNOLOGIES BERHAD",
+    "shariah": true
+  },
+  "WELLCAL": {
+    "code": "7231",
+    "short_name": "WELLCAL",
+    "full_name": "WELLCALL HOLDINGS BHD",
+    "shariah": true
+  },
+  "ECOSHOP": {
+    "code": "5337",
+    "short_name": "ECOSHOP",
+    "full_name": "ECO-SHOP MARKETING BERHAD",
+    "shariah": true
+  },
+  "GASMSIA": {
+    "code": "5209",
+    "short_name": "GASMSIA",
+    "full_name": "GAS MALAYSIA BERHAD",
+    "shariah": true
+  },
+  "FOCUSP": {
+    "code": "0157",
+    "short_name": "FOCUSP",
+    "full_name": "FOCUS POINT HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ZETRIX": {
+    "code": "0138",
+    "short_name": "ZETRIX",
+    "full_name": "ZETRIX AI BERHAD",
+    "shariah": true
+  },
+  "CHB": {
+    "code": "0291",
+    "short_name": "CHB",
+    "full_name": "CRITICAL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SEB": {
+    "code": "5163",
+    "short_name": "SEB",
+    "full_name": "SEREMBAN ENGINEERING BERHAD",
+    "shariah": false
+  },
+  "SCGBHD": {
+    "code": "0225",
+    "short_name": "SCGBHD",
+    "full_name": "SOUTHERN CABLE GROUP BERHAD",
+    "shariah": true
+  },
+  "INFOM": {
+    "code": "0265",
+    "short_name": "INFOM",
+    "full_name": "INFOMINA BERHAD",
+    "shariah": true
+  },
+  "SKACAP": {
+    "code": "0480",
+    "short_name": "SKACAP",
+    "full_name": "SKA CAPITAL BERHAD",
+    "shariah": true
+  },
+  "INNO": {
+    "code": "6262",
+    "short_name": "INNO",
+    "full_name": "INNOPRISE PLANTATIONS BERHAD",
+    "shariah": true
+  },
+  "PESONA": {
+    "code": "8311",
+    "short_name": "PESONA",
+    "full_name": "PESONA METRO HOLDINGS BHD",
+    "shariah": true
+  },
+  "BOXPAK": {
+    "code": "6297",
+    "short_name": "BOXPAK",
+    "full_name": "BOX-PAK (MALAYSIA) BHD",
+    "shariah": false
+  },
+  "AGX": {
+    "code": "0299",
+    "short_name": "AGX",
+    "full_name": "AGX GROUP BERHAD",
+    "shariah": true
+  },
+  "VITROX": {
+    "code": "0097",
+    "short_name": "VITROX",
+    "full_name": "VITROX CORPORATION BERHAD",
+    "shariah": true
+  },
+  "ASTRA": {
+    "code": "03032",
+    "short_name": "ASTRA",
+    "full_name": "ASTRAMINA GROUP BERHAD",
+    "shariah": false
+  },
+  "BIMOFFICE": {
+    "code": "03069",
+    "short_name": "BIMOFFICE",
+    "full_name": "BIMOFFICE GROUP BERHAD",
+    "shariah": true
+  },
+  "UNIWALL": {
+    "code": "03017",
+    "short_name": "UNIWALL",
+    "full_name": "UNI WALL APS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "HEXTAR": {
+    "code": "5151",
+    "short_name": "HEXTAR",
+    "full_name": "HEXTAR GLOBAL BERHAD",
+    "shariah": true
+  },
+  "OHM": {
+    "code": "0357",
+    "short_name": "OHM",
+    "full_name": "OASIS HOME HOLDING BERHAD",
+    "shariah": true
+  },
+  "PECCA": {
+    "code": "5271",
+    "short_name": "PECCA",
+    "full_name": "PECCA GROUP BERHAD",
+    "shariah": true
+  },
+  "EIPOWER": {
+    "code": "0453",
+    "short_name": "EIPOWER",
+    "full_name": "EI POWER BERHAD",
+    "shariah": true
+  },
+  "PSP": {
+    "code": "0383",
+    "short_name": "PSP",
+    "full_name": "PSP ENERGY BERHAD",
+    "shariah": true
+  },
+  "SEDANIA": {
+    "code": "0178",
+    "short_name": "SEDANIA",
+    "full_name": "SEDANIA INNOVATOR BERHAD",
+    "shariah": true
+  },
+  "UUE": {
+    "code": "0310",
+    "short_name": "UUE",
+    "full_name": "UUE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "BETA": {
+    "code": "0263",
+    "short_name": "BETA",
+    "full_name": "BETAMEK BERHAD",
+    "shariah": true
+  },
+  "SLG": {
+    "code": "0476",
+    "short_name": "SLG",
+    "full_name": "SLGC BERHAD",
+    "shariah": true
+  },
+  "NWEBHD": {
+    "code": "0478",
+    "short_name": "NWEBHD",
+    "full_name": "NWE RESOURCES GROUP BERHAD",
+    "shariah": true
+  },
+  "OGX": {
+    "code": "0395",
+    "short_name": "OGX",
+    "full_name": "OGX GROUP BERHAD",
+    "shariah": true
+  },
+  "EMPIRE": {
+    "code": "5351",
+    "short_name": "EMPIRE",
+    "full_name": "EMPIRE PREMIUM FOOD BERHAD",
+    "shariah": true
+  },
+  "KERJAYA": {
+    "code": "7161",
+    "short_name": "KERJAYA",
+    "full_name": "KERJAYA PROSPEK GROUP BERHAD",
+    "shariah": true
+  },
+  "KOPI": {
+    "code": "0338",
+    "short_name": "KOPI",
+    "full_name": "ORIENTAL KOPI HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "HLIND": {
+    "code": "3301",
+    "short_name": "HLIND",
+    "full_name": "HONG LEONG INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "RGS": {
+    "code": "03052",
+    "short_name": "RGS",
+    "full_name": "RAY GO SOLAR HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ITMAX": {
+    "code": "5309",
+    "short_name": "ITMAX",
+    "full_name": "ITMAX SYSTEM BERHAD",
+    "shariah": true
+  },
+  "JTGROUP": {
+    "code": "0292",
+    "short_name": "JTGROUP",
+    "full_name": "JATI TINGGI GROUP BERHAD",
+    "shariah": true
+  },
+  "DLADY": {
+    "code": "3026",
+    "short_name": "DLADY",
+    "full_name": "DUTCH LADY MILK INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "SAMAIDEN": {
+    "code": "0223",
+    "short_name": "SAMAIDEN",
+    "full_name": "SAMAIDEN GROUP BERHAD",
+    "shariah": true
+  },
+  "CTOS": {
+    "code": "5301",
+    "short_name": "CTOS",
+    "full_name": "CTOS DIGITAL BERHAD",
+    "shariah": true
+  },
+  "BAUTO": {
+    "code": "5248",
+    "short_name": "BAUTO",
+    "full_name": "BERMAZ AUTO BERHAD",
+    "shariah": true
+  },
+  "SUNMOW": {
+    "code": "03050",
+    "short_name": "SUNMOW",
+    "full_name": "SUNMOW HOLDING BERHAD",
+    "shariah": true
+  },
+  "PETDAG": {
+    "code": "5681",
+    "short_name": "PETDAG",
+    "full_name": "PETRONAS DAGANGAN BHD",
+    "shariah": true
+  },
+  "HI": {
+    "code": "5335",
+    "short_name": "HI",
+    "full_name": "HI MOBILITY BERHAD",
+    "shariah": true
+  },
+  "MSC": {
+    "code": "5916",
+    "short_name": "MSC",
+    "full_name": "MALAYSIA SMELTING CORPORATION BERHAD",
+    "shariah": true
+  },
+  "SORENTO": {
+    "code": "0326",
+    "short_name": "SORENTO",
+    "full_name": "SORENTO CAPITAL BERHAD",
+    "shariah": true
+  },
+  "SAMCHEM": {
+    "code": "5147",
+    "short_name": "SAMCHEM",
+    "full_name": "SAMCHEM HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "CETECH": {
+    "code": "03024",
+    "short_name": "CETECH",
+    "full_name": "CE TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "DXN": {
+    "code": "5318",
+    "short_name": "DXN",
+    "full_name": "DXN HOLDINGS BHD.",
+    "shariah": true
+  },
+  "SKBSHUT": {
+    "code": "7115",
+    "short_name": "SKBSHUT",
+    "full_name": "SKB SHUTTERS CORPORATION BERHAD",
+    "shariah": true
+  },
+  "NORTHERN": {
+    "code": "0340",
+    "short_name": "NORTHERN",
+    "full_name": "NORTHERN SOLAR HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "VANZO": {
+    "code": "0333",
+    "short_name": "VANZO",
+    "full_name": "VANZO HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "EG": {
+    "code": "8907",
+    "short_name": "EG",
+    "full_name": "EG INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "AMEREIT": {
+    "code": "5307",
+    "short_name": "AMEREIT",
+    "full_name": "AME REAL ESTATE INVESTMENT TRUST",
+    "shariah": true
+  },
+  "KMLOONG": {
+    "code": "5027",
+    "short_name": "KMLOONG",
+    "full_name": "KIM LOONG RESOURCES BERHAD",
+    "shariah": true
+  },
+  "WELLCHIP": {
+    "code": "5325",
+    "short_name": "WELLCHIP",
+    "full_name": "WELL CHIP GROUP BERHAD",
+    "shariah": false
+  },
+  "RANHILL": {
+    "code": "5272",
+    "short_name": "RANHILL",
+    "full_name": "RANHILL UTILITIES BERHAD",
+    "shariah": true
+  },
+  "TOPMIX": {
+    "code": "0302",
+    "short_name": "TOPMIX",
+    "full_name": "TOPMIX BERHAD",
+    "shariah": true
+  },
+  "HEGROUP": {
+    "code": "0296",
+    "short_name": "HEGROUP",
+    "full_name": "HE GROUP BERHAD",
+    "shariah": true
+  },
+  "CLOUDPT": {
+    "code": "0277",
+    "short_name": "CLOUDPT",
+    "full_name": "CLOUDPOINT TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "EMCC": {
+    "code": "0286",
+    "short_name": "EMCC",
+    "full_name": "EVERGREEN MAX CASH CAPITAL BERHAD",
+    "shariah": false
+  },
+  "RTSTECH": {
+    "code": "03039",
+    "short_name": "RTSTECH",
+    "full_name": "RTS TECHNOLOGY HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "VANTNRG": {
+    "code": "5218",
+    "short_name": "VANTNRG",
+    "full_name": "VANTRIS ENERGY BERHAD",
+    "shariah": true
+  },
+  "LHI": {
+    "code": "6633",
+    "short_name": "LHI",
+    "full_name": "LEONG HUP INTERNATIONAL BERHAD",
+    "shariah": false
+  },
+  "TMK": {
+    "code": "5330",
+    "short_name": "TMK",
+    "full_name": "TMK CHEMICAL BHD",
+    "shariah": true
+  },
+  "TOMEI": {
+    "code": "7230",
+    "short_name": "TOMEI",
+    "full_name": "TOMEI CONSOLIDATED BERHAD",
+    "shariah": true
+  },
+  "SPTOTO": {
+    "code": "1562",
+    "short_name": "SPTOTO",
+    "full_name": "SPORTS TOTO BERHAD",
+    "shariah": false
+  },
+  "CRESNDO": {
+    "code": "6718",
+    "short_name": "CRESNDO",
+    "full_name": "CRESCENDO CORPORATION BERHAD",
+    "shariah": true
+  },
+  "EDELTEQ": {
+    "code": "0278",
+    "short_name": "EDELTEQ",
+    "full_name": "EDELTEQ HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "DUTALND": {
+    "code": "3948",
+    "short_name": "DUTALND",
+    "full_name": "DUTALAND BERHAD",
+    "shariah": false
+  },
+  "AMWAY": {
+    "code": "6351",
+    "short_name": "AMWAY",
+    "full_name": "AMWAY (M) HOLDINGS BHD",
+    "shariah": true
+  },
+  "REACHTEN": {
+    "code": "5332",
+    "short_name": "REACHTEN",
+    "full_name": "REACH TEN HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "LACMED": {
+    "code": "5341",
+    "short_name": "LACMED",
+    "full_name": "LAC MED BERHAD",
+    "shariah": true
+  },
+  "KIPREIT": {
+    "code": "5280",
+    "short_name": "KIPREIT",
+    "full_name": "KIP REAL ESTATE INVESTMENT TRUST",
+    "shariah": false
+  },
+  "AME": {
+    "code": "5293",
+    "short_name": "AME",
+    "full_name": "AME ELITE CONSORTIUM BERHAD",
+    "shariah": true
+  },
+  "PEKAT": {
+    "code": "0233",
+    "short_name": "PEKAT",
+    "full_name": "PEKAT GROUP BERHAD",
+    "shariah": true
+  },
+  "POHKONG": {
+    "code": "5080",
+    "short_name": "POHKONG",
+    "full_name": "POH KONG HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "KJTS": {
+    "code": "0293",
+    "short_name": "KJTS",
+    "full_name": "KJTS GROUP BERHAD",
+    "shariah": true
+  },
+  "SPRITZER": {
+    "code": "7103",
+    "short_name": "SPRITZER",
+    "full_name": "SPRITZER BHD",
+    "shariah": true
+  },
+  "FIBRO": {
+    "code": "0355",
+    "short_name": "FIBRO",
+    "full_name": "FIBROMAT (M) BERHAD",
+    "shariah": true
+  },
+  "UWC": {
+    "code": "5292",
+    "short_name": "UWC",
+    "full_name": "UWC BERHAD",
+    "shariah": true
+  },
+  "FAMIERA": {
+    "code": "0378",
+    "short_name": "FAMIERA",
+    "full_name": "FARMIERA BERHAD",
+    "shariah": true
+  },
+  "CRPMATE": {
+    "code": "0331",
+    "short_name": "CRPMATE",
+    "full_name": "CROPMATE BERHAD",
+    "shariah": true
+  },
+  "TAKAFUL": {
+    "code": "6139",
+    "short_name": "TAKAFUL",
+    "full_name": "SYARIKAT TAKAFUL MALAYSIA KELUARGA BERHAD",
+    "shariah": true
+  },
+  "MERCURY": {
+    "code": "8192",
+    "short_name": "MERCURY",
+    "full_name": "MERCURY INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "LWSABAH": {
+    "code": "5328",
+    "short_name": "LWSABAH",
+    "full_name": "LIFE WATER BERHAD",
+    "shariah": true
+  },
+  "RAMSSOL": {
+    "code": "0236",
+    "short_name": "RAMSSOL",
+    "full_name": "RAMSSOL GROUP BERHAD",
+    "shariah": true
+  },
+  "INTA": {
+    "code": "0192",
+    "short_name": "INTA",
+    "full_name": "INTA BINA GROUP BERHAD",
+    "shariah": true
+  },
+  "GDB": {
+    "code": "0198",
+    "short_name": "GDB",
+    "full_name": "GDB HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MYDCD": {
+    "code": "0482",
+    "short_name": "MYDCD",
+    "full_name": "MYDCD BERHAD",
+    "shariah": true
+  },
+  "KEYFIELD": {
+    "code": "5321",
+    "short_name": "KEYFIELD",
+    "full_name": "KEYFIELD INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "ESYS": {
+    "code": "03073",
+    "short_name": "ESYS",
+    "full_name": "ESYS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SBS": {
+    "code": "0386",
+    "short_name": "SBS",
+    "full_name": "SBS NEXUS BERHAD",
+    "shariah": true
+  },
+  "PANDA": {
+    "code": "0290",
+    "short_name": "PANDA",
+    "full_name": "PANDA ECO SYSTEM BERHAD",
+    "shariah": true
+  },
+  "TIMECOM": {
+    "code": "5031",
+    "short_name": "TIMECOM",
+    "full_name": "TIME DOTCOM BERHAD",
+    "shariah": true
+  },
+  "APOLLO": {
+    "code": "6432",
+    "short_name": "APOLLO",
+    "full_name": "APOLLO FOOD HOLDINGS BHD",
+    "shariah": true
+  },
+  "NADIBHD": {
+    "code": "0206",
+    "short_name": "NADIBHD",
+    "full_name": "GAGASAN NADI CERGAS BERHAD",
+    "shariah": true
+  },
+  "ORGABIO": {
+    "code": "0252",
+    "short_name": "ORGABIO",
+    "full_name": "ORGABIO HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "OPTIMAX": {
+    "code": "0222",
+    "short_name": "OPTIMAX",
+    "full_name": "OPTIMAX HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MTEC": {
+    "code": "0295",
+    "short_name": "MTEC",
+    "full_name": "MASTER TEC GROUP BERHAD",
+    "shariah": true
+  },
+  "IGBREIT": {
+    "code": "5227",
+    "short_name": "IGBREIT",
+    "full_name": "IGB REAL ESTATE INVESTMENT TRUST",
+    "shariah": false
+  },
+  "MI": {
+    "code": "5286",
+    "short_name": "MI",
+    "full_name": "MI TECHNOVATION BERHAD",
+    "shariah": true
+  },
+  "CVIEW": {
+    "code": "5049",
+    "short_name": "CVIEW",
+    "full_name": "COUNTRY VIEW BERHAD",
+    "shariah": true
+  },
+  "LPI": {
+    "code": "8621",
+    "short_name": "LPI",
+    "full_name": "LPI CAPITAL BHD",
+    "shariah": false
+  },
+  "MHC": {
+    "code": "5026",
+    "short_name": "MHC",
+    "full_name": "MHC PLANTATIONS BHD",
+    "shariah": true
+  },
+  "SDG": {
+    "code": "5285",
+    "short_name": "SDG",
+    "full_name": "SD GUTHRIE BERHAD",
+    "shariah": true
+  },
+  "RCECAP": {
+    "code": "9296",
+    "short_name": "RCECAP",
+    "full_name": "RCE CAPITAL BERHAD",
+    "shariah": true
+  },
+  "SIGN": {
+    "code": "7246",
+    "short_name": "SIGN",
+    "full_name": "SIGNATURE INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "OPENSYS": {
+    "code": "0040",
+    "short_name": "OPENSYS",
+    "full_name": "OPENSYS (M) BERHAD",
+    "shariah": true
+  },
+  "ICTZONE": {
+    "code": "0358",
+    "short_name": "ICTZONE",
+    "full_name": "ICT ZONE ASIA BERHAD",
+    "shariah": true
+  },
+  "PENTECH": {
+    "code": "0457",
+    "short_name": "PENTECH",
+    "full_name": "PENTECH HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SEG": {
+    "code": "9792",
+    "short_name": "SEG",
+    "full_name": "SEG INTERNATIONAL BHD",
+    "shariah": true
+  },
+  "PASDEC": {
+    "code": "6912",
+    "short_name": "PASDEC",
+    "full_name": "PASDEC HOLDINGS BHD",
+    "shariah": true
+  },
+  "MCEMENT": {
+    "code": "3794",
+    "short_name": "MCEMENT",
+    "full_name": "MALAYAN CEMENT BERHAD",
+    "shariah": true
+  },
+  "SRKKAI": {
+    "code": "0466",
+    "short_name": "SRKKAI",
+    "full_name": "SRKK AI BERHAD",
+    "shariah": true
+  },
+  "HIBISCS": {
+    "code": "5199",
+    "short_name": "HIBISCS",
+    "full_name": "HIBISCUS PETROLEUM BERHAD",
+    "shariah": true
+  },
+  "YXPM": {
+    "code": "0250",
+    "short_name": "YXPM",
+    "full_name": "YX PRECIOUS METALS BHD",
+    "shariah": true
+  },
+  "AMBEST": {
+    "code": "0391",
+    "short_name": "AMBEST",
+    "full_name": "AMBEST GROUP BERHAD",
+    "shariah": true
+  },
+  "LAND33": {
+    "code": "7131",
+    "short_name": "LAND33",
+    "full_name": "LAND 33 BERHAD",
+    "shariah": true
+  },
+  "LFG": {
+    "code": "5255",
+    "short_name": "LFG",
+    "full_name": "LIANSON FLEET GROUP BERHAD",
+    "shariah": true
+  },
+  "GUH": {
+    "code": "3247",
+    "short_name": "GUH",
+    "full_name": "GUH HOLDINGS BHD",
+    "shariah": true
+  },
+  "AVANGAAD": {
+    "code": "5259",
+    "short_name": "AVANGAAD",
+    "full_name": "AVANGAAD BERHAD",
+    "shariah": true
+  },
+  "SDS": {
+    "code": "0212",
+    "short_name": "SDS",
+    "full_name": "SDS GROUP BERHAD",
+    "shariah": true
+  },
+  "LAGENDA": {
+    "code": "7179",
+    "short_name": "LAGENDA",
+    "full_name": "LAGENDA PROPERTIES BERHAD",
+    "shariah": true
+  },
+  "MBMR": {
+    "code": "5983",
+    "short_name": "MBMR",
+    "full_name": "MBM RESOURCES BHD",
+    "shariah": true
+  },
+  "ALLIANZ": {
+    "code": "1163",
+    "short_name": "ALLIANZ",
+    "full_name": "ALLIANZ MALAYSIA BERHAD",
+    "shariah": false
+  },
+  "MTTSL": {
+    "code": "5352",
+    "short_name": "MTTSL",
+    "full_name": "MTT SHIPPING AND LOGISTICS BERHAD",
+    "shariah": true
+  },
+  "FPGROUP": {
+    "code": "5277",
+    "short_name": "FPGROUP",
+    "full_name": "FOUNDPAC GROUP BERHAD",
+    "shariah": true
+  },
+  "SWKPLNT": {
+    "code": "5135",
+    "short_name": "SWKPLNT",
+    "full_name": "SARAWAK PLANTATION BERHAD",
+    "shariah": true
+  },
+  "JCBNEXT": {
+    "code": "0058",
+    "short_name": "JCBNEXT",
+    "full_name": "JCBNEXT BERHAD",
+    "shariah": false
+  },
+  "TEAMSTR": {
+    "code": "0393",
+    "short_name": "TEAMSTR",
+    "full_name": "TEAMSTAR BERHAD",
+    "shariah": true
+  },
+  "OMAI": {
+    "code": "0106",
+    "short_name": "OMAI",
+    "full_name": "OPENMOVE AI BERHAD",
+    "shariah": false
+  },
+  "RGB": {
+    "code": "0037",
+    "short_name": "RGB",
+    "full_name": "RGB INTERNATIONAL BHD",
+    "shariah": false
+  },
+  "SENDAI": {
+    "code": "5205",
+    "short_name": "SENDAI",
+    "full_name": "EVERSENDAI CORPORATION BERHAD",
+    "shariah": true
+  },
+  "WESTRVR": {
+    "code": "0353",
+    "short_name": "WESTRVR",
+    "full_name": "WEST RIVER BERHAD",
+    "shariah": true
+  },
+  "PGLOBE": {
+    "code": "3611",
+    "short_name": "PGLOBE",
+    "full_name": "PARAGON GLOBE BERHAD",
+    "shariah": true
+  },
+  "ABLEGLOB": {
+    "code": "7167",
+    "short_name": "ABLEGLOB",
+    "full_name": "ABLE GLOBAL BERHAD",
+    "shariah": true
+  },
+  "HKB": {
+    "code": "0359",
+    "short_name": "HKB",
+    "full_name": "HARTANAH KENYALANG BERHAD",
+    "shariah": true
+  },
+  "SCIENTX": {
+    "code": "4731",
+    "short_name": "SCIENTX",
+    "full_name": "SCIENTEX BERHAD",
+    "shariah": true
+  },
+  "KITACON": {
+    "code": "5310",
+    "short_name": "KITACON",
+    "full_name": "KUMPULAN KITACON BERHAD",
+    "shariah": true
+  },
+  "WHITMAN": {
+    "code": "03070",
+    "short_name": "WHITMAN",
+    "full_name": "WHITMAN HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "KPJ": {
+    "code": "5878",
+    "short_name": "KPJ",
+    "full_name": "KPJ HEALTHCARE BERHAD",
+    "shariah": true
+  },
+  "TGUAN": {
+    "code": "7034",
+    "short_name": "TGUAN",
+    "full_name": "THONG GUAN INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "PANSAR": {
+    "code": "8419",
+    "short_name": "PANSAR",
+    "full_name": "PANSAR BERHAD",
+    "shariah": true
+  },
+  "BWYS": {
+    "code": "0313",
+    "short_name": "BWYS",
+    "full_name": "BWYS GROUP BERHAD",
+    "shariah": true
+  },
+  "NESTCON": {
+    "code": "0235",
+    "short_name": "NESTCON",
+    "full_name": "NESTCON BERHAD",
+    "shariah": true
+  },
+  "FIBON": {
+    "code": "0149",
+    "short_name": "FIBON",
+    "full_name": "FIBON BERHAD",
+    "shariah": false
+  },
+  "DPHARMA": {
+    "code": "7148",
+    "short_name": "DPHARMA",
+    "full_name": "DUOPHARMA BIOTECH BERHAD",
+    "shariah": true
+  },
+  "KOTRA": {
+    "code": "0002",
+    "short_name": "KOTRA",
+    "full_name": "KOTRA INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "MAXLAND": {
+    "code": "7123",
+    "short_name": "MAXLAND",
+    "full_name": "MAXLAND BERHAD",
+    "shariah": true
+  },
+  "VLB": {
+    "code": "0273",
+    "short_name": "VLB",
+    "full_name": "VESTLAND BERHAD",
+    "shariah": true
+  },
+  "BUSCAP": {
+    "code": "0455",
+    "short_name": "BUSCAP",
+    "full_name": "BUS CAP BERHAD",
+    "shariah": true
+  },
+  "PRTASCO": {
+    "code": "5070",
+    "short_name": "PRTASCO",
+    "full_name": "PROTASCO BERHAD",
+    "shariah": true
+  },
+  "QL": {
+    "code": "7084",
+    "short_name": "QL",
+    "full_name": "QL RESOURCES BERHAD",
+    "shariah": true
+  },
+  "TM": {
+    "code": "4863",
+    "short_name": "TM",
+    "full_name": "TELEKOM MALAYSIA BERHAD",
+    "shariah": true
+  },
+  "UNIPAC": {
+    "code": "0468",
+    "short_name": "UNIPAC",
+    "full_name": "UNITED ASIAPAC ENERGY BERHAD",
+    "shariah": true
+  },
+  "MNRB": {
+    "code": "6459",
+    "short_name": "MNRB",
+    "full_name": "MNRB HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "DKSH": {
+    "code": "5908",
+    "short_name": "DKSH",
+    "full_name": "DKSH HOLDINGS(M)BHD",
+    "shariah": false
+  },
+  "BENTLEY": {
+    "code": "03068",
+    "short_name": "BENTLEY",
+    "full_name": "BENTLEY MUSIC GROUP BERHAD",
+    "shariah": true
+  },
+  "SEALINK": {
+    "code": "5145",
+    "short_name": "SEALINK",
+    "full_name": "SEALINK INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "ECA": {
+    "code": "0267",
+    "short_name": "ECA",
+    "full_name": "ECA INTEGRATED SOLUTION BERHAD",
+    "shariah": true
+  },
+  "KOBAY": {
+    "code": "6971",
+    "short_name": "KOBAY",
+    "full_name": "KOBAY TECHNOLOGY BHD",
+    "shariah": true
+  },
+  "NE": {
+    "code": "0325",
+    "short_name": "NE",
+    "full_name": "NORTHEAST GROUP BERHAD",
+    "shariah": true
+  },
+  "SALIRAN": {
+    "code": "0346",
+    "short_name": "SALIRAN",
+    "full_name": "SALIRAN GROUP BERHAD",
+    "shariah": false
+  },
+  "BPPLAS": {
+    "code": "5100",
+    "short_name": "BPPLAS",
+    "full_name": "BP PLASTICS HOLDING BHD",
+    "shariah": true
+  },
+  "CHGP": {
+    "code": "7187",
+    "short_name": "CHGP",
+    "full_name": "CHIN HIN GROUP PROPERTY BERHAD",
+    "shariah": true
+  },
+  "MKHOP": {
+    "code": "5319",
+    "short_name": "MKHOP",
+    "full_name": "MKH OIL PALM (EAST KALIMANTAN) BERHAD",
+    "shariah": true
+  },
+  "KENERGY": {
+    "code": "0307",
+    "short_name": "KENERGY",
+    "full_name": "KAWAN RENERGY BERHAD",
+    "shariah": true
+  },
+  "PETGAS": {
+    "code": "6033",
+    "short_name": "PETGAS",
+    "full_name": "PETRONAS GAS BERHAD",
+    "shariah": true
+  },
+  "IOICORP": {
+    "code": "1961",
+    "short_name": "IOICORP",
+    "full_name": "IOI CORPORATION BERHAD",
+    "shariah": true
+  },
+  "OBHB": {
+    "code": "0327",
+    "short_name": "OBHB",
+    "full_name": "OB HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ORKIM": {
+    "code": "5348",
+    "short_name": "ORKIM",
+    "full_name": "ORKIM BERHAD",
+    "shariah": true
+  },
+  "THPLANT": {
+    "code": "5112",
+    "short_name": "THPLANT",
+    "full_name": "TH PLANTATIONS BERHAD",
+    "shariah": true
+  },
+  "AWANTEC": {
+    "code": "5204",
+    "short_name": "AWANTEC",
+    "full_name": "AWANBIRU TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "COLFORM": {
+    "code": "0341",
+    "short_name": "COLFORM",
+    "full_name": "COLFORM GROUP BERHAD",
+    "shariah": true
+  },
+  "LBALUM": {
+    "code": "9326",
+    "short_name": "LBALUM",
+    "full_name": "LB ALUMINIUM BHD",
+    "shariah": true
+  },
+  "AEONCR": {
+    "code": "5139",
+    "short_name": "AEONCR",
+    "full_name": "AEON CREDIT SERVICE (M) BERHAD",
+    "shariah": false
+  },
+  "WTK": {
+    "code": "4243",
+    "short_name": "WTK",
+    "full_name": "WTK HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "WTEC": {
+    "code": "0352",
+    "short_name": "WTEC",
+    "full_name": "WTEC GROUP BERHAD",
+    "shariah": true
+  },
+  "CORAZA": {
+    "code": "0240",
+    "short_name": "CORAZA",
+    "full_name": "CORAZA INTEGRATED TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "QES": {
+    "code": "0196",
+    "short_name": "QES",
+    "full_name": "QES GROUP BERHAD",
+    "shariah": true
+  },
+  "WASCO": {
+    "code": "5142",
+    "short_name": "WASCO",
+    "full_name": "WASCO BERHAD",
+    "shariah": true
+  },
+  "BCG": {
+    "code": "5358",
+    "short_name": "BCG",
+    "full_name": "BIG CARING GROUP BHD",
+    "shariah": true
+  },
+  "ECM": {
+    "code": "2143",
+    "short_name": "ECM",
+    "full_name": "ECM LIBRA GROUP BERHAD",
+    "shariah": false
+  },
+  "TAANN": {
+    "code": "5012",
+    "short_name": "TAANN",
+    "full_name": "TA ANN HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "YINSON": {
+    "code": "7293",
+    "short_name": "YINSON",
+    "full_name": "YINSON HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "SMRT": {
+    "code": "0117",
+    "short_name": "SMRT",
+    "full_name": "SMRT HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "GFM": {
+    "code": "0039",
+    "short_name": "GFM",
+    "full_name": "GFM SERVICES BERHAD",
+    "shariah": true
+  },
+  "RSSB": {
+    "code": "9776",
+    "short_name": "RSSB",
+    "full_name": "RIVERTREE STF SYNERGIES BERHAD",
+    "shariah": true
+  },
+  "FAREAST": {
+    "code": "5029",
+    "short_name": "FAREAST",
+    "full_name": "FAR EAST HOLDINGS BHD",
+    "shariah": true
+  },
+  "INSAS": {
+    "code": "3379",
+    "short_name": "INSAS",
+    "full_name": "INSAS BERHAD",
+    "shariah": false
+  },
+  "VTC": {
+    "code": "0319",
+    "short_name": "VTC",
+    "full_name": "VETECE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MAYBANK": {
+    "code": "1155",
+    "short_name": "MAYBANK",
+    "full_name": "MALAYAN BANKING BERHAD",
+    "shariah": false
+  },
+  "SAG": {
+    "code": "0360",
+    "short_name": "SAG",
+    "full_name": "SIGNATURE ALLIANCE GROUP BERHAD",
+    "shariah": true
+  },
+  "SLVEST": {
+    "code": "0215",
+    "short_name": "SLVEST",
+    "full_name": "SOLARVEST HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "RESTNGO": {
+    "code": "0465",
+    "short_name": "RESTNGO",
+    "full_name": "RNG TECH BERHAD",
+    "shariah": true
+  },
+  "DFX": {
+    "code": "0131",
+    "short_name": "DFX",
+    "full_name": "DIVFEX BERHAD",
+    "shariah": true
+  },
+  "PBBANK": {
+    "code": "1295",
+    "short_name": "PBBANK",
+    "full_name": "PUBLIC BANK BERHAD",
+    "shariah": false
+  },
+  "KINERGY": {
+    "code": "0193",
+    "short_name": "KINERGY",
+    "full_name": "KINERGY ADVANCEMENT BERHAD",
+    "shariah": true
+  },
+  "GTA": {
+    "code": "0469",
+    "short_name": "GTA",
+    "full_name": "GTA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MFLOUR": {
+    "code": "3662",
+    "short_name": "MFLOUR",
+    "full_name": "MALAYAN FLOUR MILLS BERHAD",
+    "shariah": true
+  },
+  "FPHB": {
+    "code": "0304",
+    "short_name": "FPHB",
+    "full_name": "FARM PRICE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ANCOMNY": {
+    "code": "4758",
+    "short_name": "ANCOMNY",
+    "full_name": "ANCOM NYLEX BERHAD",
+    "shariah": true
+  },
+  "FRONTKN": {
+    "code": "0128",
+    "short_name": "FRONTKN",
+    "full_name": "FRONTKEN CORPORATION BERHAD",
+    "shariah": true
+  },
+  "DUFU": {
+    "code": "7233",
+    "short_name": "DUFU",
+    "full_name": "DUFU TECHNOLOGY CORP. BERHAD",
+    "shariah": true
+  },
+  "MAGNI": {
+    "code": "7087",
+    "short_name": "MAGNI",
+    "full_name": "MAGNI-TECH INDUSTRIES BHD",
+    "shariah": true
+  },
+  "AQUAWALK": {
+    "code": "0380",
+    "short_name": "AQUAWALK",
+    "full_name": "AQUAWALK GROUP BERHAD",
+    "shariah": true
+  },
+  "FFB": {
+    "code": "5306",
+    "short_name": "FFB",
+    "full_name": "FARM FRESH BERHAD",
+    "shariah": true
+  },
+  "RPLANET": {
+    "code": "0479",
+    "short_name": "RPLANET",
+    "full_name": "REDPLANET BERHAD",
+    "shariah": true
+  },
+  "BIG": {
+    "code": "7005",
+    "short_name": "BIG",
+    "full_name": "B.I.G. INDUSTRIES BHD",
+    "shariah": true
+  },
+  "PTT": {
+    "code": "7010",
+    "short_name": "PTT",
+    "full_name": "PTT SYNERGY GROUP BERHAD",
+    "shariah": true
+  },
+  "VARIA": {
+    "code": "5006",
+    "short_name": "VARIA",
+    "full_name": "VARIA BERHAD",
+    "shariah": true
+  },
+  "EDARAN": {
+    "code": "5036",
+    "short_name": "EDARAN",
+    "full_name": "EDARAN BHD",
+    "shariah": true
+  },
+  "LSH": {
+    "code": "0351",
+    "short_name": "LSH",
+    "full_name": "LIM SEONG HAI CAPITAL BERHAD",
+    "shariah": true
+  },
+  "KFIMA": {
+    "code": "6491",
+    "short_name": "KFIMA",
+    "full_name": "KUMPULAN FIMA BERHAD",
+    "shariah": true
+  },
+  "KSL": {
+    "code": "5038",
+    "short_name": "KSL",
+    "full_name": "KSL HOLDINGS BHD",
+    "shariah": true
+  },
+  "CIMB": {
+    "code": "1023",
+    "short_name": "CIMB",
+    "full_name": "CIMB GROUP HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "GLXT": {
+    "code": "0284",
+    "short_name": "GLXT",
+    "full_name": "GLOSTREXT BERHAD",
+    "shariah": true
+  },
+  "MSNIAGA": {
+    "code": "5011",
+    "short_name": "MSNIAGA",
+    "full_name": "MESINIAGA BERHAD",
+    "shariah": true
+  },
+  "PPJACK": {
+    "code": "0242",
+    "short_name": "PPJACK",
+    "full_name": "PAPPAJACK BERHAD",
+    "shariah": false
+  },
+  "SOP": {
+    "code": "5126",
+    "short_name": "SOP",
+    "full_name": "SARAWAK OIL PALMS BERHAD",
+    "shariah": true
+  },
+  "SKYECHIP": {
+    "code": "5357",
+    "short_name": "SKYECHIP",
+    "full_name": "SKYECHIP BERHAD",
+    "shariah": true
+  },
+  "CAB": {
+    "code": "7174",
+    "short_name": "CAB",
+    "full_name": "CAB CAKARAN CORPORATION BERHAD",
+    "shariah": true
+  },
+  "SET": {
+    "code": "0337",
+    "short_name": "SET",
+    "full_name": "SWIFT ENERGY TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "PGLOBAL": {
+    "code": "5331",
+    "short_name": "PGLOBAL",
+    "full_name": "PANTECH GLOBAL BERHAD",
+    "shariah": true
+  },
+  "F&N": {
+    "code": "3689",
+    "short_name": "F&N",
+    "full_name": "FRASER & NEAVE HOLDINGS BHD",
+    "shariah": true
+  },
+  "JFTECH": {
+    "code": "0146",
+    "short_name": "JFTECH",
+    "full_name": "JF TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "TEXCYCL": {
+    "code": "0089",
+    "short_name": "TEXCYCL",
+    "full_name": "TEX CYCLE TECHNOLOGY (M) BERHAD",
+    "shariah": true
+  },
+  "TECGUAN": {
+    "code": "7439",
+    "short_name": "TECGUAN",
+    "full_name": "TECK GUAN PERDANA BERHAD",
+    "shariah": true
+  },
+  "AWC": {
+    "code": "7579",
+    "short_name": "AWC",
+    "full_name": "AWC BERHAD",
+    "shariah": true
+  },
+  "CYBERE": {
+    "code": "5166",
+    "short_name": "CYBERE",
+    "full_name": "CYBERJAYA EDUCATION GROUP BERHAD",
+    "shariah": true
+  },
+  "YES": {
+    "code": "0485",
+    "short_name": "YES",
+    "full_name": "YES GROUP MANAGEMENT BERHAD",
+    "shariah": true
+  },
+  "SENFONG": {
+    "code": "5308",
+    "short_name": "SENFONG",
+    "full_name": "SENG FONG HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "PMCK": {
+    "code": "0363",
+    "short_name": "PMCK",
+    "full_name": "PMCK BERHAD",
+    "shariah": true
+  },
+  "GESHEN": {
+    "code": "7197",
+    "short_name": "GESHEN",
+    "full_name": "GE-SHEN CORPORATION BHD",
+    "shariah": true
+  },
+  "KIMLUN": {
+    "code": "5171",
+    "short_name": "KIMLUN",
+    "full_name": "KIMLUN CORPORATION BERHAD",
+    "shariah": true
+  },
+  "MCEHLDG": {
+    "code": "7004",
+    "short_name": "MCEHLDG",
+    "full_name": "MCE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ULICORP": {
+    "code": "7133",
+    "short_name": "ULICORP",
+    "full_name": "UNITED U-LI CORPORATION BHD",
+    "shariah": true
+  },
+  "HLBANK": {
+    "code": "5819",
+    "short_name": "HLBANK",
+    "full_name": "HONG LEONG BANK BERHAD",
+    "shariah": false
+  },
+  "AMS": {
+    "code": "0399",
+    "short_name": "AMS",
+    "full_name": "AMS ADVANCED MATERIAL BERHAD",
+    "shariah": true
+  },
+  "AMLEX": {
+    "code": "03011",
+    "short_name": "AMLEX",
+    "full_name": "AMLEX HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MIKROMB": {
+    "code": "0112",
+    "short_name": "MIKROMB",
+    "full_name": "MIKRO MSC BERHAD",
+    "shariah": true
+  },
+  "ICENTS": {
+    "code": "0366",
+    "short_name": "ICENTS",
+    "full_name": "ICENTS GROUP HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MMCS": {
+    "code": "0456",
+    "short_name": "MMCS",
+    "full_name": "MM COMPUTER SYSTEMS BERHAD",
+    "shariah": true
+  },
+  "OXB": {
+    "code": "0368",
+    "short_name": "OXB",
+    "full_name": "OXFORD INNOTECH BERHAD",
+    "shariah": true
+  },
+  "3A": {
+    "code": "0012",
+    "short_name": "3A",
+    "full_name": "THREE-A RESOURCES BERHAD",
+    "shariah": true
+  },
+  "COASTAL": {
+    "code": "5071",
+    "short_name": "COASTAL",
+    "full_name": "COASTAL CONTRACTS BHD",
+    "shariah": false
+  },
+  "PBA": {
+    "code": "5041",
+    "short_name": "PBA",
+    "full_name": "PBA HOLDINGS BHD",
+    "shariah": true
+  },
+  "HOCKSOON": {
+    "code": "5346",
+    "short_name": "HOCKSOON",
+    "full_name": "HOCK SOON CAPITAL BERHAD",
+    "shariah": true
+  },
+  "VERSATL": {
+    "code": "4995",
+    "short_name": "VERSATL",
+    "full_name": "VERSATILE CREATIVE BERHAD",
+    "shariah": false
+  },
+  "MHB": {
+    "code": "5186",
+    "short_name": "MHB",
+    "full_name": "MALAYSIA MARINE AND HEAVY ENG",
+    "shariah": true
+  },
+  "AYER": {
+    "code": "2305",
+    "short_name": "AYER",
+    "full_name": "AYER HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "RHBBANK": {
+    "code": "1066",
+    "short_name": "RHBBANK",
+    "full_name": "RHB BANK BERHAD",
+    "shariah": false
+  },
+  "CREST": {
+    "code": "0323",
+    "short_name": "CREST",
+    "full_name": "CREST GROUP BERHAD",
+    "shariah": true
+  },
+  "ECOWLD": {
+    "code": "8206",
+    "short_name": "ECOWLD",
+    "full_name": "ECO WORLD DEVELOPMENT GROUP BERHAD",
+    "shariah": true
+  },
+  "HARBOUR": {
+    "code": "2062",
+    "short_name": "HARBOUR",
+    "full_name": "HARBOUR-LINK GROUP BERHAD",
+    "shariah": false
+  },
+  "PGF": {
+    "code": "8117",
+    "short_name": "PGF",
+    "full_name": "PGF CAPITAL BERHAD",
+    "shariah": true
+  },
+  "DELEUM": {
+    "code": "5132",
+    "short_name": "DELEUM",
+    "full_name": "DELEUM BERHAD",
+    "shariah": true
+  },
+  "DIALOG": {
+    "code": "7277",
+    "short_name": "DIALOG",
+    "full_name": "DIALOG GROUP BERHAD",
+    "shariah": true
+  },
+  "FPI": {
+    "code": "9172",
+    "short_name": "FPI",
+    "full_name": "FORMOSA PROSONIC INDUSTRIES",
+    "shariah": true
+  },
+  "CKI": {
+    "code": "5336",
+    "short_name": "CKI",
+    "full_name": "CUCKOO INTERNATIONAL (MAL) BERHAD",
+    "shariah": true
+  },
+  "CDB": {
+    "code": "6947",
+    "short_name": "CDB",
+    "full_name": "CELCOMDIGI BERHAD",
+    "shariah": true
+  },
+  "3REN": {
+    "code": "0328",
+    "short_name": "3REN",
+    "full_name": "3REN BERHAD",
+    "shariah": true
+  },
+  "BTECH": {
+    "code": "0011",
+    "short_name": "BTECH",
+    "full_name": "BRITE-TECH BHD",
+    "shariah": true
+  },
+  "IBRACO": {
+    "code": "5084",
+    "short_name": "IBRACO",
+    "full_name": "IBRACO BHD",
+    "shariah": true
+  },
+  "TEOSENG": {
+    "code": "7252",
+    "short_name": "TEOSENG",
+    "full_name": "TEO SENG CAPITAL BHD",
+    "shariah": true
+  },
+  "OIB": {
+    "code": "5827",
+    "short_name": "OIB",
+    "full_name": "ORIENTAL INTEREST BERHAD",
+    "shariah": true
+  },
+  "ABMB": {
+    "code": "2488",
+    "short_name": "ABMB",
+    "full_name": "ALLIANCE BANK MALAYSIA BERHAD",
+    "shariah": false
+  },
+  "SUNREIT": {
+    "code": "5176",
+    "short_name": "SUNREIT",
+    "full_name": "SUNWAY REAL ESTATE INVESTMENT TRUST",
+    "shariah": false
+  },
+  "AMBANK": {
+    "code": "1015",
+    "short_name": "AMBANK",
+    "full_name": "AMMB HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "ATECH": {
+    "code": "5302",
+    "short_name": "ATECH",
+    "full_name": "AURELIUS TECHNOLOGIES BERHAD",
+    "shariah": true
+  },
+  "NHB": {
+    "code": "5614",
+    "short_name": "NHB",
+    "full_name": "NUENERGY HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "AORB": {
+    "code": "03051",
+    "short_name": "AORB",
+    "full_name": "ALPHA OCEAN RESOURCES BERHAD",
+    "shariah": true
+  },
+  "SNS": {
+    "code": "0259",
+    "short_name": "SNS",
+    "full_name": "SNS NETWORK TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "HLFG": {
+    "code": "1082",
+    "short_name": "HLFG",
+    "full_name": "HONG LEONG FINANCIAL GROUP BHD",
+    "shariah": false
+  },
+  "PICORP": {
+    "code": "7201",
+    "short_name": "PICORP",
+    "full_name": "PROGRESSIVE IMPACT CORPORATION",
+    "shariah": true
+  },
+  "SUMI": {
+    "code": "0349",
+    "short_name": "SUMI",
+    "full_name": "SUMISAUJANA GROUP BERHAD",
+    "shariah": true
+  },
+  "A1AKK": {
+    "code": "0365",
+    "short_name": "A1AKK",
+    "full_name": "A1 A.K. KOH GROUP BERHAD",
+    "shariah": true
+  },
+  "TJSETIA": {
+    "code": "5297",
+    "short_name": "TJSETIA",
+    "full_name": "TUJU SETIA BERHAD",
+    "shariah": true
+  },
+  "JPG": {
+    "code": "5323",
+    "short_name": "JPG",
+    "full_name": "JOHOR PLANTATIONS GROUP BERHAD",
+    "shariah": true
+  },
+  "MOBILIA": {
+    "code": "0229",
+    "short_name": "MOBILIA",
+    "full_name": "MOBILIA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "PPHB": {
+    "code": "8273",
+    "short_name": "PPHB",
+    "full_name": "PUBLIC PACKAGES HOLDINGS BHD",
+    "shariah": false
+  },
+  "JAGCPTL": {
+    "code": "6874",
+    "short_name": "JAGCPTL",
+    "full_name": "JAG CAPITAL BERHAD",
+    "shariah": true
+  },
+  "SYGROUP": {
+    "code": "5173",
+    "short_name": "SYGROUP",
+    "full_name": "SHIN YANG GROUP BERHAD",
+    "shariah": true
+  },
+  "TAS": {
+    "code": "5149",
+    "short_name": "TAS",
+    "full_name": "TAS OFFSHORE BERHAD",
+    "shariah": true
+  },
+  "PENTA": {
+    "code": "7160",
+    "short_name": "PENTA",
+    "full_name": "PENTAMASTER CORPORATION BERHAD",
+    "shariah": true
+  },
+  "WINSTAR": {
+    "code": "0336",
+    "short_name": "WINSTAR",
+    "full_name": "WINSTAR CAPITAL BERHAD",
+    "shariah": false
+  },
+  "E&O": {
+    "code": "3417",
+    "short_name": "E&O",
+    "full_name": "EASTERN & ORIENTAL BERHAD",
+    "shariah": false
+  },
+  "PA": {
+    "code": "7225",
+    "short_name": "PA",
+    "full_name": "P.A. RESOURCES BERHAD",
+    "shariah": true
+  },
+  "PAVREIT": {
+    "code": "5212",
+    "short_name": "PAVREIT",
+    "full_name": "PAVILION REAL ESTATE INVESTMENT TRUST",
+    "shariah": false
+  },
+  "BMGREEN": {
+    "code": "0168",
+    "short_name": "BMGREEN",
+    "full_name": "BM GREENTECH BERHAD",
+    "shariah": true
+  },
+  "SIME": {
+    "code": "4197",
+    "short_name": "SIME",
+    "full_name": "SIME DARBY BERHAD",
+    "shariah": true
+  },
+  "SUNMED": {
+    "code": "5555",
+    "short_name": "SUNMED",
+    "full_name": "SUNWAY HEALTHCARE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "WENTEL": {
+    "code": "0298",
+    "short_name": "WENTEL",
+    "full_name": "WENTEL ENGINEERING HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "LUXCHEM": {
+    "code": "5143",
+    "short_name": "LUXCHEM",
+    "full_name": "LUXCHEM CORPORATION BERHAD",
+    "shariah": false
+  },
+  "MFCB": {
+    "code": "3069",
+    "short_name": "MFCB",
+    "full_name": "MEGA FIRST CORPORATION BERHAD",
+    "shariah": true
+  },
+  "CENGILD": {
+    "code": "0243",
+    "short_name": "CENGILD",
+    "full_name": "CENGILD MEDICAL BERHAD",
+    "shariah": true
+  },
+  "GBBOND": {
+    "code": "0475",
+    "short_name": "GBBOND",
+    "full_name": "GB BOND HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "GREATEC": {
+    "code": "0208",
+    "short_name": "GREATEC",
+    "full_name": "GREATECH TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "LGMS": {
+    "code": "0249",
+    "short_name": "LGMS",
+    "full_name": "LGMS BERHAD",
+    "shariah": true
+  },
+  "YOCB": {
+    "code": "5159",
+    "short_name": "YOCB",
+    "full_name": "YOONG ONN CORPORATION BERHAD",
+    "shariah": true
+  },
+  "CNERGEN": {
+    "code": "0246",
+    "short_name": "CNERGEN",
+    "full_name": "CNERGENZ BERHAD",
+    "shariah": true
+  },
+  "UTAMA": {
+    "code": "03043",
+    "short_name": "UTAMA",
+    "full_name": "UCI RESOURCES BERHAD",
+    "shariah": true
+  },
+  "MITRA": {
+    "code": "9571",
+    "short_name": "MITRA",
+    "full_name": "MITRAJAYA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "UMC": {
+    "code": "0256",
+    "short_name": "UMC",
+    "full_name": "UMEDIC GROUP BERHAD",
+    "shariah": true
+  },
+  "CARIMIN": {
+    "code": "5257",
+    "short_name": "CARIMIN",
+    "full_name": "CARIMIN PETROLEUM BERHAD",
+    "shariah": true
+  },
+  "UMCCA": {
+    "code": "2593",
+    "short_name": "UMCCA",
+    "full_name": "UNITED MALACCA BERHAD",
+    "shariah": true
+  },
+  "TENAGA": {
+    "code": "5347",
+    "short_name": "TENAGA",
+    "full_name": "TENAGA NASIONAL BHD",
+    "shariah": true
+  },
+  "GHS": {
+    "code": "0387",
+    "short_name": "GHS",
+    "full_name": "GUAN HUAT SENG HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "TALIWRK": {
+    "code": "8524",
+    "short_name": "TALIWRK",
+    "full_name": "TALIWORKS CORPORATION BERHAD",
+    "shariah": true
+  },
+  "HAILY": {
+    "code": "0237",
+    "short_name": "HAILY",
+    "full_name": "HAILY GROUP BERHAD",
+    "shariah": true
+  },
+  "SKYGATE": {
+    "code": "7249",
+    "short_name": "SKYGATE",
+    "full_name": "SKYGATE SOLUTIONS BERHAD",
+    "shariah": true
+  },
+  "SLP": {
+    "code": "7248",
+    "short_name": "SLP",
+    "full_name": "SLP RESOURCES BERHAD",
+    "shariah": true
+  },
+  "PARADIGM": {
+    "code": "5338",
+    "short_name": "PARADIGM",
+    "full_name": "PARADIGM REAL ESTATE INVESTMENT TRUST",
+    "shariah": false
+  },
+  "KEINHIN": {
+    "code": "7199",
+    "short_name": "KEINHIN",
+    "full_name": "KEIN HING INTERNATIONAL BHD",
+    "shariah": true
+  },
+  "MATRIX": {
+    "code": "5236",
+    "short_name": "MATRIX",
+    "full_name": "MATRIX CONCEPTS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "TSA": {
+    "code": "0297",
+    "short_name": "TSA",
+    "full_name": "TSA GROUP BERHAD",
+    "shariah": true
+  },
+  "GOHUB": {
+    "code": "0311",
+    "short_name": "GOHUB",
+    "full_name": "GO HUB CAPITAL BERHAD",
+    "shariah": true
+  },
+  "HARISON": {
+    "code": "5008",
+    "short_name": "HARISON",
+    "full_name": "HARRISONS HOLDINGS (M) BHD",
+    "shariah": false
+  },
+  "KARYON": {
+    "code": "0054",
+    "short_name": "KARYON",
+    "full_name": "KARYON INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "NOVA": {
+    "code": "0201",
+    "short_name": "NOVA",
+    "full_name": "NOVA WELLNESS GROUP BERHAD",
+    "shariah": true
+  },
+  "HIAPTEK": {
+    "code": "5072",
+    "short_name": "HIAPTEK",
+    "full_name": "HIAP TECK VENTURE BERHAD",
+    "shariah": true
+  },
+  "RTECH": {
+    "code": "0342",
+    "short_name": "RTECH",
+    "full_name": "RICHTECH DIGITAL BERHAD",
+    "shariah": true
+  },
+  "GAMUDA": {
+    "code": "5398",
+    "short_name": "GAMUDA",
+    "full_name": "GAMUDA BERHAD",
+    "shariah": true
+  },
+  "AXREIT": {
+    "code": "5106",
+    "short_name": "AXREIT",
+    "full_name": "AXIS REAL ESTATE INVESTMENT TRUST",
+    "shariah": true
+  },
+  "OSK": {
+    "code": "5053",
+    "short_name": "OSK",
+    "full_name": "OSK HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "M&G": {
+    "code": "5078",
+    "short_name": "M&G",
+    "full_name": "MARINE & GENERAL BERHAD",
+    "shariah": true
+  },
+  "YENHER": {
+    "code": "5300",
+    "short_name": "YENHER",
+    "full_name": "YENHER HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "MYTECH": {
+    "code": "7692",
+    "short_name": "MYTECH",
+    "full_name": "MYTECH GROUP BERHAD",
+    "shariah": false
+  },
+  "SSTEEL": {
+    "code": "5665",
+    "short_name": "SSTEEL",
+    "full_name": "SOUTHERN STEEL BERHAD",
+    "shariah": true
+  },
+  "CENSOF": {
+    "code": "5195",
+    "short_name": "CENSOF",
+    "full_name": "CENSOF HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "PARAMON": {
+    "code": "1724",
+    "short_name": "PARAMON",
+    "full_name": "PARAMOUNT CORPORATION BERHAD",
+    "shariah": true
+  },
+  "FM": {
+    "code": "7210",
+    "short_name": "FM",
+    "full_name": "FM GLOBAL LOGISTICS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "PADINI": {
+    "code": "7052",
+    "short_name": "PADINI",
+    "full_name": "PADINI HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "RGTECH": {
+    "code": "0202",
+    "short_name": "RGTECH",
+    "full_name": "RADIANT GLOBALTECH BERHAD",
+    "shariah": true
+  },
+  "METRO": {
+    "code": "0329",
+    "short_name": "METRO",
+    "full_name": "METRO HEALTHCARE BERHAD",
+    "shariah": true
+  },
+  "PWF": {
+    "code": "7134",
+    "short_name": "PWF",
+    "full_name": "PWF CORPORATION BERHAD",
+    "shariah": true
+  },
+  "CLITE": {
+    "code": "0348",
+    "short_name": "CLITE",
+    "full_name": "CHEMLITE INNOVATION BERHAD",
+    "shariah": true
+  },
+  "CEKD": {
+    "code": "0238",
+    "short_name": "CEKD",
+    "full_name": "CEKD BERHAD",
+    "shariah": true
+  },
+  "MGB": {
+    "code": "7595",
+    "short_name": "MGB",
+    "full_name": "MGB BERHAD",
+    "shariah": true
+  },
+  "IOIPG": {
+    "code": "5249",
+    "short_name": "IOIPG",
+    "full_name": "IOI PROPERTIES GROUP BERHAD",
+    "shariah": true
+  },
+  "OCK": {
+    "code": "0172",
+    "short_name": "OCK",
+    "full_name": "OCK GROUP BERHAD",
+    "shariah": true
+  },
+  "LFECORP": {
+    "code": "7170",
+    "short_name": "LFECORP",
+    "full_name": "LFE CORPORATION BHD",
+    "shariah": true
+  },
+  "SUPERLN": {
+    "code": "7235",
+    "short_name": "SUPERLN",
+    "full_name": "SUPERLON HOLDINGS BHD",
+    "shariah": true
+  },
+  "JAG": {
+    "code": "0024",
+    "short_name": "JAG",
+    "full_name": "JAG BERHAD",
+    "shariah": true
+  },
+  "SUPREME": {
+    "code": "0330",
+    "short_name": "SUPREME",
+    "full_name": "SUPREME CONSOLIDATED RESOURCES BHD",
+    "shariah": true
+  },
+  "EPB": {
+    "code": "0317",
+    "short_name": "EPB",
+    "full_name": "EPB GROUP BERHAD",
+    "shariah": true
+  },
+  "RESINTC": {
+    "code": "7232",
+    "short_name": "RESINTC",
+    "full_name": "RESINTECH BERHAD",
+    "shariah": true
+  },
+  "MERSEC": {
+    "code": "0285",
+    "short_name": "MERSEC",
+    "full_name": "MERCURY SECURITIES GROUP BERHAD",
+    "shariah": false
+  },
+  "OKA": {
+    "code": "7140",
+    "short_name": "OKA",
+    "full_name": "OKA CORPORATION BHD",
+    "shariah": true
+  },
+  "AJI": {
+    "code": "2658",
+    "short_name": "AJI",
+    "full_name": "AJINOMOTO (MALAYSIA) BERHAD",
+    "shariah": true
+  },
+  "AYS": {
+    "code": "5021",
+    "short_name": "AYS",
+    "full_name": "AYS VENTURES BERHAD",
+    "shariah": true
+  },
+  "CHINTEK": {
+    "code": "1929",
+    "short_name": "CHINTEK",
+    "full_name": "CHIN TECK PLANTATIONS BERHAD",
+    "shariah": false
+  },
+  "CCK": {
+    "code": "7035",
+    "short_name": "CCK",
+    "full_name": "CCK CONSOLIDATED HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MISC": {
+    "code": "3816",
+    "short_name": "MISC",
+    "full_name": "MISC BERHAD",
+    "shariah": true
+  },
+  "SAPIND": {
+    "code": "7811",
+    "short_name": "SAPIND",
+    "full_name": "SAPURA INDUSTRIAL BERHAD",
+    "shariah": true
+  },
+  "LTKM": {
+    "code": "7085",
+    "short_name": "LTKM",
+    "full_name": "LTKM BERHAD",
+    "shariah": true
+  },
+  "YTL": {
+    "code": "4677",
+    "short_name": "YTL",
+    "full_name": "YTL CORPORATION BERHAD",
+    "shariah": false
+  },
+  "RHONEMA": {
+    "code": "5278",
+    "short_name": "RHONEMA",
+    "full_name": "RHONE MA HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "OSKVI": {
+    "code": "0053",
+    "short_name": "OSKVI",
+    "full_name": "OSK VENTURES INTERNATIONAL BHD",
+    "shariah": false
+  },
+  "ICONIC": {
+    "code": "9113",
+    "short_name": "ICONIC",
+    "full_name": "ICONIC WORLDWIDE BERHAD",
+    "shariah": true
+  },
+  "ANALABS": {
+    "code": "7083",
+    "short_name": "ANALABS",
+    "full_name": "ANALABS RESOURCES BERHAD",
+    "shariah": false
+  },
+  "ASIAPAC": {
+    "code": "4057",
+    "short_name": "ASIAPAC",
+    "full_name": "ASIAN PAC HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "AAI": {
+    "code": "03067",
+    "short_name": "AAI",
+    "full_name": "ASSOCIATED AIR-PAK INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "CHUAN": {
+    "code": "7016",
+    "short_name": "CHUAN",
+    "full_name": "CHUAN HUAT RESOURCES BHD",
+    "shariah": true
+  },
+  "MPI": {
+    "code": "3867",
+    "short_name": "MPI",
+    "full_name": "MALAYSIAN PACIFIC INDUSTRIES",
+    "shariah": true
+  },
+  "ASTINO": {
+    "code": "7162",
+    "short_name": "ASTINO",
+    "full_name": "ASTINO BERHAD",
+    "shariah": true
+  },
+  "MGRC": {
+    "code": "0155",
+    "short_name": "MGRC",
+    "full_name": "MALAYSIAN GENOMICS RESOURCE CENTRE BERHAD",
+    "shariah": true
+  },
+  "TDM": {
+    "code": "2054",
+    "short_name": "TDM",
+    "full_name": "TDM BERHAD",
+    "shariah": true
+  },
+  "PTRANS": {
+    "code": "0186",
+    "short_name": "PTRANS",
+    "full_name": "PERAK TRANSIT BERHAD",
+    "shariah": true
+  },
+  "MJPERAK": {
+    "code": "8141",
+    "short_name": "MJPERAK",
+    "full_name": "MAJUPERAK HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "LAMBO": {
+    "code": "0018",
+    "short_name": "LAMBO",
+    "full_name": "LAMBO GROUP BERHAD",
+    "shariah": false
+  },
+  "REDTONE": {
+    "code": "0032",
+    "short_name": "REDTONE",
+    "full_name": "REDTONE DIGITAL BERHAD",
+    "shariah": true
+  },
+  "MULPHA": {
+    "code": "3905",
+    "short_name": "MULPHA",
+    "full_name": "MULPHA INTERNATIONAL BHD",
+    "shariah": false
+  },
+  "UOADEV": {
+    "code": "5200",
+    "short_name": "UOADEV",
+    "full_name": "UOA DEVELOPMENT BHD",
+    "shariah": true
+  },
+  "CAMRES": {
+    "code": "7128",
+    "short_name": "CAMRES",
+    "full_name": "CAM RESOURCES BHD",
+    "shariah": true
+  },
+  "OFI": {
+    "code": "7107",
+    "short_name": "OFI",
+    "full_name": "ORIENTAL FOOD INDUSTRIES HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "TECHBND": {
+    "code": "5289",
+    "short_name": "TECHBND",
+    "full_name": "TECHBOND GROUP BERHAD",
+    "shariah": false
+  },
+  "MANULFE": {
+    "code": "1058",
+    "short_name": "MANULFE",
+    "full_name": "MANULIFE HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "MAGNUM": {
+    "code": "3859",
+    "short_name": "MAGNUM",
+    "full_name": "MAGNUM BERHAD",
+    "shariah": false
+  },
+  "HOMERIZ": {
+    "code": "5160",
+    "short_name": "HOMERIZ",
+    "full_name": "HOMERITZ CORPORATION BERHAD",
+    "shariah": true
+  },
+  "NCT": {
+    "code": "0056",
+    "short_name": "NCT",
+    "full_name": "NCT ALLIANCE BERHAD",
+    "shariah": true
+  },
+  "EITA": {
+    "code": "5208",
+    "short_name": "EITA",
+    "full_name": "EITA RESOURCES BERHAD",
+    "shariah": true
+  },
+  "T7GLOBAL": {
+    "code": "7228",
+    "short_name": "T7GLOBAL",
+    "full_name": "T7 GLOBAL BERHAD",
+    "shariah": true
+  },
+  "ESCERAM": {
+    "code": "0100",
+    "short_name": "ESCERAM",
+    "full_name": "ES CERAMICS TECHNOLOGY BHD",
+    "shariah": true
+  },
+  "PWROOT": {
+    "code": "7237",
+    "short_name": "PWROOT",
+    "full_name": "POWER ROOT BERHAD",
+    "shariah": true
+  },
+  "UNITRAD": {
+    "code": "0247",
+    "short_name": "UNITRAD",
+    "full_name": "UNITRADE INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "IHH": {
+    "code": "5225",
+    "short_name": "IHH",
+    "full_name": "IHH HEALTHCARE BERHAD",
+    "shariah": true
+  },
+  "SAB": {
+    "code": "5134",
+    "short_name": "SAB",
+    "full_name": "SOUTHERN ACIDS (M) BERHAD",
+    "shariah": false
+  },
+  "TPC": {
+    "code": "7176",
+    "short_name": "TPC",
+    "full_name": "TPC PLUS BHD",
+    "shariah": true
+  },
+  "ECEXCEL": {
+    "code": "5192",
+    "short_name": "ECEXCEL",
+    "full_name": "EC EXCEL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "WANGZNG": {
+    "code": "7203",
+    "short_name": "WANGZNG",
+    "full_name": "WANG-ZHENG BHD",
+    "shariah": true
+  },
+  "YTLREIT": {
+    "code": "5109",
+    "short_name": "YTLREIT",
+    "full_name": "YTL HOSPITALITY REIT",
+    "shariah": false
+  },
+  "UNIQUE": {
+    "code": "0257",
+    "short_name": "UNIQUE",
+    "full_name": "UNIQUE FIRE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "KTI": {
+    "code": "0308",
+    "short_name": "KTI",
+    "full_name": "KTI LANDMARK BERHAD",
+    "shariah": false
+  },
+  "AEON": {
+    "code": "6599",
+    "short_name": "AEON",
+    "full_name": "AEON CO. (M) BHD",
+    "shariah": true
+  },
+  "YTLPOWR": {
+    "code": "6742",
+    "short_name": "YTLPOWR",
+    "full_name": "YTL POWER INTERNATIONAL BHD",
+    "shariah": false
+  },
+  "DAYANG": {
+    "code": "5141",
+    "short_name": "DAYANG",
+    "full_name": "DAYANG ENTERPRISE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "UZMA": {
+    "code": "7250",
+    "short_name": "UZMA",
+    "full_name": "UZMA BHD",
+    "shariah": true
+  },
+  "AGRICOR": {
+    "code": "0309",
+    "short_name": "AGRICOR",
+    "full_name": "AGRICORE CS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "CSCSTEL": {
+    "code": "5094",
+    "short_name": "CSCSTEL",
+    "full_name": "CSC STEEL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "BLDPLNT": {
+    "code": "5069",
+    "short_name": "BLDPLNT",
+    "full_name": "BLD PLANTATION BHD.",
+    "shariah": true
+  },
+  "GENERGY": {
+    "code": "5343",
+    "short_name": "GENERGY",
+    "full_name": "WASCO GREENERGY BERHAD",
+    "shariah": true
+  },
+  "AIMFLEX": {
+    "code": "0209",
+    "short_name": "AIMFLEX",
+    "full_name": "AIMFLEX BERHAD",
+    "shariah": true
+  },
+  "SUNZEN": {
+    "code": "0148",
+    "short_name": "SUNZEN",
+    "full_name": "SUNZEN GROUP BERHAD",
+    "shariah": false
+  },
+  "SCC": {
+    "code": "0158",
+    "short_name": "SCC",
+    "full_name": "SCC HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "JTIASA": {
+    "code": "4383",
+    "short_name": "JTIASA",
+    "full_name": "JAYA TIASA HOLDINGS BHD",
+    "shariah": true
+  },
+  "CEPAT": {
+    "code": "8982",
+    "short_name": "CEPAT",
+    "full_name": "CEPATWAWASAN GROUP BERHAD",
+    "shariah": true
+  },
+  "FAVCO": {
+    "code": "7229",
+    "short_name": "FAVCO",
+    "full_name": "FAVELLE FAVCO BERHAD",
+    "shariah": true
+  },
+  "HIL": {
+    "code": "8443",
+    "short_name": "HIL",
+    "full_name": "HIL INDUSTRIES BHD",
+    "shariah": true
+  },
+  "AVALAND": {
+    "code": "5182",
+    "short_name": "AVALAND",
+    "full_name": "AVALAND BERHAD",
+    "shariah": true
+  },
+  "DOMINAN": {
+    "code": "7169",
+    "short_name": "DOMINAN",
+    "full_name": "DOMINANT ENTERPRISE BERHAD",
+    "shariah": true
+  },
+  "CLMT": {
+    "code": "5180",
+    "short_name": "CLMT",
+    "full_name": "CAPITALAND MALAYSIA TRUST",
+    "shariah": false
+  },
+  "BRIGHT": {
+    "code": "9938",
+    "short_name": "BRIGHT",
+    "full_name": "BRIGHT PACKAGING INDUSTRY BERHAD",
+    "shariah": false
+  },
+  "EDEN": {
+    "code": "7471",
+    "short_name": "EDEN",
+    "full_name": "EDEN INC. BHD",
+    "shariah": true
+  },
+  "AZAMJAYA": {
+    "code": "5329",
+    "short_name": "AZAMJAYA",
+    "full_name": "AZAM JAYA BERHAD",
+    "shariah": true
+  },
+  "HARNLEN": {
+    "code": "7501",
+    "short_name": "HARNLEN",
+    "full_name": "HARN LEN CORPORATION BHD",
+    "shariah": true
+  },
+  "YBS": {
+    "code": "0025",
+    "short_name": "YBS",
+    "full_name": "YBS INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "KEB": {
+    "code": "0481",
+    "short_name": "KEB",
+    "full_name": "KEB BERHAD",
+    "shariah": true
+  },
+  "DPIH": {
+    "code": "0205",
+    "short_name": "DPIH",
+    "full_name": "DPI HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "LEESK": {
+    "code": "8079",
+    "short_name": "LEESK",
+    "full_name": "LEE SWEE KIAT GROUP BERHAD",
+    "shariah": true
+  },
+  "MAHSING": {
+    "code": "8583",
+    "short_name": "MAHSING",
+    "full_name": "MAH SING GROUP BERHAD",
+    "shariah": true
+  },
+  "DSS": {
+    "code": "0269",
+    "short_name": "DSS",
+    "full_name": "DS SIGMA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "DRBHCOM": {
+    "code": "1619",
+    "short_name": "DRBHCOM",
+    "full_name": "DRB-HICOM BERHAD",
+    "shariah": true
+  },
+  "GENP": {
+    "code": "2291",
+    "short_name": "GENP",
+    "full_name": "GENTING PLANTATIONS BERHAD",
+    "shariah": true
+  },
+  "ERDASAN": {
+    "code": "0072",
+    "short_name": "ERDASAN",
+    "full_name": "ERDASAN GROUP BERHAD",
+    "shariah": true
+  },
+  "LAYHONG": {
+    "code": "9385",
+    "short_name": "LAYHONG",
+    "full_name": "LAY HONG BERHAD",
+    "shariah": true
+  },
+  "TEXCHEM": {
+    "code": "8702",
+    "short_name": "TEXCHEM",
+    "full_name": "TEXCHEM RESOURCES BHD",
+    "shariah": true
+  },
+  "PTARAS": {
+    "code": "9598",
+    "short_name": "PTARAS",
+    "full_name": "PINTARAS JAYA BHD",
+    "shariah": true
+  },
+  "AXTERIA": {
+    "code": "7120",
+    "short_name": "AXTERIA",
+    "full_name": "AXTERIA GROUP BERHAD",
+    "shariah": true
+  },
+  "PRIVA": {
+    "code": "0123",
+    "short_name": "PRIVA",
+    "full_name": "PRIVASIA TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "YSPSAH": {
+    "code": "7178",
+    "short_name": "YSPSAH",
+    "full_name": "Y.S.P. SOUTHEAST ASIA HOLDING BERHAD",
+    "shariah": false
+  },
+  "PJBUMI": {
+    "code": "7163",
+    "short_name": "PJBUMI",
+    "full_name": "PJBUMI BERHAD",
+    "shariah": true
+  },
+  "DANCO": {
+    "code": "5276",
+    "short_name": "DANCO",
+    "full_name": "DANCOMECH HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SIMEPROP": {
+    "code": "5288",
+    "short_name": "SIMEPROP",
+    "full_name": "SIME DARBY PROPERTY BERHAD",
+    "shariah": true
+  },
+  "OCB": {
+    "code": "5533",
+    "short_name": "OCB",
+    "full_name": "OCB BERHAD",
+    "shariah": true
+  },
+  "AUMAS": {
+    "code": "0098",
+    "short_name": "AUMAS",
+    "full_name": "AUMAS RESOURCES BERHAD",
+    "shariah": true
+  },
+  "MINOX": {
+    "code": "0288",
+    "short_name": "MINOX",
+    "full_name": "MINOX INTERNATIONAL GROUP BERHAD",
+    "shariah": true
+  },
+  "CPETECH": {
+    "code": "5317",
+    "short_name": "CPETECH",
+    "full_name": "CPE TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "UOAREIT": {
+    "code": "5110",
+    "short_name": "UOAREIT",
+    "full_name": "UOA REAL ESTATE INVESTMENT TRUST",
+    "shariah": false
+  },
+  "PLENITU": {
+    "code": "5075",
+    "short_name": "PLENITU",
+    "full_name": "PLENITUDE BHD",
+    "shariah": true
+  },
+  "BIMB": {
+    "code": "5258",
+    "short_name": "BIMB",
+    "full_name": "BANK ISLAM MALAYSIA BERHAD",
+    "shariah": true
+  },
+  "KKB": {
+    "code": "9466",
+    "short_name": "KKB",
+    "full_name": "KKB ENGINEERING BHD",
+    "shariah": true
+  },
+  "ENGTEX": {
+    "code": "5056",
+    "short_name": "ENGTEX",
+    "full_name": "ENGTEX GROUP BERHAD",
+    "shariah": true
+  },
+  "SSF": {
+    "code": "0287",
+    "short_name": "SSF",
+    "full_name": "SSF HOME GROUP BERHAD",
+    "shariah": true
+  },
+  "CATCHA": {
+    "code": "0173",
+    "short_name": "CATCHA",
+    "full_name": "CATCHA DIGITAL BERHAD",
+    "shariah": true
+  },
+  "MSB": {
+    "code": "0350",
+    "short_name": "MSB",
+    "full_name": "MSB GLOBAL GROUP BERHAD",
+    "shariah": false
+  },
+  "TOPVISN": {
+    "code": "0332",
+    "short_name": "TOPVISN",
+    "full_name": "TOPVISION EYE SPECIALIST BERHAD",
+    "shariah": true
+  },
+  "SEMICO": {
+    "code": "0388",
+    "short_name": "SEMICO",
+    "full_name": "SEMICO CAPITAL BERHAD",
+    "shariah": false
+  },
+  "KOSSAN": {
+    "code": "7153",
+    "short_name": "KOSSAN",
+    "full_name": "KOSSAN RUBBER INDUSTRIES BHD.",
+    "shariah": true
+  },
+  "CIHLDG": {
+    "code": "2828",
+    "short_name": "CIHLDG",
+    "full_name": "C.I. HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "BMS": {
+    "code": "0385",
+    "short_name": "BMS",
+    "full_name": "BMS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "JHM": {
+    "code": "0127",
+    "short_name": "JHM",
+    "full_name": "JHM CONSOLIDATION BHD",
+    "shariah": true
+  },
+  "NSOP": {
+    "code": "2038",
+    "short_name": "NSOP",
+    "full_name": "NEGRI SEMBILAN OIL PALMS BERHAD",
+    "shariah": false
+  },
+  "TOPGLOV": {
+    "code": "7113",
+    "short_name": "TOPGLOV",
+    "full_name": "TOP GLOVE CORPORATION BHD",
+    "shariah": true
+  },
+  "PCCS": {
+    "code": "6068",
+    "short_name": "PCCS",
+    "full_name": "PCCS GROUP BERHAD",
+    "shariah": true
+  },
+  "AGMO": {
+    "code": "0258",
+    "short_name": "AGMO",
+    "full_name": "AGMO HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "LIFTECH": {
+    "code": "0462",
+    "short_name": "LIFTECH",
+    "full_name": "LIFTECH GROUP BERHAD",
+    "shariah": true
+  },
+  "HSPLANT": {
+    "code": "5138",
+    "short_name": "HSPLANT",
+    "full_name": "HAP SENG PLANTATIONS HOLDINGS",
+    "shariah": true
+  },
+  "TSH": {
+    "code": "9059",
+    "short_name": "TSH",
+    "full_name": "TSH RESOURCES BERHAD",
+    "shariah": true
+  },
+  "BINTAI": {
+    "code": "6998",
+    "short_name": "BINTAI",
+    "full_name": "BINTAI KINDEN CORPORATION BERHAD",
+    "shariah": true
+  },
+  "5ER": {
+    "code": "0397",
+    "short_name": "5ER",
+    "full_name": "5E RESOURCES HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "IMASPRO": {
+    "code": "7222",
+    "short_name": "IMASPRO",
+    "full_name": "IMASPRO CORPORATION BHD",
+    "shariah": true
+  },
+  "DENGKIL": {
+    "code": "0347",
+    "short_name": "DENGKIL",
+    "full_name": "WAWASAN DENGKIL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ASM": {
+    "code": "0362",
+    "short_name": "ASM",
+    "full_name": "ASM AUTOMATION GROUP BERHAD",
+    "shariah": true
+  },
+  "JKGLAND": {
+    "code": "6769",
+    "short_name": "JKGLAND",
+    "full_name": "JKG LAND BERHAD",
+    "shariah": false
+  },
+  "UNIMECH": {
+    "code": "7091",
+    "short_name": "UNIMECH",
+    "full_name": "UNIMECH GROUP BHD",
+    "shariah": true
+  },
+  "HWATAI": {
+    "code": "8478",
+    "short_name": "HWATAI",
+    "full_name": "HWA TAI INDUSTRIES BHD",
+    "shariah": true
+  },
+  "TGL": {
+    "code": "9369",
+    "short_name": "TGL",
+    "full_name": "TEO GUAN LEE CORPORATION BHD",
+    "shariah": false
+  },
+  "SCOMNET": {
+    "code": "0001",
+    "short_name": "SCOMNET",
+    "full_name": "SUPERCOMNET TECHNOLOGIES BHD",
+    "shariah": true
+  },
+  "MARCO": {
+    "code": "3514",
+    "short_name": "MARCO",
+    "full_name": "MARCO HOLDINGS BHD",
+    "shariah": false
+  },
+  "TELADAN": {
+    "code": "0230",
+    "short_name": "TELADAN",
+    "full_name": "TELADAN GROUP BERHAD",
+    "shariah": true
+  },
+  "HSSEB": {
+    "code": "0185",
+    "short_name": "HSSEB",
+    "full_name": "HSS ENGINEERS BERHAD",
+    "shariah": true
+  },
+  "MILUX": {
+    "code": "7935",
+    "short_name": "MILUX",
+    "full_name": "MILUX CORPORATION BERHAD",
+    "shariah": true
+  },
+  "HSSBAKERY": {
+    "code": "0460",
+    "short_name": "HSSBAKERY",
+    "full_name": "HSS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "IDEAL": {
+    "code": "9687",
+    "short_name": "IDEAL",
+    "full_name": "IDEAL CAPITAL BERHAD",
+    "shariah": true
+  },
+  "HLCAP": {
+    "code": "5274",
+    "short_name": "HLCAP",
+    "full_name": "HONG LEONG CAPITAL BERHAD",
+    "shariah": false
+  },
+  "KSENG": {
+    "code": "3476",
+    "short_name": "KSENG",
+    "full_name": "KECK SENG (MALAYSIA) BERHAD",
+    "shariah": false
+  },
+  "ALAQAR": {
+    "code": "5116",
+    "short_name": "ALAQAR",
+    "full_name": "AL-'AQAR HEALTHCARE REIT",
+    "shariah": true
+  },
+  "SUNSURIA": {
+    "code": "3743",
+    "short_name": "SUNSURIA",
+    "full_name": "SUNSURIA BERHAD",
+    "shariah": true
+  },
+  "L&G": {
+    "code": "3174",
+    "short_name": "L&G",
+    "full_name": "LAND & GENERAL BERHAD",
+    "shariah": true
+  },
+  "ORIENT": {
+    "code": "4006",
+    "short_name": "ORIENT",
+    "full_name": "ORIENTAL HOLDINGS BHD",
+    "shariah": false
+  },
+  "ARANK": {
+    "code": "7214",
+    "short_name": "ARANK",
+    "full_name": "A-RANK BERHAD",
+    "shariah": true
+  },
+  "BABA": {
+    "code": "03012",
+    "short_name": "BABA",
+    "full_name": "BABA ECO GROUP BERHAD",
+    "shariah": true
+  },
+  "NP": {
+    "code": "03045",
+    "short_name": "NP",
+    "full_name": "NOVELPLUS TECHNOLOGY BERHAD",
+    "shariah": false
+  },
+  "IMPACT": {
+    "code": "0483",
+    "short_name": "IMPACT",
+    "full_name": "IMPACT CAPITAL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SAPRES": {
+    "code": "4596",
+    "short_name": "SAPRES",
+    "full_name": "SAPURA RESOURCES BERHAD",
+    "shariah": true
+  },
+  "PIONEER": {
+    "code": "0471",
+    "short_name": "PIONEER",
+    "full_name": "PIONEER HEAT HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MBL": {
+    "code": "5152",
+    "short_name": "MBL",
+    "full_name": "MUAR BAN LEE GROUP BERHAD",
+    "shariah": true
+  },
+  "PANTECH": {
+    "code": "5125",
+    "short_name": "PANTECH",
+    "full_name": "PANTECH GROUP HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "TASCO": {
+    "code": "5140",
+    "short_name": "TASCO",
+    "full_name": "TASCO BERHAD",
+    "shariah": true
+  },
+  "TECHSTORE": {
+    "code": "0343",
+    "short_name": "TECHSTORE",
+    "full_name": "TECHSTORE BERHAD",
+    "shariah": true
+  },
+  "KTC": {
+    "code": "0180",
+    "short_name": "KTC",
+    "full_name": "KIM TECK CHEONG CONSOLIDATED BERHAD",
+    "shariah": true
+  },
+  "SEM": {
+    "code": "5250",
+    "short_name": "SEM",
+    "full_name": "7-ELEVEN MALAYSIA HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "LBS": {
+    "code": "5789",
+    "short_name": "LBS",
+    "full_name": "LBS BINA GROUP BERHAD",
+    "shariah": true
+  },
+  "CRESBLD": {
+    "code": "8591",
+    "short_name": "CRESBLD",
+    "full_name": "CREST BUILDER HOLDINGS BHD",
+    "shariah": true
+  },
+  "BIPORT": {
+    "code": "5032",
+    "short_name": "BIPORT",
+    "full_name": "BINTULU PORT HOLDINGS BHD",
+    "shariah": true
+  },
+  "SHANG": {
+    "code": "5517",
+    "short_name": "SHANG",
+    "full_name": "SHANGRI-LA HOTELS (M) BHD",
+    "shariah": false
+  },
+  "MEGAFB": {
+    "code": "5327",
+    "short_name": "MEGAFB",
+    "full_name": "MEGA FORTRIS BERHAD",
+    "shariah": true
+  },
+  "BKAWAN": {
+    "code": "1899",
+    "short_name": "BKAWAN",
+    "full_name": "BATU KAWAN BERHAD",
+    "shariah": true
+  },
+  "HAPSENG": {
+    "code": "3034",
+    "short_name": "HAPSENG",
+    "full_name": "HAP SENG CONSOLIDATED BERHAD",
+    "shariah": false
+  },
+  "LEONFB": {
+    "code": "5232",
+    "short_name": "LEONFB",
+    "full_name": "LEON FUAT BERHAD",
+    "shariah": true
+  },
+  "HALLSON": {
+    "code": "7617",
+    "short_name": "HALLSON",
+    "full_name": "HALLSON GROUP BERHAD",
+    "shariah": true
+  },
+  "MYNEWS": {
+    "code": "5275",
+    "short_name": "MYNEWS",
+    "full_name": "MYNEWS HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "SKYWLD": {
+    "code": "5315",
+    "short_name": "SKYWLD",
+    "full_name": "SKYWORLD DEVELOPMENT BERHAD",
+    "shariah": true
+  },
+  "AMTEL": {
+    "code": "7031",
+    "short_name": "AMTEL",
+    "full_name": "AMTEL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ELKDESA": {
+    "code": "5228",
+    "short_name": "ELKDESA",
+    "full_name": "ELK-DESA RESOURCES BERHAD",
+    "shariah": false
+  },
+  "EFORCE": {
+    "code": "0065",
+    "short_name": "EFORCE",
+    "full_name": "EXCEL FORCE MSC BERHAD",
+    "shariah": true
+  },
+  "APM": {
+    "code": "5015",
+    "short_name": "APM",
+    "full_name": "APM AUTOMOTIVE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "IGBCR": {
+    "code": "5299",
+    "short_name": "IGBCR",
+    "full_name": "IGB COMMERCIAL REAL ESTATE INVESTMENT TRUST",
+    "shariah": false
+  },
+  "HPMT": {
+    "code": "5291",
+    "short_name": "HPMT",
+    "full_name": "HPMT HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MAXIM": {
+    "code": "4022",
+    "short_name": "MAXIM",
+    "full_name": "MAXIM GLOBAL BERHAD",
+    "shariah": true
+  },
+  "BCB": {
+    "code": "6602",
+    "short_name": "BCB",
+    "full_name": "BCB BERHAD",
+    "shariah": true
+  },
+  "M&A": {
+    "code": "7082",
+    "short_name": "M&A",
+    "full_name": "M & A EQUITY HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "SUCCESS": {
+    "code": "7207",
+    "short_name": "SUCCESS",
+    "full_name": "SUCCESS TRANSFORMER CORPORATION BERHAD",
+    "shariah": true
+  },
+  "NGGB": {
+    "code": "7241",
+    "short_name": "NGGB",
+    "full_name": "NEXTGREEN GLOBAL BERHAD",
+    "shariah": true
+  },
+  "INARI": {
+    "code": "0166",
+    "short_name": "INARI",
+    "full_name": "INARI AMERTRON BERHAD",
+    "shariah": true
+  },
+  "PRESTAR": {
+    "code": "9873",
+    "short_name": "PRESTAR",
+    "full_name": "PRESTAR RESOURCES BHD",
+    "shariah": true
+  },
+  "ATRIUM": {
+    "code": "5130",
+    "short_name": "ATRIUM",
+    "full_name": "ATRIUM REAL ESTATE INVESTMENT TRUST",
+    "shariah": false
+  },
+  "FEYTECH": {
+    "code": "5322",
+    "short_name": "FEYTECH",
+    "full_name": "FEYTECH HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "TNLOGIS": {
+    "code": "8397",
+    "short_name": "TNLOGIS",
+    "full_name": "TIONG NAM LOGISTICS HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "KHB": {
+    "code": "0322",
+    "short_name": "KHB",
+    "full_name": "KHPT HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ARK": {
+    "code": "7007",
+    "short_name": "ARK",
+    "full_name": "ARK RESOURCES HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "HPPHB": {
+    "code": "0228",
+    "short_name": "HPPHB",
+    "full_name": "HPP HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "CITAGLB": {
+    "code": "7245",
+    "short_name": "CITAGLB",
+    "full_name": "CITAGLOBAL BERHAD",
+    "shariah": true
+  },
+  "LPCGRP": {
+    "code": "03065",
+    "short_name": "LPCGRP",
+    "full_name": "LPC GROUP BERHAD",
+    "shariah": true
+  },
+  "EPICON": {
+    "code": "4847",
+    "short_name": "EPICON",
+    "full_name": "EPICON BERHAD",
+    "shariah": true
+  },
+  "RAPID": {
+    "code": "7765",
+    "short_name": "RAPID",
+    "full_name": "RAPID SYNERGY BHD",
+    "shariah": true
+  },
+  "ARMADA": {
+    "code": "5210",
+    "short_name": "ARMADA",
+    "full_name": "BUMI ARMADA BERHAD",
+    "shariah": true
+  },
+  "MIDTOWN": {
+    "code": "0177",
+    "short_name": "MIDTOWN",
+    "full_name": "MIDTOWN GROUP BERHAD",
+    "shariah": true
+  },
+  "MBRIGHT": {
+    "code": "2097",
+    "short_name": "MBRIGHT",
+    "full_name": "META BRIGHT GROUP BERHAD",
+    "shariah": true
+  },
+  "AJIYA": {
+    "code": "7609",
+    "short_name": "AJIYA",
+    "full_name": "AJIYA BERHAD",
+    "shariah": false
+  },
+  "CHINHIN": {
+    "code": "5273",
+    "short_name": "CHINHIN",
+    "full_name": "CHIN HIN GROUP BERHAD",
+    "shariah": true
+  },
+  "ACO": {
+    "code": "0218",
+    "short_name": "ACO",
+    "full_name": "ACO GROUP BERHAD",
+    "shariah": true
+  },
+  "BEDI": {
+    "code": "6378",
+    "short_name": "BEDI",
+    "full_name": "BEDI BERHAD",
+    "shariah": true
+  },
+  "DKLS": {
+    "code": "7528",
+    "short_name": "DKLS",
+    "full_name": "DKLS INDUSTRIES BHD",
+    "shariah": true
+  },
+  "FIAMMA": {
+    "code": "6939",
+    "short_name": "FIAMMA",
+    "full_name": "FIAMMA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "VELESTO": {
+    "code": "5243",
+    "short_name": "VELESTO",
+    "full_name": "VELESTO ENERGY BERHAD",
+    "shariah": true
+  },
+  "SENTRAL": {
+    "code": "5123",
+    "short_name": "SENTRAL",
+    "full_name": "SENTRAL REIT",
+    "shariah": false
+  },
+  "SFPTECH": {
+    "code": "0251",
+    "short_name": "SFPTECH",
+    "full_name": "SFP TECH HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "AMFIRST": {
+    "code": "5120",
+    "short_name": "AMFIRST",
+    "full_name": "AMFIRST REAL ESTATE INVESTMENT TRUST",
+    "shariah": false
+  },
+  "GLOTEC": {
+    "code": "5220",
+    "short_name": "GLOTEC",
+    "full_name": "GLOBALTEC FORMATION BERHAD",
+    "shariah": true
+  },
+  "SMISCOR": {
+    "code": "7132",
+    "short_name": "SMISCOR",
+    "full_name": "SMIS CORPORATION BHD",
+    "shariah": false
+  },
+  "MUHIBAH": {
+    "code": "5703",
+    "short_name": "MUHIBAH",
+    "full_name": "MUHIBBAH ENGINEERING (M) BHD",
+    "shariah": true
+  },
+  "AFFIN": {
+    "code": "5185",
+    "short_name": "AFFIN",
+    "full_name": "AFFIN BANK BERHAD",
+    "shariah": false
+  },
+  "SCB": {
+    "code": "0316",
+    "short_name": "SCB",
+    "full_name": "SIK CHEONG BERHAD",
+    "shariah": true
+  },
+  "ADVCON": {
+    "code": "5281",
+    "short_name": "ADVCON",
+    "full_name": "ADVANCECON HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "APPASIA": {
+    "code": "0119",
+    "short_name": "APPASIA",
+    "full_name": "APPASIA BERHAD",
+    "shariah": false
+  },
+  "CGB": {
+    "code": "8052",
+    "short_name": "CGB",
+    "full_name": "CENTRAL GLOBAL BERHAD",
+    "shariah": true
+  },
+  "PANAMY": {
+    "code": "3719",
+    "short_name": "PANAMY",
+    "full_name": "PANASONIC MANUFACTURING MALAYSIA BERHAD",
+    "shariah": false
+  },
+  "PMW": {
+    "code": "0379",
+    "short_name": "PMW",
+    "full_name": "PMW INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "TEKSENG": {
+    "code": "7200",
+    "short_name": "TEKSENG",
+    "full_name": "TEK SENG HOLDINGS BHD",
+    "shariah": true
+  },
+  "SUM": {
+    "code": "0459",
+    "short_name": "SUM",
+    "full_name": "SUM TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "SAM": {
+    "code": "9822",
+    "short_name": "SAM",
+    "full_name": "SAM ENGINEERING & EQUIPMENT (M) BERHAD",
+    "shariah": true
+  },
+  "RSAWIT": {
+    "code": "5113",
+    "short_name": "RSAWIT",
+    "full_name": "RIMBUNAN SAWIT BERHAD",
+    "shariah": true
+  },
+  "EPMB": {
+    "code": "7773",
+    "short_name": "EPMB",
+    "full_name": "EP MANUFACTURING BHD",
+    "shariah": true
+  },
+  "KPPROP": {
+    "code": "7077",
+    "short_name": "KPPROP",
+    "full_name": "KERJAYA PROSPEK PROPERTY BERHAD",
+    "shariah": true
+  },
+  "TAMBUN": {
+    "code": "5191",
+    "short_name": "TAMBUN",
+    "full_name": "TAMBUN INDAH LAND BERHAD",
+    "shariah": true
+  },
+  "SDCG": {
+    "code": "0321",
+    "short_name": "SDCG",
+    "full_name": "SOLAR DISTRICT COOLING GROUP BERHAD",
+    "shariah": true
+  },
+  "WEGMANS": {
+    "code": "0197",
+    "short_name": "WEGMANS",
+    "full_name": "WEGMANS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MENANG": {
+    "code": "1694",
+    "short_name": "MENANG",
+    "full_name": "MENANG CORPORATION (M) BERHAD",
+    "shariah": true
+  },
+  "MENTIGA": {
+    "code": "5223",
+    "short_name": "MENTIGA",
+    "full_name": "MENTIGA CORPORATION BHD",
+    "shariah": true
+  },
+  "ELSA": {
+    "code": "0458",
+    "short_name": "ELSA",
+    "full_name": "ELSA BERHAD",
+    "shariah": true
+  },
+  "N2N": {
+    "code": "0108",
+    "short_name": "N2N",
+    "full_name": "N2N CONNECT BHD",
+    "shariah": false
+  },
+  "AEMULUS": {
+    "code": "0181",
+    "short_name": "AEMULUS",
+    "full_name": "AEMULUS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "HIGHTEC": {
+    "code": "7033",
+    "short_name": "HIGHTEC",
+    "full_name": "KUMPULAN H & L HIGH-TECH BERHAD",
+    "shariah": true
+  },
+  "HARTA": {
+    "code": "5168",
+    "short_name": "HARTA",
+    "full_name": "HARTALEGA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ALRICH": {
+    "code": "0079",
+    "short_name": "ALRICH",
+    "full_name": "ALDRICH RESOURCES BERHAD",
+    "shariah": true
+  },
+  "UMSNGB": {
+    "code": "7227",
+    "short_name": "UMSNGB",
+    "full_name": "UMS-NEIKEN GROUP BHD",
+    "shariah": true
+  },
+  "BFIELD": {
+    "code": "0470",
+    "short_name": "BFIELD",
+    "full_name": "BUTTERFIELD FB BERHAD",
+    "shariah": true
+  },
+  "SHL": {
+    "code": "6017",
+    "short_name": "SHL",
+    "full_name": "SHL CONSOLIDATED BHD",
+    "shariah": false
+  },
+  "TONGHER": {
+    "code": "5010",
+    "short_name": "TONGHER",
+    "full_name": "TONG HERR RESOURCES BHD",
+    "shariah": true
+  },
+  "CCIB": {
+    "code": "03053",
+    "short_name": "CCIB",
+    "full_name": "CC INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "SWIFT": {
+    "code": "5303",
+    "short_name": "SWIFT",
+    "full_name": "SWIFT HAULAGE BERHAD",
+    "shariah": true
+  },
+  "EMITS": {
+    "code": "0486",
+    "short_name": "EMITS",
+    "full_name": "EMITS BERHAD",
+    "shariah": true
+  },
+  "EAH": {
+    "code": "0154",
+    "short_name": "EAH",
+    "full_name": "EA HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "PARAGON": {
+    "code": "9407",
+    "short_name": "PARAGON",
+    "full_name": "PARAGON UNION BERHAD",
+    "shariah": true
+  },
+  "WTS": {
+    "code": "0050",
+    "short_name": "WTS",
+    "full_name": "WTS CAPITAL BERHAD",
+    "shariah": true
+  },
+  "XL": {
+    "code": "7121",
+    "short_name": "XL",
+    "full_name": "XL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "GDGROUP": {
+    "code": "0398",
+    "short_name": "GDGROUP",
+    "full_name": "GOLDEN DESTINATIONS GROUP BERHAD",
+    "shariah": true
+  },
+  "CYL": {
+    "code": "7157",
+    "short_name": "CYL",
+    "full_name": "CYL CORPORATION BERHAD",
+    "shariah": true
+  },
+  "VIS": {
+    "code": "0120",
+    "short_name": "VIS",
+    "full_name": "VISDYNAMICS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MTAG": {
+    "code": "0213",
+    "short_name": "MTAG",
+    "full_name": "MTAG GROUP BERHAD",
+    "shariah": true
+  },
+  "HEXIND": {
+    "code": "0161",
+    "short_name": "HEXIND",
+    "full_name": "HEXTAR INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "WILLOW": {
+    "code": "0008",
+    "short_name": "WILLOW",
+    "full_name": "WILLOWNEX BERHAD",
+    "shariah": true
+  },
+  "HHHCORP": {
+    "code": "0160",
+    "short_name": "HHHCORP",
+    "full_name": "HIAP HUAT HOLDINGS BHD",
+    "shariah": true
+  },
+  "KENANGA": {
+    "code": "6483",
+    "short_name": "KENANGA",
+    "full_name": "KENANGA INVESTMENT BANK BERHAD",
+    "shariah": false
+  },
+  "HEXCAP": {
+    "code": "0035",
+    "short_name": "HEXCAP",
+    "full_name": "HEXTAR CAPITAL BERHAD",
+    "shariah": false
+  },
+  "SASBADI": {
+    "code": "5252",
+    "short_name": "SASBADI",
+    "full_name": "SASBADI HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "GLOMAC": {
+    "code": "5020",
+    "short_name": "GLOMAC",
+    "full_name": "GLOMAC BERHAD",
+    "shariah": true
+  },
+  "POLYMER": {
+    "code": "0381",
+    "short_name": "POLYMER",
+    "full_name": "POLYMER LINK HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "LYSAGHT": {
+    "code": "9199",
+    "short_name": "LYSAGHT",
+    "full_name": "LYSAGHT GALVANIZED STEEL BHD",
+    "shariah": false
+  },
+  "JSSOLAR": {
+    "code": "0369",
+    "short_name": "JSSOLAR",
+    "full_name": "JS SOLAR HOLDING BERHAD",
+    "shariah": true
+  },
+  "TWL": {
+    "code": "7079",
+    "short_name": "TWL",
+    "full_name": "TWL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "PHARMA": {
+    "code": "7081",
+    "short_name": "PHARMA",
+    "full_name": "PHARMANIAGA BERHAD",
+    "shariah": true
+  },
+  "SPSETIA": {
+    "code": "8664",
+    "short_name": "SPSETIA",
+    "full_name": "S P SETIA BERHAD",
+    "shariah": true
+  },
+  "KPS": {
+    "code": "5843",
+    "short_name": "KPS",
+    "full_name": "KUMPULAN PERANGSANG SELANGOR BERHAD",
+    "shariah": true
+  },
+  "ALSREIT": {
+    "code": "5269",
+    "short_name": "ALSREIT",
+    "full_name": "AL-SALAM REAL ESTATE INVESTMENT TRUST",
+    "shariah": true
+  },
+  "Y&G": {
+    "code": "7003",
+    "short_name": "Y&G",
+    "full_name": "Y&G CORPORATION BHD",
+    "shariah": true
+  },
+  "RADIUM": {
+    "code": "5313",
+    "short_name": "RADIUM",
+    "full_name": "RADIUM DEVELOPMENT BERHAD",
+    "shariah": true
+  },
+  "UNISEM": {
+    "code": "5005",
+    "short_name": "UNISEM",
+    "full_name": "UNISEM (M) BERHAD",
+    "shariah": true
+  },
+  "TURIYA": {
+    "code": "4359",
+    "short_name": "TURIYA",
+    "full_name": "TURIYA BERHAD",
+    "shariah": true
+  },
+  "SBAGAN": {
+    "code": "2569",
+    "short_name": "SBAGAN",
+    "full_name": "SUNGEI BAGAN RUBBER CO (M) BHD",
+    "shariah": false
+  },
+  "NEXGRAM": {
+    "code": "0096",
+    "short_name": "NEXGRAM",
+    "full_name": "NEXGRAM HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "KESM": {
+    "code": "9334",
+    "short_name": "KESM",
+    "full_name": "KESM INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "NHFATT": {
+    "code": "7060",
+    "short_name": "NHFATT",
+    "full_name": "NEW HOONG FATT HOLDINGS BHD",
+    "shariah": true
+  },
+  "CEB": {
+    "code": "5311",
+    "short_name": "CEB",
+    "full_name": "CAPE EMS BERHAD",
+    "shariah": false
+  },
+  "ASIAPLY": {
+    "code": "0105",
+    "short_name": "ASIAPLY",
+    "full_name": "ASIA POLY HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "TIENWAH": {
+    "code": "7374",
+    "short_name": "TIENWAH",
+    "full_name": "TIEN WAH PRESS HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "EURO": {
+    "code": "7208",
+    "short_name": "EURO",
+    "full_name": "EURO HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "INGENIEU": {
+    "code": "5178",
+    "short_name": "INGENIEU",
+    "full_name": "INGENIEUR GUDANG BERHAD",
+    "shariah": true
+  },
+  "HM": {
+    "code": "0060",
+    "short_name": "HM",
+    "full_name": "HARVEST MIRACLE CAPITAL BERHAD",
+    "shariah": true
+  },
+  "SYCAL": {
+    "code": "9717",
+    "short_name": "SYCAL",
+    "full_name": "SYCAL VENTURES BHD",
+    "shariah": true
+  },
+  "IBHD": {
+    "code": "4251",
+    "short_name": "IBHD",
+    "full_name": "I-BERHAD",
+    "shariah": true
+  },
+  "BESHOM": {
+    "code": "7668",
+    "short_name": "BESHOM",
+    "full_name": "BESHOM HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "BJASSET": {
+    "code": "3239",
+    "short_name": "BJASSET",
+    "full_name": "BERJAYA ASSETS BERHAD",
+    "shariah": false
+  },
+  "SUNVIEW": {
+    "code": "0262",
+    "short_name": "SUNVIEW",
+    "full_name": "SUNVIEW GROUP BERHAD",
+    "shariah": true
+  },
+  "UPA": {
+    "code": "7757",
+    "short_name": "UPA",
+    "full_name": "UPA CORPORATION BHD",
+    "shariah": true
+  },
+  "YEWLEE": {
+    "code": "0248",
+    "short_name": "YEWLEE",
+    "full_name": "YEW LEE PACIFIC GROUP BERHAD",
+    "shariah": true
+  },
+  "ELSOFT": {
+    "code": "0090",
+    "short_name": "ELSOFT",
+    "full_name": "ELSOFT RESEARCH BERHAD",
+    "shariah": true
+  },
+  "HEKTAR": {
+    "code": "5121",
+    "short_name": "HEKTAR",
+    "full_name": "HEKTAR REITS",
+    "shariah": false
+  },
+  "TITIJYA": {
+    "code": "5239",
+    "short_name": "TITIJYA",
+    "full_name": "TITIJAYA LAND BERHAD",
+    "shariah": true
+  },
+  "TMCLIFE": {
+    "code": "0101",
+    "short_name": "TMCLIFE",
+    "full_name": "TMC LIFE SCIENCES BHD",
+    "shariah": true
+  },
+  "SOLID": {
+    "code": "5242",
+    "short_name": "SOLID",
+    "full_name": "SOLID AUTOMOTIVE BERHAD",
+    "shariah": true
+  },
+  "ASTEEL": {
+    "code": "7020",
+    "short_name": "ASTEEL",
+    "full_name": "ASTEEL GROUP BERHAD",
+    "shariah": true
+  },
+  "TAGHILL": {
+    "code": "0241",
+    "short_name": "TAGHILL",
+    "full_name": "TAGHILL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "CWG": {
+    "code": "9423",
+    "short_name": "CWG",
+    "full_name": "CWG HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "TRIMODE": {
+    "code": "0199",
+    "short_name": "TRIMODE",
+    "full_name": "TRI-MODE SYSTEM (M) BERHAD",
+    "shariah": true
+  },
+  "EUPE": {
+    "code": "6815",
+    "short_name": "EUPE",
+    "full_name": "EUPE CORPORATION BERHAD",
+    "shariah": true
+  },
+  "TURBO": {
+    "code": "5167",
+    "short_name": "TURBO",
+    "full_name": "TURBO-MECH BERHAD",
+    "shariah": false
+  },
+  "KLUANG": {
+    "code": "2453",
+    "short_name": "KLUANG",
+    "full_name": "KLUANG RUBBER COMPANY (MALAYA) BERHAD",
+    "shariah": false
+  },
+  "PDZ": {
+    "code": "6254",
+    "short_name": "PDZ",
+    "full_name": "PDZ HOLDINGS BHD",
+    "shariah": false
+  },
+  "CARLORINO": {
+    "code": "0335",
+    "short_name": "CARLORINO",
+    "full_name": "CARLO RINO GROUP BERHAD",
+    "shariah": true
+  },
+  "MYCRON": {
+    "code": "5087",
+    "short_name": "MYCRON",
+    "full_name": "MYCRON STEEL BHD",
+    "shariah": true
+  },
+  "VELOCITY": {
+    "code": "7165",
+    "short_name": "VELOCITY",
+    "full_name": "VELOCITY CAPITAL PARTNER BERHAD",
+    "shariah": false
+  },
+  "KGW": {
+    "code": "0282",
+    "short_name": "KGW",
+    "full_name": "KGW GROUP BERHAD",
+    "shariah": true
+  },
+  "NAIM": {
+    "code": "5073",
+    "short_name": "NAIM",
+    "full_name": "NAIM HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MINHO": {
+    "code": "5576",
+    "short_name": "MINHO",
+    "full_name": "MINHO (M) BHD",
+    "shariah": true
+  },
+  "MUDAJYA": {
+    "code": "5085",
+    "short_name": "MUDAJYA",
+    "full_name": "MUDAJAYA GROUP BERHAD",
+    "shariah": true
+  },
+  "TWRREIT": {
+    "code": "5111",
+    "short_name": "TWRREIT",
+    "full_name": "TOWER REAL ESTATE INVESTMENT TRUST",
+    "shariah": false
+  },
+  "EVOCOM": {
+    "code": "0473",
+    "short_name": "EVOCOM",
+    "full_name": "EVOCOM BERHAD",
+    "shariah": true
+  },
+  "CJCEN": {
+    "code": "7117",
+    "short_name": "CJCEN",
+    "full_name": "CJ CENTURY LOGISTICS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "CMSB": {
+    "code": "2852",
+    "short_name": "CMSB",
+    "full_name": "CAHYA MATA SARAWAK BERHAD",
+    "shariah": true
+  },
+  "COSMOS": {
+    "code": "0261",
+    "short_name": "COSMOS",
+    "full_name": "COSMOS TECHNOLOGY INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "MALTON": {
+    "code": "6181",
+    "short_name": "MALTON",
+    "full_name": "MALTON BERHAD",
+    "shariah": true
+  },
+  "UNIOLEO": {
+    "code": "0489",
+    "short_name": "UNIOLEO",
+    "full_name": "UNIOLEO HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "SURIA": {
+    "code": "6521",
+    "short_name": "SURIA",
+    "full_name": "SURIA CAPITAL HOLDINGS BHD",
+    "shariah": true
+  },
+  "DCHCARE": {
+    "code": "0283",
+    "short_name": "DCHCARE",
+    "full_name": "DC HEALTHCARE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ENEST": {
+    "code": "0467",
+    "short_name": "ENEST",
+    "full_name": "ENEST GROUP BERHAD",
+    "shariah": true
+  },
+  "NOVATECH": {
+    "code": "0017",
+    "short_name": "NOVATECH",
+    "full_name": "NOVA TECHNOLOGY SERVICES BERHAD",
+    "shariah": true
+  },
+  "ARKA": {
+    "code": "7218",
+    "short_name": "ARKA",
+    "full_name": "ARKA BERHAD",
+    "shariah": true
+  },
+  "CANONE": {
+    "code": "5105",
+    "short_name": "CANONE",
+    "full_name": "CAN-ONE BHD",
+    "shariah": false
+  },
+  "IJM": {
+    "code": "3336",
+    "short_name": "IJM",
+    "full_name": "IJM CORPORATION BERHAD",
+    "shariah": true
+  },
+  "FIHB": {
+    "code": "8605",
+    "short_name": "FIHB",
+    "full_name": "FEDERAL INTERNATIONAL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "WELLS": {
+    "code": "0271",
+    "short_name": "WELLS",
+    "full_name": "WELLSPIRE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MEDIA": {
+    "code": "4502",
+    "short_name": "MEDIA",
+    "full_name": "MEDIA PRIMA BERHAD",
+    "shariah": false
+  },
+  "MESTRON": {
+    "code": "0207",
+    "short_name": "MESTRON",
+    "full_name": "MESTRON HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "GENM": {
+    "code": "4715",
+    "short_name": "GENM",
+    "full_name": "GENTING MALAYSIA BERHAD",
+    "shariah": false
+  },
+  "MASTER": {
+    "code": "7029",
+    "short_name": "MASTER",
+    "full_name": "MASTER-PACK GROUP BERHAD",
+    "shariah": true
+  },
+  "GMUTUAL": {
+    "code": "9962",
+    "short_name": "GMUTUAL",
+    "full_name": "GROMUTUAL BHD",
+    "shariah": true
+  },
+  "TUNEPRO": {
+    "code": "5230",
+    "short_name": "TUNEPRO",
+    "full_name": "TUNE PROTECT GROUP BERHAD",
+    "shariah": false
+  },
+  "TASHIN": {
+    "code": "0211",
+    "short_name": "TASHIN",
+    "full_name": "TASHIN HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ATLAN": {
+    "code": "7048",
+    "short_name": "ATLAN",
+    "full_name": "ATLAN HOLDINGS BHD",
+    "shariah": false
+  },
+  "RT": {
+    "code": "0461",
+    "short_name": "RT",
+    "full_name": "RT PASTRY HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "ASIAFLE": {
+    "code": "7129",
+    "short_name": "ASIAFLE",
+    "full_name": "ASIA FILE CORPORATION BHD",
+    "shariah": false
+  },
+  "UMS": {
+    "code": "7137",
+    "short_name": "UMS",
+    "full_name": "UMS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "GEOHAN": {
+    "code": "5345",
+    "short_name": "GEOHAN",
+    "full_name": "GEOHAN CORPORATION BERHAD",
+    "shariah": true
+  },
+  "UEMS": {
+    "code": "5148",
+    "short_name": "UEMS",
+    "full_name": "UEM SUNRISE BERHAD",
+    "shariah": true
+  },
+  "SEAL": {
+    "code": "4286",
+    "short_name": "SEAL",
+    "full_name": "SEAL INCORPORATED BERHAD",
+    "shariah": true
+  },
+  "OFB": {
+    "code": "0312",
+    "short_name": "OFB",
+    "full_name": "OCEAN FRESH BERHAD",
+    "shariah": true
+  },
+  "AXIATA": {
+    "code": "6888",
+    "short_name": "AXIATA",
+    "full_name": "AXIATA GROUP BERHAD",
+    "shariah": true
+  },
+  "KEN": {
+    "code": "7323",
+    "short_name": "KEN",
+    "full_name": "KEN HOLDINGS BHD",
+    "shariah": false
+  },
+  "L&PBHD": {
+    "code": "0268",
+    "short_name": "L&PBHD",
+    "full_name": "L&P GLOBAL BERHAD",
+    "shariah": true
+  },
+  "BERTAM": {
+    "code": "9814",
+    "short_name": "BERTAM",
+    "full_name": "BERTAM ALLIANCE BERHAD",
+    "shariah": true
+  },
+  "BONIA": {
+    "code": "9288",
+    "short_name": "BONIA",
+    "full_name": "BONIA CORPORATION BERHAD",
+    "shariah": true
+  },
+  "IFCAMSC": {
+    "code": "0023",
+    "short_name": "IFCAMSC",
+    "full_name": "IFCA MSC BERHAD",
+    "shariah": true
+  },
+  "DPS": {
+    "code": "7198",
+    "short_name": "DPS",
+    "full_name": "DPS RESOURCES BERHAD",
+    "shariah": true
+  },
+  "SMART": {
+    "code": "0306",
+    "short_name": "SMART",
+    "full_name": "SMART ASIA CHEMICAL BHD",
+    "shariah": true
+  },
+  "KYM": {
+    "code": "8362",
+    "short_name": "KYM",
+    "full_name": "KYM HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "DNONCE": {
+    "code": "7114",
+    "short_name": "DNONCE",
+    "full_name": "D'NONCE TECHNOLOGY BHD",
+    "shariah": true
+  },
+  "MBSB": {
+    "code": "1171",
+    "short_name": "MBSB",
+    "full_name": "MBSB BERHAD",
+    "shariah": true
+  },
+  "NATGATE": {
+    "code": "0270",
+    "short_name": "NATGATE",
+    "full_name": "NATIONGATE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SCBUILD": {
+    "code": "0109",
+    "short_name": "SCBUILD",
+    "full_name": "SC ESTATE BUILDER BERHAD",
+    "shariah": true
+  },
+  "MATANG": {
+    "code": "0189",
+    "short_name": "MATANG",
+    "full_name": "MATANG BERHAD",
+    "shariah": false
+  },
+  "ECOFIRS": {
+    "code": "3557",
+    "short_name": "ECOFIRS",
+    "full_name": "ECOFIRST CONSOLIDATED BHD",
+    "shariah": true
+  },
+  "RVIEW": {
+    "code": "2542",
+    "short_name": "RVIEW",
+    "full_name": "RIVERVIEW RUBBER ESTATES BERHAD",
+    "shariah": true
+  },
+  "MUH": {
+    "code": "9539",
+    "short_name": "MUH",
+    "full_name": "MULTI-USAGE HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "LBICAP": {
+    "code": "8494",
+    "short_name": "LBICAP",
+    "full_name": "LBI CAPITAL BHD",
+    "shariah": true
+  },
+  "APEX": {
+    "code": "5088",
+    "short_name": "APEX",
+    "full_name": "APEX EQUITY HOLDINGS BHD",
+    "shariah": false
+  },
+  "GDEX": {
+    "code": "0078",
+    "short_name": "GDEX",
+    "full_name": "GDEX BERHAD",
+    "shariah": true
+  },
+  "JAKS": {
+    "code": "4723",
+    "short_name": "JAKS",
+    "full_name": "JAKS RESOURCES BERHAD",
+    "shariah": true
+  },
+  "TRC": {
+    "code": "5054",
+    "short_name": "TRC",
+    "full_name": "TRC SYNERGY BHD",
+    "shariah": true
+  },
+  "SHCHAN": {
+    "code": "4316",
+    "short_name": "SHCHAN",
+    "full_name": "SIN HENG CHAN (MALAYA) BERHAD",
+    "shariah": true
+  },
+  "LOTUS": {
+    "code": "8303",
+    "short_name": "LOTUS",
+    "full_name": "LOTUS KFM BERHAD",
+    "shariah": true
+  },
+  "ARREIT": {
+    "code": "5127",
+    "short_name": "ARREIT",
+    "full_name": "AMANAHRAYA REITS",
+    "shariah": false
+  },
+  "SUNLOGY": {
+    "code": "0345",
+    "short_name": "SUNLOGY",
+    "full_name": "ES SUNLOGY BERHAD",
+    "shariah": true
+  },
+  "MALAKOF": {
+    "code": "5264",
+    "short_name": "MALAKOF",
+    "full_name": "MALAKOFF CORPORATION BERHAD",
+    "shariah": true
+  },
+  "OGM": {
+    "code": "0389",
+    "short_name": "OGM",
+    "full_name": "ONE GASMASTER HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "FIMACOR": {
+    "code": "3107",
+    "short_name": "FIMACOR",
+    "full_name": "FIMA CORPORATION BERHAD",
+    "shariah": true
+  },
+  "SYMLIFE": {
+    "code": "1538",
+    "short_name": "SYMLIFE",
+    "full_name": "SYMPHONY LIFE BERHAD",
+    "shariah": true
+  },
+  "PARKWD": {
+    "code": "2682",
+    "short_name": "PARKWD",
+    "full_name": "PARKWOOD HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "KHIND": {
+    "code": "7062",
+    "short_name": "KHIND",
+    "full_name": "KHIND HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "PIE": {
+    "code": "7095",
+    "short_name": "PIE",
+    "full_name": "P.I.E. INDUSTRIAL BHD",
+    "shariah": true
+  },
+  "AFUJIYA": {
+    "code": "5198",
+    "short_name": "AFUJIYA",
+    "full_name": "ABM FUJIYA BERHAD",
+    "shariah": true
+  },
+  "MASTEEL": {
+    "code": "5098",
+    "short_name": "MASTEEL",
+    "full_name": "MALAYSIA STEEL WORKS (KL)BHD",
+    "shariah": true
+  },
+  "METROD": {
+    "code": "6149",
+    "short_name": "METROD",
+    "full_name": "METROD HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "CHOOBEE": {
+    "code": "5797",
+    "short_name": "CHOOBEE",
+    "full_name": "CHOO BEE METAL INDUSTRIES BHD",
+    "shariah": true
+  },
+  "MRCB": {
+    "code": "1651",
+    "short_name": "MRCB",
+    "full_name": "MALAYSIAN RESOURCES CORPORATION BERHAD",
+    "shariah": true
+  },
+  "BENALEC": {
+    "code": "5190",
+    "short_name": "BENALEC",
+    "full_name": "BENALEC HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SMETRIC": {
+    "code": "0203",
+    "short_name": "SMETRIC",
+    "full_name": "SECUREMETRIC BERHAD",
+    "shariah": true
+  },
+  "BINACOM": {
+    "code": "0195",
+    "short_name": "BINACOM",
+    "full_name": "BINASAT COMMUNICATIONS BERHAD",
+    "shariah": true
+  },
+  "MKLAND": {
+    "code": "8893",
+    "short_name": "MKLAND",
+    "full_name": "MK LAND HOLDINGS BHD",
+    "shariah": true
+  },
+  "FACBIND": {
+    "code": "2984",
+    "short_name": "FACBIND",
+    "full_name": "FACB INDUSTRIES INCORPORATED",
+    "shariah": false
+  },
+  "INFOTEC": {
+    "code": "0253",
+    "short_name": "INFOTEC",
+    "full_name": "INFOLINE TEC GROUP BERHAD",
+    "shariah": true
+  },
+  "STRATUS": {
+    "code": "5356",
+    "short_name": "STRATUS",
+    "full_name": "STRATUS GLOBAL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "CFM": {
+    "code": "8044",
+    "short_name": "CFM",
+    "full_name": "COMPUTER FORMS (MALAYSIA) BERHAD",
+    "shariah": false
+  },
+  "ASIABRN": {
+    "code": "7722",
+    "short_name": "ASIABRN",
+    "full_name": "ASIA BRANDS BERHAD",
+    "shariah": true
+  },
+  "KKMART": {
+    "code": "5360",
+    "short_name": "KKMART",
+    "full_name": "KK MART RETAIL BERHAD",
+    "shariah": false
+  },
+  "ORNA": {
+    "code": "5065",
+    "short_name": "ORNA",
+    "full_name": "ORNAPAPER BHD",
+    "shariah": true
+  },
+  "PCHEM": {
+    "code": "5183",
+    "short_name": "PCHEM",
+    "full_name": "PETRONAS CHEMICALS GROUP BERHAD",
+    "shariah": true
+  },
+  "MELEWAR": {
+    "code": "3778",
+    "short_name": "MELEWAR",
+    "full_name": "MELEWAR INDUSTRIAL GROUP BHD",
+    "shariah": true
+  },
+  "BSLCORP": {
+    "code": "7221",
+    "short_name": "BSLCORP",
+    "full_name": "BSL CORPORATION BERHAD",
+    "shariah": true
+  },
+  "BCMALL": {
+    "code": "0187",
+    "short_name": "BCMALL",
+    "full_name": "BCM ALLIANCE BERHAD",
+    "shariah": true
+  },
+  "MFGROUP": {
+    "code": "0450",
+    "short_name": "MFGROUP",
+    "full_name": "MANFORCE GROUP BERHAD",
+    "shariah": true
+  },
+  "HWGB": {
+    "code": "9601",
+    "short_name": "HWGB",
+    "full_name": "HO WAH GENTING BERHAD",
+    "shariah": true
+  },
+  "RGTBHD": {
+    "code": "9954",
+    "short_name": "RGTBHD",
+    "full_name": "RGT BERHAD",
+    "shariah": true
+  },
+  "HEXZA": {
+    "code": "3298",
+    "short_name": "HEXZA",
+    "full_name": "HEXZA CORPORATION BHD",
+    "shariah": false
+  },
+  "ECONBHD": {
+    "code": "5253",
+    "short_name": "ECONBHD",
+    "full_name": "ECONPILE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "FCW": {
+    "code": "2755",
+    "short_name": "FCW",
+    "full_name": "FCW HOLDINGS BHD",
+    "shariah": false
+  },
+  "KRETAM": {
+    "code": "1996",
+    "short_name": "KRETAM",
+    "full_name": "KRETAM HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "K1": {
+    "code": "0111",
+    "short_name": "K1",
+    "full_name": "K-ONE TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "THMY": {
+    "code": "0375",
+    "short_name": "THMY",
+    "full_name": "THMY HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ELRIDGE": {
+    "code": "0318",
+    "short_name": "ELRIDGE",
+    "full_name": "ELRIDGE ENERGY HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SEACERA": {
+    "code": "7073",
+    "short_name": "SEACERA",
+    "full_name": "SEACERA GROUP BERHAD",
+    "shariah": true
+  },
+  "MELATI": {
+    "code": "5129",
+    "short_name": "MELATI",
+    "full_name": "MELATI EHSAN HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "AURORA": {
+    "code": "03037",
+    "short_name": "AURORA",
+    "full_name": "AURORA ITALIA INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "JISHAN": {
+    "code": "03040",
+    "short_name": "JISHAN",
+    "full_name": "JISHAN BERHAD",
+    "shariah": true
+  },
+  "SCOPE": {
+    "code": "0028",
+    "short_name": "SCOPE",
+    "full_name": "SCOPE INDUSTRIES BHD",
+    "shariah": true
+  },
+  "EFFICEN": {
+    "code": "0064",
+    "short_name": "EFFICEN",
+    "full_name": "EFFICIENT E-SOLUTIONS BERHAD",
+    "shariah": true
+  },
+  "SMI": {
+    "code": "4375",
+    "short_name": "SMI",
+    "full_name": "SOUTH MALAYSIA INDUSTRIES BHD",
+    "shariah": true
+  },
+  "WAJA": {
+    "code": "0102",
+    "short_name": "WAJA",
+    "full_name": "WAJA KONSORTIUM BERHAD",
+    "shariah": true
+  },
+  "GBAY": {
+    "code": "9148",
+    "short_name": "GBAY",
+    "full_name": "GREATER BAY HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "XPB": {
+    "code": "0370",
+    "short_name": "XPB",
+    "full_name": "EXPRESS POWERR SOLUTIONS (M) BERHAD",
+    "shariah": true
+  },
+  "SG": {
+    "code": "5157",
+    "short_name": "SG",
+    "full_name": "SAUDIGOLD GROUP BERHAD",
+    "shariah": true
+  },
+  "ICAP": {
+    "code": "5108",
+    "short_name": "ICAP",
+    "full_name": "ICAPITAL.BIZ BERHAD",
+    "shariah": false
+  },
+  "MUDA": {
+    "code": "3883",
+    "short_name": "MUDA",
+    "full_name": "MUDA HOLDINGS BHD",
+    "shariah": true
+  },
+  "ECOSYS": {
+    "code": "0477",
+    "short_name": "ECOSYS",
+    "full_name": "ECOSYS (MALAYSIA) BERHAD",
+    "shariah": true
+  },
+  "PLINTAS": {
+    "code": "5320",
+    "short_name": "PLINTAS",
+    "full_name": "PROLINTAS INFRA BUSINESS TRUST",
+    "shariah": true
+  },
+  "SEEHUP": {
+    "code": "7053",
+    "short_name": "SEEHUP",
+    "full_name": "SEE HUP CONSOLIDATED BERHAD",
+    "shariah": true
+  },
+  "KAREX": {
+    "code": "5247",
+    "short_name": "KAREX",
+    "full_name": "KAREX BERHAD",
+    "shariah": true
+  },
+  "STAR": {
+    "code": "6084",
+    "short_name": "STAR",
+    "full_name": "STAR MEDIA GROUP BERHAD",
+    "shariah": false
+  },
+  "LSTEEL": {
+    "code": "9881",
+    "short_name": "LSTEEL",
+    "full_name": "LEADER STEEL HOLDINGS BHD",
+    "shariah": true
+  },
+  "OMH": {
+    "code": "5298",
+    "short_name": "OMH",
+    "full_name": "OM HOLDINGS LIMITED",
+    "shariah": true
+  },
+  "UMSINT": {
+    "code": "5340",
+    "short_name": "UMSINT",
+    "full_name": "UMS INTEGRATION LIMITED",
+    "shariah": true
+  },
+  "IOIREIT": {
+    "code": "5359",
+    "short_name": "IOIREIT",
+    "full_name": "IOIPG MALAYSIA REAL ESTATE INVESTMENT TRUST",
+    "shariah": false
+  },
+  "SCA": {
+    "code": "0487",
+    "short_name": "SCA",
+    "full_name": "SCA SOLUTIONS BERHAD",
+    "shariah": false
+  },
+  "EMPG": {
+    "code": "0488",
+    "short_name": "EMPG",
+    "full_name": "EMPG GROUP BERHAD",
+    "shariah": false
+  },
+  "GPP": {
+    "code": "03029",
+    "short_name": "GPP",
+    "full_name": "GPP RESOURCES BERHAD",
+    "shariah": true
+  },
+  "SGBHD": {
+    "code": "03033",
+    "short_name": "SGBHD",
+    "full_name": "SUPERGENICS BERHAD",
+    "shariah": true
+  },
+  "HOHUP": {
+    "code": "5169",
+    "short_name": "HOHUP",
+    "full_name": "HO HUP CONSTRUCTION COMPANY BHD",
+    "shariah": false
+  },
+  "MCOM": {
+    "code": "03022",
+    "short_name": "MCOM",
+    "full_name": "MCOM HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "JAGAAPP": {
+    "code": "03002",
+    "short_name": "JAGAAPP",
+    "full_name": "JAGASOLUTION BERHAD",
+    "shariah": false
+  },
+  "PMIBHD": {
+    "code": "0361",
+    "short_name": "PMIBHD",
+    "full_name": "PAN MERCHANT BERHAD",
+    "shariah": false
+  },
+  "PLABS": {
+    "code": "0171",
+    "short_name": "PLABS",
+    "full_name": "PETERLABS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "CROESUS": {
+    "code": "03066",
+    "short_name": "CROESUS",
+    "full_name": "CROESUS IT HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "SRIDGE": {
+    "code": "0129",
+    "short_name": "SRIDGE",
+    "full_name": "SILVER RIDGE HOLDINGS BHD",
+    "shariah": true
+  },
+  "SMILE": {
+    "code": "03023",
+    "short_name": "SMILE",
+    "full_name": "SMILE-LINK HEALTHCARE GLOBAL BERHAD",
+    "shariah": true
+  },
+  "SENHENG": {
+    "code": "5305",
+    "short_name": "SENHENG",
+    "full_name": "SENHENG NEW RETAIL BERHAD",
+    "shariah": true
+  },
+  "WTHORSE": {
+    "code": "5009",
+    "short_name": "WTHORSE",
+    "full_name": "WHITE HORSE BHD",
+    "shariah": true
+  },
+  "PLB": {
+    "code": "7055",
+    "short_name": "PLB",
+    "full_name": "PLB ENGINEERING BERHAD",
+    "shariah": true
+  },
+  "NOESIS": {
+    "code": "03071",
+    "short_name": "NOESIS",
+    "full_name": "NOESIS EXED BERHAD",
+    "shariah": true
+  },
+  "BDB": {
+    "code": "6173",
+    "short_name": "BDB",
+    "full_name": "BINA DARULAMAN BERHAD",
+    "shariah": true
+  },
+  "RKI": {
+    "code": "7006",
+    "short_name": "RKI",
+    "full_name": "RHONG KHEN INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "VOLCANO": {
+    "code": "0232",
+    "short_name": "VOLCANO",
+    "full_name": "VOLCANO BERHAD",
+    "shariah": true
+  },
+  "ABLEGRP": {
+    "code": "7086",
+    "short_name": "ABLEGRP",
+    "full_name": "ABLEGROUP BERHAD",
+    "shariah": true
+  },
+  "SUPERMX": {
+    "code": "7106",
+    "short_name": "SUPERMX",
+    "full_name": "SUPERMAX CORPORATION BHD",
+    "shariah": true
+  },
+  "ASTRO": {
+    "code": "6399",
+    "short_name": "ASTRO",
+    "full_name": "ASTRO MALAYSIA HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "ZECON": {
+    "code": "7028",
+    "short_name": "ZECON",
+    "full_name": "ZECON BERHAD",
+    "shariah": true
+  },
+  "CHINWEL": {
+    "code": "5007",
+    "short_name": "CHINWEL",
+    "full_name": "CHIN WELL HOLDINGS BHD",
+    "shariah": true
+  },
+  "PERDANA": {
+    "code": "7108",
+    "short_name": "PERDANA",
+    "full_name": "PERDANA PETROLEUM BERHAD",
+    "shariah": true
+  },
+  "INCKEN": {
+    "code": "2607",
+    "short_name": "INCKEN",
+    "full_name": "INCH KENNETH KAJANG RUBBER PLC",
+    "shariah": true
+  },
+  "FITTERS": {
+    "code": "9318",
+    "short_name": "FITTERS",
+    "full_name": "FITTERS DIVERSIFIED BERHAD",
+    "shariah": true
+  },
+  "EIG": {
+    "code": "5081",
+    "short_name": "EIG",
+    "full_name": "ESTHETICS INTERNATIONAL GROUP BERHAD",
+    "shariah": true
+  },
+  "KLK": {
+    "code": "2445",
+    "short_name": "KLK",
+    "full_name": "KUALA LUMPUR KEPONG BERHAD",
+    "shariah": true
+  },
+  "ANEKA": {
+    "code": "0226",
+    "short_name": "ANEKA",
+    "full_name": "ANEKA JARINGAN HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "NEXGBINA": {
+    "code": "7154",
+    "short_name": "NEXGBINA",
+    "full_name": "NEXG BINA BERHAD",
+    "shariah": true
+  },
+  "TANCO": {
+    "code": "2429",
+    "short_name": "TANCO",
+    "full_name": "TANCO HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "LANDMRK": {
+    "code": "1643",
+    "short_name": "LANDMRK",
+    "full_name": "LANDMARKS BERHAD",
+    "shariah": false
+  },
+  "SCGM": {
+    "code": "7247",
+    "short_name": "SCGM",
+    "full_name": "SCGM BHD",
+    "shariah": false
+  },
+  "SPRING": {
+    "code": "0216",
+    "short_name": "SPRING",
+    "full_name": "SPRING ART HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SBH": {
+    "code": "0300",
+    "short_name": "SBH",
+    "full_name": "SBH MARINE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SKPRES": {
+    "code": "7155",
+    "short_name": "SKPRES",
+    "full_name": "SKP RESOURCES BHD",
+    "shariah": true
+  },
+  "LEBTECH": {
+    "code": "9628",
+    "short_name": "LEBTECH",
+    "full_name": "LEBTECH BERHAD",
+    "shariah": true
+  },
+  "KAWAN": {
+    "code": "7216",
+    "short_name": "KAWAN",
+    "full_name": "KAWAN FOOD BERHAD",
+    "shariah": true
+  },
+  "GENTING": {
+    "code": "3182",
+    "short_name": "GENTING",
+    "full_name": "GENTING BHD",
+    "shariah": false
+  },
+  "KPSCB": {
+    "code": "9121",
+    "short_name": "KPSCB",
+    "full_name": "KPS CONSORTIUM BHD",
+    "shariah": true
+  },
+  "PLS": {
+    "code": "9695",
+    "short_name": "PLS",
+    "full_name": "PLS PLANTATIONS BERHAD",
+    "shariah": true
+  },
+  "PENSONI": {
+    "code": "9997",
+    "short_name": "PENSONI",
+    "full_name": "PENSONIC HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "TRIVE": {
+    "code": "0118",
+    "short_name": "TRIVE",
+    "full_name": "TRIVE PROPERTY GROUP BERHAD",
+    "shariah": true
+  },
+  "IWCITY": {
+    "code": "1589",
+    "short_name": "IWCITY",
+    "full_name": "ISKANDAR WATERFRONT CITY BERHAD",
+    "shariah": true
+  },
+  "WCT": {
+    "code": "9679",
+    "short_name": "WCT",
+    "full_name": "WCT HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "TSRCAP": {
+    "code": "5042",
+    "short_name": "TSRCAP",
+    "full_name": "TSR CAPITAL BHD",
+    "shariah": true
+  },
+  "SBCCORP": {
+    "code": "5207",
+    "short_name": "SBCCORP",
+    "full_name": "SBC CORPORATION BERHAD",
+    "shariah": true
+  },
+  "GBGAQRS": {
+    "code": "5226",
+    "short_name": "GBGAQRS",
+    "full_name": "GABUNGAN AQRS BERHAD",
+    "shariah": true
+  },
+  "GOLDLI": {
+    "code": "0452",
+    "short_name": "GOLDLI",
+    "full_name": "GOLD LI HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "TSIC": {
+    "code": "03062",
+    "short_name": "TSIC",
+    "full_name": "TSIC BERHAD",
+    "shariah": true
+  },
+  "GKENT": {
+    "code": "3204",
+    "short_name": "GKENT",
+    "full_name": "GEORGE KENT (MALAYSIA) BERHAD",
+    "shariah": true
+  },
+  "OCR": {
+    "code": "7071",
+    "short_name": "OCR",
+    "full_name": "OCR GROUP BERHAD",
+    "shariah": true
+  },
+  "POHUAT": {
+    "code": "7088",
+    "short_name": "POHUAT",
+    "full_name": "POH HUAT RESOURCES HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "KIALIM": {
+    "code": "6211",
+    "short_name": "KIALIM",
+    "full_name": "KIA LIM BHD",
+    "shariah": true
+  },
+  "AASIA": {
+    "code": "7054",
+    "short_name": "AASIA",
+    "full_name": "ASTRAL ASIA BERHAD",
+    "shariah": true
+  },
+  "LIONPSIM": {
+    "code": "8486",
+    "short_name": "LIONPSIM",
+    "full_name": "LION POSIM BERHAD",
+    "shariah": true
+  },
+  "MAGMA": {
+    "code": "7243",
+    "short_name": "MAGMA",
+    "full_name": "MAGMA GROUP BERHAD",
+    "shariah": true
+  },
+  "DAY3": {
+    "code": "0281",
+    "short_name": "DAY3",
+    "full_name": "DAYTHREE DIGITAL BERHAD",
+    "shariah": true
+  },
+  "SUBUR": {
+    "code": "6904",
+    "short_name": "SUBUR",
+    "full_name": "SUBUR TIASA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "XIN": {
+    "code": "7043",
+    "short_name": "XIN",
+    "full_name": "XIN SYNERGY GROUP BERHAD",
+    "shariah": false
+  },
+  "XINHWA": {
+    "code": "5267",
+    "short_name": "XINHWA",
+    "full_name": "XIN HWA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ROHAS": {
+    "code": "9741",
+    "short_name": "ROHAS",
+    "full_name": "ROHAS TECNIC BERHAD",
+    "shariah": true
+  },
+  "ETA": {
+    "code": "9946",
+    "short_name": "ETA",
+    "full_name": "ETA GROUP BERHAD",
+    "shariah": true
+  },
+  "OCNCASH": {
+    "code": "0049",
+    "short_name": "OCNCASH",
+    "full_name": "OCEANCASH PACIFIC BERHAD",
+    "shariah": true
+  },
+  "NOTION": {
+    "code": "0083",
+    "short_name": "NOTION",
+    "full_name": "NOTION VTEC BERHAD",
+    "shariah": true
+  },
+  "GOPENG": {
+    "code": "2135",
+    "short_name": "GOPENG",
+    "full_name": "GOPENG BERHAD",
+    "shariah": true
+  },
+  "GREENTEC": {
+    "code": "7943",
+    "short_name": "GREENTEC",
+    "full_name": "GREENTRONICS TECHNOLOGY BERHAD",
+    "shariah": false
+  },
+  "EFRAME": {
+    "code": "0227",
+    "short_name": "EFRAME",
+    "full_name": "ECONFRAME BERHAD",
+    "shariah": true
+  },
+  "SWSCAP": {
+    "code": "7186",
+    "short_name": "SWSCAP",
+    "full_name": "SWS CAPITAL BERHAD",
+    "shariah": true
+  },
+  "WAVEFRNT": {
+    "code": "8176",
+    "short_name": "WAVEFRNT",
+    "full_name": "WAVEFRONT BERHAD",
+    "shariah": true
+  },
+  "IRIS": {
+    "code": "0010",
+    "short_name": "IRIS",
+    "full_name": "IRIS GROUP BERHAD",
+    "shariah": true
+  },
+  "MAYU": {
+    "code": "7099",
+    "short_name": "MAYU",
+    "full_name": "MAYU GLOBAL GROUP BERHAD",
+    "shariah": true
+  },
+  "VS": {
+    "code": "6963",
+    "short_name": "VS",
+    "full_name": "V.S. INDUSTRY BERHAD",
+    "shariah": true
+  },
+  "TECHNAX": {
+    "code": "2739",
+    "short_name": "TECHNAX",
+    "full_name": "TECHNA-X BERHAD",
+    "shariah": false
+  },
+  "TCS": {
+    "code": "0221",
+    "short_name": "TCS",
+    "full_name": "TCS GROUP HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "XOX": {
+    "code": "0165",
+    "short_name": "XOX",
+    "full_name": "XOX BHD",
+    "shariah": true
+  },
+  "ECKEM": {
+    "code": "0463",
+    "short_name": "ECKEM",
+    "full_name": "ECKEM HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "VSOLAR": {
+    "code": "0066",
+    "short_name": "VSOLAR",
+    "full_name": "VSOLAR GROUP BERHAD",
+    "shariah": false
+  },
+  "EKSONS": {
+    "code": "9016",
+    "short_name": "EKSONS",
+    "full_name": "EKSONS CORPORATION BERHAD",
+    "shariah": false
+  },
+  "FLBHD": {
+    "code": "5197",
+    "short_name": "FLBHD",
+    "full_name": "FOCUS LUMBER BERHAD",
+    "shariah": true
+  },
+  "EUROSP": {
+    "code": "7094",
+    "short_name": "EUROSP",
+    "full_name": "EUROSPAN HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "CNH": {
+    "code": "5104",
+    "short_name": "CNH",
+    "full_name": "CITRA NUSA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "GOB": {
+    "code": "1147",
+    "short_name": "GOB",
+    "full_name": "GLOBAL ORIENTAL BERHAD",
+    "shariah": true
+  },
+  "DGB": {
+    "code": "0152",
+    "short_name": "DGB",
+    "full_name": "DGB ASIA BERHAD",
+    "shariah": false
+  },
+  "DIGISTA": {
+    "code": "0029",
+    "short_name": "DIGISTA",
+    "full_name": "DIGISTAR CORPORATION BHD",
+    "shariah": false
+  },
+  "WATTA": {
+    "code": "7226",
+    "short_name": "WATTA",
+    "full_name": "WATTA HOLDING BERHAD",
+    "shariah": false
+  },
+  "HUAYANG": {
+    "code": "5062",
+    "short_name": "HUAYANG",
+    "full_name": "HUA YANG BERHAD",
+    "shariah": true
+  },
+  "CME": {
+    "code": "7018",
+    "short_name": "CME",
+    "full_name": "CME GROUP BERHAD",
+    "shariah": true
+  },
+  "INNATURE": {
+    "code": "5295",
+    "short_name": "INNATURE",
+    "full_name": "INNATURE BERHAD",
+    "shariah": false
+  },
+  "CHHB": {
+    "code": "5738",
+    "short_name": "CHHB",
+    "full_name": "COUNTRY HEIGHTS HOLDINGS BHD",
+    "shariah": true
+  },
+  "TROP": {
+    "code": "5401",
+    "short_name": "TROP",
+    "full_name": "TROPICANA CORPORATION BERHAD",
+    "shariah": true
+  },
+  "ETH": {
+    "code": "03021",
+    "short_name": "ETH",
+    "full_name": "EQUITIESTRACKER HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "HUBLINE": {
+    "code": "7013",
+    "short_name": "HUBLINE",
+    "full_name": "HUBLINE BERHAD",
+    "shariah": true
+  },
+  "ENPRO": {
+    "code": "0367",
+    "short_name": "ENPRO",
+    "full_name": "ENPROSERVE GROUP BERHAD",
+    "shariah": true
+  },
+  "PUNCAK": {
+    "code": "6807",
+    "short_name": "PUNCAK",
+    "full_name": "PUNCAK NIAGA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "LIIHEN": {
+    "code": "7089",
+    "short_name": "LIIHEN",
+    "full_name": "LII HEN INDUSTRIES BHD",
+    "shariah": true
+  },
+  "GCE": {
+    "code": "5592",
+    "short_name": "GCE",
+    "full_name": "GRAND CENTRAL ENTERPRISES BHD",
+    "shariah": true
+  },
+  "OPPSTAR": {
+    "code": "0275",
+    "short_name": "OPPSTAR",
+    "full_name": "OPPSTAR BERHAD",
+    "shariah": true
+  },
+  "HCK": {
+    "code": "7105",
+    "short_name": "HCK",
+    "full_name": "HCK CAPITAL GROUP BERHAD",
+    "shariah": true
+  },
+  "CUSCAPI": {
+    "code": "0051",
+    "short_name": "CUSCAPI",
+    "full_name": "CUSCAPI BERHAD",
+    "shariah": true
+  },
+  "OWG": {
+    "code": "5260",
+    "short_name": "OWG",
+    "full_name": "ONLY WORLD GROUP HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "LEFORM": {
+    "code": "0266",
+    "short_name": "LEFORM",
+    "full_name": "LEFORM BERHAD",
+    "shariah": true
+  },
+  "RALCO": {
+    "code": "7498",
+    "short_name": "RALCO",
+    "full_name": "RALCO CORPORATION BHD",
+    "shariah": true
+  },
+  "CBIP": {
+    "code": "7076",
+    "short_name": "CBIP",
+    "full_name": "CB INDUSTRIAL PRODUCT HOLDING BERHAD",
+    "shariah": true
+  },
+  "WONG": {
+    "code": "7050",
+    "short_name": "WONG",
+    "full_name": "WONG ENGINEERING CORPORATION BERHAD",
+    "shariah": true
+  },
+  "LUSTER": {
+    "code": "5068",
+    "short_name": "LUSTER",
+    "full_name": "LUSTER INDUSTRIES BHD.",
+    "shariah": true
+  },
+  "ZHULIAN": {
+    "code": "5131",
+    "short_name": "ZHULIAN",
+    "full_name": "ZHULIAN CORPORATION BERHAD",
+    "shariah": true
+  },
+  "BPROP": {
+    "code": "4219",
+    "short_name": "BPROP",
+    "full_name": "BERJAYA PROPERTY BERHAD",
+    "shariah": false
+  },
+  "LIENHOE": {
+    "code": "3573",
+    "short_name": "LIENHOE",
+    "full_name": "LIEN HOE CORPORATION BHD",
+    "shariah": true
+  },
+  "MIECO": {
+    "code": "5001",
+    "short_name": "MIECO",
+    "full_name": "MIECO BERHAD",
+    "shariah": true
+  },
+  "KNUSFOR": {
+    "code": "5035",
+    "short_name": "KNUSFOR",
+    "full_name": "KNUSFORD BERHAD",
+    "shariah": true
+  },
+  "INSPACE": {
+    "code": "0451",
+    "short_name": "INSPACE",
+    "full_name": "INSPACE CREATION BERHAD",
+    "shariah": true
+  },
+  "SDRED": {
+    "code": "2224",
+    "short_name": "SDRED",
+    "full_name": "SELANGOR DREDGING BERHAD",
+    "shariah": true
+  },
+  "PARKSON": {
+    "code": "5657",
+    "short_name": "PARKSON",
+    "full_name": "PARKSON HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "REKATECH": {
+    "code": "0081",
+    "short_name": "REKATECH",
+    "full_name": "REKATECH CAPITAL BERHAD",
+    "shariah": true
+  },
+  "TCHONG": {
+    "code": "4405",
+    "short_name": "TCHONG",
+    "full_name": "TAN CHONG MOTOR HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "HPI": {
+    "code": "03060",
+    "short_name": "HPI",
+    "full_name": "HYDROPIPES BERHAD",
+    "shariah": false
+  },
+  "EVERGRN": {
+    "code": "5101",
+    "short_name": "EVERGRN",
+    "full_name": "EVERGREEN FIBREBOARD BHD",
+    "shariah": true
+  },
+  "ZANTAT": {
+    "code": "0301",
+    "short_name": "ZANTAT",
+    "full_name": "ZANTAT HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MTRONIC": {
+    "code": "0043",
+    "short_name": "MTRONIC",
+    "full_name": "METRONIC GLOBAL BERHAD",
+    "shariah": true
+  },
+  "ENGKAH": {
+    "code": "7149",
+    "short_name": "ENGKAH",
+    "full_name": "ENG KAH CORPORATION BERHAD",
+    "shariah": true
+  },
+  "FARLIM": {
+    "code": "6041",
+    "short_name": "FARLIM",
+    "full_name": "FARLIM GROUP (M) BHD",
+    "shariah": true
+  },
+  "GREENYB": {
+    "code": "0136",
+    "short_name": "GREENYB",
+    "full_name": "GREENYIELD BERHAD",
+    "shariah": true
+  },
+  "VERDANT": {
+    "code": "0373",
+    "short_name": "VERDANT",
+    "full_name": "VERDANT SOLAR HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "TALAMT": {
+    "code": "2259",
+    "short_name": "TALAMT",
+    "full_name": "TALAM TRANSFORM BERHAD",
+    "shariah": false
+  },
+  "ENCORP": {
+    "code": "6076",
+    "short_name": "ENCORP",
+    "full_name": "ENCORP BHD",
+    "shariah": true
+  },
+  "TIMWELL": {
+    "code": "7854",
+    "short_name": "TIMWELL",
+    "full_name": "TIMBERWELL BHD",
+    "shariah": true
+  },
+  "CHEETAH": {
+    "code": "7209",
+    "short_name": "CHEETAH",
+    "full_name": "CHEETAH HOLDINGS BHD",
+    "shariah": true
+  },
+  "PTRB": {
+    "code": "0260",
+    "short_name": "PTRB",
+    "full_name": "PT RESOURCES HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "GLBHD": {
+    "code": "7382",
+    "short_name": "GLBHD",
+    "full_name": "GOLDEN LAND BERHAD",
+    "shariah": true
+  },
+  "PLYTEC": {
+    "code": "0289",
+    "short_name": "PLYTEC",
+    "full_name": "PLYTEC HOLDING BERHAD",
+    "shariah": true
+  },
+  "KAMDAR": {
+    "code": "8672",
+    "short_name": "KAMDAR",
+    "full_name": "KAMDAR GROUP(M)BHD",
+    "shariah": true
+  },
+  "POWER": {
+    "code": "0377",
+    "short_name": "POWER",
+    "full_name": "POWERTECHNIC GROUP BERHAD",
+    "shariah": true
+  },
+  "NTPM": {
+    "code": "5066",
+    "short_name": "NTPM",
+    "full_name": "NTPM HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "UCREST": {
+    "code": "0005",
+    "short_name": "UCREST",
+    "full_name": "UCREST BERHAD",
+    "shariah": false
+  },
+  "ARVEX": {
+    "code": "0210",
+    "short_name": "ARVEX",
+    "full_name": "ARVEX BERHAD",
+    "shariah": true
+  },
+  "BJCORP": {
+    "code": "3395",
+    "short_name": "BJCORP",
+    "full_name": "BERJAYA CORPORATION BERHAD",
+    "shariah": false
+  },
+  "CAREPLS": {
+    "code": "0163",
+    "short_name": "CAREPLS",
+    "full_name": "CAREPLUS GROUP BERHAD",
+    "shariah": true
+  },
+  "SJC": {
+    "code": "9431",
+    "short_name": "SJC",
+    "full_name": "SENI JAYA CORPORATION BERHAD",
+    "shariah": true
+  },
+  "NICE": {
+    "code": "7139",
+    "short_name": "NICE",
+    "full_name": "NICHE CAPITAL EMAS HLDG BHD",
+    "shariah": true
+  },
+  "AVI": {
+    "code": "8885",
+    "short_name": "AVI",
+    "full_name": "AVILLION BERHAD",
+    "shariah": true
+  },
+  "EDUSPEC": {
+    "code": "0107",
+    "short_name": "EDUSPEC",
+    "full_name": "EDUSPEC HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MUIPROP": {
+    "code": "3913",
+    "short_name": "MUIPROP",
+    "full_name": "MUI PROPERTIES BHD",
+    "shariah": true
+  },
+  "CNOUHUA": {
+    "code": "5188",
+    "short_name": "CNOUHUA",
+    "full_name": "CHINA OUHUA WINERY HLDGS LTD",
+    "shariah": false
+  },
+  "COMPUGT": {
+    "code": "5037",
+    "short_name": "COMPUGT",
+    "full_name": "COMPUGATES HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SERSOL": {
+    "code": "0055",
+    "short_name": "SERSOL",
+    "full_name": "SERSOL BERHAD",
+    "shariah": true
+  },
+  "JCY": {
+    "code": "5161",
+    "short_name": "JCY",
+    "full_name": "JCY INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "BVLH": {
+    "code": "03042",
+    "short_name": "BVLH",
+    "full_name": "BV LAND HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "YONGTAI": {
+    "code": "7066",
+    "short_name": "YONGTAI",
+    "full_name": "YONG TAI BERHAD",
+    "shariah": true
+  },
+  "HEXRTL": {
+    "code": "7202",
+    "short_name": "HEXRTL",
+    "full_name": "HEXTAR RETAIL BERHAD",
+    "shariah": false
+  },
+  "MICROLN": {
+    "code": "0126",
+    "short_name": "MICROLN",
+    "full_name": "MICROLINK SOLUTIONS BERHAD",
+    "shariah": true
+  },
+  "PENERGY": {
+    "code": "5133",
+    "short_name": "PENERGY",
+    "full_name": "PETRA ENERGY BHD",
+    "shariah": true
+  },
+  "MSTGOLF": {
+    "code": "5316",
+    "short_name": "MSTGOLF",
+    "full_name": "MST GOLF GROUP BERHAD",
+    "shariah": true
+  },
+  "MPAY": {
+    "code": "0156",
+    "short_name": "MPAY",
+    "full_name": "MANAGEPAY SYSTEMS BERHAD",
+    "shariah": false
+  },
+  "CYPARK": {
+    "code": "5184",
+    "short_name": "CYPARK",
+    "full_name": "CYPARK RESOURCES BERHAD",
+    "shariah": true
+  },
+  "OVH": {
+    "code": "0220",
+    "short_name": "OVH",
+    "full_name": "OCEAN VANTAGE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ARTRONIQ": {
+    "code": "0038",
+    "short_name": "ARTRONIQ",
+    "full_name": "ARTRONIQ BERHAD",
+    "shariah": true
+  },
+  "EMICO": {
+    "code": "9091",
+    "short_name": "EMICO",
+    "full_name": "EMICO HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SYNERGY": {
+    "code": "0279",
+    "short_name": "SYNERGY",
+    "full_name": "SYNERGY HOUSE BERHAD",
+    "shariah": true
+  },
+  "MLAB": {
+    "code": "0085",
+    "short_name": "MLAB",
+    "full_name": "MLABS SYSTEMS BHD",
+    "shariah": false
+  },
+  "DESTINI": {
+    "code": "7212",
+    "short_name": "DESTINI",
+    "full_name": "DESTINI BERHAD",
+    "shariah": true
+  },
+  "PHB": {
+    "code": "4464",
+    "short_name": "PHB",
+    "full_name": "PEGASUS HEIGHTS BERHAD",
+    "shariah": false
+  },
+  "COMFORT": {
+    "code": "2127",
+    "short_name": "COMFORT",
+    "full_name": "COMFORT GLOVES BERHAD",
+    "shariah": true
+  },
+  "ESAFE": {
+    "code": "0190",
+    "short_name": "ESAFE",
+    "full_name": "EVERSAFE RUBBER BERHAD",
+    "shariah": true
+  },
+  "SHH": {
+    "code": "7412",
+    "short_name": "SHH",
+    "full_name": "SHH RESOURCES HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "AP": {
+    "code": "0074",
+    "short_name": "AP",
+    "full_name": "ACE PACIFIC GROUP BERHAD",
+    "shariah": false
+  },
+  "P&O": {
+    "code": "6009",
+    "short_name": "P&O",
+    "full_name": "PACIFIC & ORIENT BERHAD",
+    "shariah": false
+  },
+  "MEDIAC": {
+    "code": "5090",
+    "short_name": "MEDIAC",
+    "full_name": "MEDIA CHINESE INTERNATIONAL LIMITED",
+    "shariah": true
+  },
+  "FBG": {
+    "code": "7047",
+    "short_name": "FBG",
+    "full_name": "FBG HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "BTM": {
+    "code": "7188",
+    "short_name": "BTM",
+    "full_name": "BTM RESOURCES BERHAD",
+    "shariah": true
+  },
+  "JAYCORP": {
+    "code": "7152",
+    "short_name": "JAYCORP",
+    "full_name": "JAYCORP BHD",
+    "shariah": true
+  },
+  "GCAP": {
+    "code": "7676",
+    "short_name": "GCAP",
+    "full_name": "G CAPITAL BERHAD",
+    "shariah": true
+  },
+  "ANNJOO": {
+    "code": "6556",
+    "short_name": "ANNJOO",
+    "full_name": "ANN JOO RESOURCES BERHAD",
+    "shariah": true
+  },
+  "APB": {
+    "code": "5568",
+    "short_name": "APB",
+    "full_name": "APB RESOURCES BHD",
+    "shariah": false
+  },
+  "GADANG": {
+    "code": "9261",
+    "short_name": "GADANG",
+    "full_name": "GADANG HOLDINGS BHD",
+    "shariah": true
+  },
+  "MAYBULK": {
+    "code": "5077",
+    "short_name": "MAYBULK",
+    "full_name": "MAYBULK BERHAD",
+    "shariah": false
+  },
+  "QUALITY": {
+    "code": "7544",
+    "short_name": "QUALITY",
+    "full_name": "QUALITY CONCRETE HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "PPB": {
+    "code": "4065",
+    "short_name": "PPB",
+    "full_name": "PPB GROUP BERHAD",
+    "shariah": true
+  },
+  "PETRONM": {
+    "code": "3042",
+    "short_name": "PETRONM",
+    "full_name": "PETRON MALAYSIA REFINING & MARKETING BERHAD",
+    "shariah": true
+  },
+  "WOODLAN": {
+    "code": "7025",
+    "short_name": "WOODLAN",
+    "full_name": "WOODLANDOR HOLDINGS BHD",
+    "shariah": true
+  },
+  "MMSV": {
+    "code": "0113",
+    "short_name": "MMSV",
+    "full_name": "MMS VENTURES BERHAD",
+    "shariah": true
+  },
+  "AIZO": {
+    "code": "7219",
+    "short_name": "AIZO",
+    "full_name": "AIZO GROUP BERHAD",
+    "shariah": true
+  },
+  "JOHAN": {
+    "code": "3441",
+    "short_name": "JOHAN",
+    "full_name": "JOHAN HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "XDL": {
+    "code": "5156",
+    "short_name": "XDL",
+    "full_name": "XIDELANG HOLDINGS LTD",
+    "shariah": false
+  },
+  "IQGROUP": {
+    "code": "5107",
+    "short_name": "IQGROUP",
+    "full_name": "IQ GROUP HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "HEVEA": {
+    "code": "5095",
+    "short_name": "HEVEA",
+    "full_name": "HEVEABOARD BHD",
+    "shariah": true
+  },
+  "NIHSIN": {
+    "code": "7215",
+    "short_name": "NIHSIN",
+    "full_name": "NI HSIN GROUP BERHAD",
+    "shariah": false
+  },
+  "EMETALL": {
+    "code": "7217",
+    "short_name": "EMETALL",
+    "full_name": "EONMETALL GROUP BERHAD",
+    "shariah": true
+  },
+  "ASB": {
+    "code": "1481",
+    "short_name": "ASB",
+    "full_name": "ADVANCE SYNERGY BERHAD",
+    "shariah": true
+  },
+  "DFCITY": {
+    "code": "5165",
+    "short_name": "DFCITY",
+    "full_name": "DFCITY GROUP BERHAD",
+    "shariah": true
+  },
+  "HHRG": {
+    "code": "0175",
+    "short_name": "HHRG",
+    "full_name": "HHRG BERHAD",
+    "shariah": true
+  },
+  "ANCOMLB": {
+    "code": "0048",
+    "short_name": "ANCOMLB",
+    "full_name": "ANCOM LOGISTICS BERHAD",
+    "shariah": true
+  },
+  "S&FCAP": {
+    "code": "8745",
+    "short_name": "S&FCAP",
+    "full_name": "S & F CAPITAL BERHAD",
+    "shariah": true
+  },
+  "JADI": {
+    "code": "7223",
+    "short_name": "JADI",
+    "full_name": "JADI IMAGING HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SALCON": {
+    "code": "8567",
+    "short_name": "SALCON",
+    "full_name": "SALCON BERHAD",
+    "shariah": true
+  },
+  "JOE": {
+    "code": "7096",
+    "short_name": "JOE",
+    "full_name": "JOE HOLDING BERHAD",
+    "shariah": false
+  },
+  "WCEHB": {
+    "code": "3565",
+    "short_name": "WCEHB",
+    "full_name": "WCE HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "LOTUSCIR": {
+    "code": "7234",
+    "short_name": "LOTUSCIR",
+    "full_name": "LOTUS CIRCULAR BERHAD",
+    "shariah": true
+  },
+  "DNEX": {
+    "code": "4456",
+    "short_name": "DNEX",
+    "full_name": "DAGANG NEXCHANGE BERHAD",
+    "shariah": true
+  },
+  "JSB": {
+    "code": "5673",
+    "short_name": "JSB",
+    "full_name": "JENTAYU SUSTAINABLES BERHAD",
+    "shariah": true
+  },
+  "CAMAROE": {
+    "code": "0371",
+    "short_name": "CAMAROE",
+    "full_name": "CAMAROE BERHAD",
+    "shariah": true
+  },
+  "TOYOVEN": {
+    "code": "7173",
+    "short_name": "TOYOVEN",
+    "full_name": "TOYO VENTURES HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "HTPADU": {
+    "code": "5028",
+    "short_name": "HTPADU",
+    "full_name": "HEITECH PADU BHD",
+    "shariah": true
+  },
+  "ARBB": {
+    "code": "7181",
+    "short_name": "ARBB",
+    "full_name": "ARB BERHAD",
+    "shariah": true
+  },
+  "EKOVEST": {
+    "code": "8877",
+    "short_name": "EKOVEST",
+    "full_name": "EKOVEST BHD",
+    "shariah": true
+  },
+  "PARLO": {
+    "code": "0022",
+    "short_name": "PARLO",
+    "full_name": "PARLO BERHAD",
+    "shariah": false
+  },
+  "JETSON": {
+    "code": "9083",
+    "short_name": "JETSON",
+    "full_name": "KUMPULAN JETSON BERHAD",
+    "shariah": true
+  },
+  "KIMHIN": {
+    "code": "5371",
+    "short_name": "KIMHIN",
+    "full_name": "KIM HIN INDUSTRY BHD",
+    "shariah": true
+  },
+  "SANICHI": {
+    "code": "0133",
+    "short_name": "SANICHI",
+    "full_name": "SANICHI TECHNOLOGY BHD",
+    "shariah": true
+  },
+  "HAWK": {
+    "code": "0320",
+    "short_name": "HAWK",
+    "full_name": "STEEL HAWK BERHAD",
+    "shariah": true
+  },
+  "SMTRACK": {
+    "code": "0169",
+    "short_name": "SMTRACK",
+    "full_name": "SMTRACK BERHAD",
+    "shariah": false
+  },
+  "REVENUE": {
+    "code": "0200",
+    "short_name": "REVENUE",
+    "full_name": "REVENUE IF BERHAD",
+    "shariah": true
+  },
+  "PERSTIM": {
+    "code": "5436",
+    "short_name": "PERSTIM",
+    "full_name": "PERUSAHAAN SADUR TIMAH MALAYSIA (PERSTIMA) BHD",
+    "shariah": true
+  },
+  "SERNKOU": {
+    "code": "7180",
+    "short_name": "SERNKOU",
+    "full_name": "SERN KOU RESOURCES BERHAD",
+    "shariah": true
+  },
+  "OVERSEA": {
+    "code": "0153",
+    "short_name": "OVERSEA",
+    "full_name": "OVERSEA ENTERPRISE BERHAD",
+    "shariah": false
+  },
+  "FINTEC": {
+    "code": "0150",
+    "short_name": "FINTEC",
+    "full_name": "FINTEC GLOBAL BERHAD",
+    "shariah": false
+  },
+  "LIONIND": {
+    "code": "4235",
+    "short_name": "LIONIND",
+    "full_name": "LION INDUSTRIES CORPORATION BERHAD",
+    "shariah": true
+  },
+  "SINKUNG": {
+    "code": "0305",
+    "short_name": "SINKUNG",
+    "full_name": "SIN-KUNG LOGISTICS BERHAD",
+    "shariah": true
+  },
+  "NETX": {
+    "code": "0020",
+    "short_name": "NETX",
+    "full_name": "NETX HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "INNITY": {
+    "code": "0147",
+    "short_name": "INNITY",
+    "full_name": "INNITY CORPORATION BHD",
+    "shariah": false
+  },
+  "PNEPCB": {
+    "code": "6637",
+    "short_name": "PNEPCB",
+    "full_name": "PNE PCB BERHAD",
+    "shariah": true
+  },
+  "AURO": {
+    "code": "5025",
+    "short_name": "AURO",
+    "full_name": "AURO HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "YNHPROP": {
+    "code": "3158",
+    "short_name": "YNHPROP",
+    "full_name": "YNH PROPERTY BERHAD",
+    "shariah": true
+  },
+  "THRIVEN": {
+    "code": "7889",
+    "short_name": "THRIVEN",
+    "full_name": "THRIVEN GLOBAL BERHAD",
+    "shariah": false
+  },
+  "ECOMATE": {
+    "code": "0239",
+    "short_name": "ECOMATE",
+    "full_name": "ECOMATE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "PING": {
+    "code": "03063",
+    "short_name": "PING",
+    "full_name": "PING EDGE TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "HBGLOB": {
+    "code": "5187",
+    "short_name": "HBGLOB",
+    "full_name": "HB GLOBAL LIMITED",
+    "shariah": false
+  },
+  "ADVENTA": {
+    "code": "7191",
+    "short_name": "ADVENTA",
+    "full_name": "ADVENTA BHD",
+    "shariah": true
+  },
+  "BORNOIL": {
+    "code": "7036",
+    "short_name": "BORNOIL",
+    "full_name": "BORNEO OIL BERHAD",
+    "shariah": true
+  },
+  "SCIB": {
+    "code": "9237",
+    "short_name": "SCIB",
+    "full_name": "SARAWAK CONSOLIDATED INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "PERMAJU": {
+    "code": "7080",
+    "short_name": "PERMAJU",
+    "full_name": "PERMAJU INDUSTRIES BHD",
+    "shariah": true
+  },
+  "CEPCO": {
+    "code": "8435",
+    "short_name": "CEPCO",
+    "full_name": "CONCRETE ENGINEERING PRODUCTS BERHAD",
+    "shariah": true
+  },
+  "MNC": {
+    "code": "0103",
+    "short_name": "MNC",
+    "full_name": "M N C WIRELESS BERHAD",
+    "shariah": false
+  },
+  "FOCUS": {
+    "code": "0116",
+    "short_name": "FOCUS",
+    "full_name": "FOCUS DYNAMICS GROUP BERHAD",
+    "shariah": false
+  },
+  "EVD": {
+    "code": "0174",
+    "short_name": "EVD",
+    "full_name": "EVD BERHAD",
+    "shariah": true
+  },
+  "KGROUP": {
+    "code": "0036",
+    "short_name": "KGROUP",
+    "full_name": "KEY ALLIANCE GROUP BERHAD",
+    "shariah": true
+  },
+  "1TECH": {
+    "code": "03041",
+    "short_name": "1TECH",
+    "full_name": "ONETECH SOLUTIONS HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "NOVAMSC": {
+    "code": "0026",
+    "short_name": "NOVAMSC",
+    "full_name": "NOVA MSC BERHAD",
+    "shariah": false
+  },
+  "SAFETY": {
+    "code": "03056",
+    "short_name": "SAFETY",
+    "full_name": "SAFETYWARE GROUP BERHAD",
+    "shariah": false
+  },
+  "GPHAROS": {
+    "code": "5649",
+    "short_name": "GPHAROS",
+    "full_name": "GOLDEN PHAROS BHD",
+    "shariah": true
+  },
+  "ONEGLOVE": {
+    "code": "5079",
+    "short_name": "ONEGLOVE",
+    "full_name": "ONE GLOVE GROUP BERHAD",
+    "shariah": true
+  },
+  "G3": {
+    "code": "7184",
+    "short_name": "G3",
+    "full_name": "G3 GLOBAL BERHAD",
+    "shariah": true
+  },
+  "BIOHLDG": {
+    "code": "0179",
+    "short_name": "BIOHLDG",
+    "full_name": "BIOALPHA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "DSR": {
+    "code": "03055",
+    "short_name": "DSR",
+    "full_name": "DSR TAIKO BERHAD",
+    "shariah": true
+  },
+  "MBN": {
+    "code": "0280",
+    "short_name": "MBN",
+    "full_name": "MYMBN BERHAD",
+    "shariah": false
+  },
+  "TFP": {
+    "code": "0145",
+    "short_name": "TFP",
+    "full_name": "TFP GROUP BERHAD",
+    "shariah": true
+  },
+  "MERIDIAN": {
+    "code": "5040",
+    "short_name": "MERIDIAN",
+    "full_name": "MERIDIAN BERHAD",
+    "shariah": true
+  },
+  "KOMARK": {
+    "code": "7017",
+    "short_name": "KOMARK",
+    "full_name": "KOMARKCORP BERHAD",
+    "shariah": true
+  },
+  "YB": {
+    "code": "5048",
+    "short_name": "YB",
+    "full_name": "YB VENTURES BERHAD",
+    "shariah": true
+  },
+  "KUCINGKO": {
+    "code": "0315",
+    "short_name": "KUCINGKO",
+    "full_name": "KUCINGKO BERHAD",
+    "shariah": false
+  },
+  "ALCOM": {
+    "code": "2674",
+    "short_name": "ALCOM",
+    "full_name": "ALCOM GROUP BERHAD",
+    "shariah": false
+  },
+  "GTRONIC": {
+    "code": "7022",
+    "short_name": "GTRONIC",
+    "full_name": "GLOBETRONICS TECHNOLOGY BERHAD",
+    "shariah": false
+  },
+  "SOLUTN": {
+    "code": "0093",
+    "short_name": "SOLUTN",
+    "full_name": "SOLUTION GROUP BERHAD",
+    "shariah": true
+  },
+  "PERTAMA": {
+    "code": "8532",
+    "short_name": "PERTAMA",
+    "full_name": "PERTAMA DIGITAL BERHAD",
+    "shariah": true
+  },
+  "D&O": {
+    "code": "7204",
+    "short_name": "D&O",
+    "full_name": "D & O GREEN TECHNOLOGIES BERHAD",
+    "shariah": true
+  },
+  "MSM": {
+    "code": "5202",
+    "short_name": "MSM",
+    "full_name": "MSM MALAYSIA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "JIANKUN": {
+    "code": "8923",
+    "short_name": "JIANKUN",
+    "full_name": "JIANKUN INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "PEOPLE": {
+    "code": "0356",
+    "short_name": "PEOPLE",
+    "full_name": "PEOPLELOGY BERHAD",
+    "shariah": true
+  },
+  "YGL": {
+    "code": "0086",
+    "short_name": "YGL",
+    "full_name": "YGL CONVERGENCE BERHAD",
+    "shariah": true
+  },
+  "IHB": {
+    "code": "7240",
+    "short_name": "IHB",
+    "full_name": "INFRAHARTA HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "PUC": {
+    "code": "0007",
+    "short_name": "PUC",
+    "full_name": "PUC BERHAD",
+    "shariah": true
+  },
+  "WARISAN": {
+    "code": "5016",
+    "short_name": "WARISAN",
+    "full_name": "WARISAN TC HOLDINGS BHD",
+    "shariah": false
+  },
+  "DATASONIC": {
+    "code": "5216",
+    "short_name": "DATASONIC",
+    "full_name": "DATASONIC GROUP BERHAD",
+    "shariah": true
+  },
+  "TTVHB": {
+    "code": "0272",
+    "short_name": "TTVHB",
+    "full_name": "TT VISION HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "KEYASIC": {
+    "code": "0143",
+    "short_name": "KEYASIC",
+    "full_name": "KEY ASIC BERHAD",
+    "shariah": true
+  },
+  "LKL": {
+    "code": "0182",
+    "short_name": "LKL",
+    "full_name": "LKL INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "ASDION": {
+    "code": "0068",
+    "short_name": "ASDION",
+    "full_name": "ASDION BERHAD",
+    "shariah": true
+  },
+  "POLYDM": {
+    "code": "03031",
+    "short_name": "POLYDM",
+    "full_name": "POLYDAMIC GROUP BERHAD",
+    "shariah": true
+  },
+  "HLT": {
+    "code": "0188",
+    "short_name": "HLT",
+    "full_name": "HLT GLOBAL BERHAD",
+    "shariah": true
+  },
+  "PGB": {
+    "code": "0091",
+    "short_name": "PGB",
+    "full_name": "PROPEL GLOBAL BERHAD",
+    "shariah": true
+  },
+  "CNASIA": {
+    "code": "7986",
+    "short_name": "CNASIA",
+    "full_name": "CN ASIA CORPORATION BHD",
+    "shariah": false
+  },
+  "XOXNET": {
+    "code": "0140",
+    "short_name": "XOXNET",
+    "full_name": "XOX NETWORKS BERHAD",
+    "shariah": false
+  },
+  "PAOS": {
+    "code": "5022",
+    "short_name": "PAOS",
+    "full_name": "PAOS HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "GENETEC": {
+    "code": "0104",
+    "short_name": "GENETEC",
+    "full_name": "GENETEC TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "MAG": {
+    "code": "0095",
+    "short_name": "MAG",
+    "full_name": "MAG HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MQTECH": {
+    "code": "0070",
+    "short_name": "MQTECH",
+    "full_name": "MQ TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "LCTITAN": {
+    "code": "5284",
+    "short_name": "LCTITAN",
+    "full_name": "LOTTE CHEMICAL TITAN HOLDING BERHAD",
+    "shariah": false
+  },
+  "SINARAN": {
+    "code": "5172",
+    "short_name": "SINARAN",
+    "full_name": "SINARAN ADVANCE GROUP BERHAD",
+    "shariah": true
+  },
+  "FSBM": {
+    "code": "9377",
+    "short_name": "FSBM",
+    "full_name": "FSBM HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "FLEXI": {
+    "code": "0231",
+    "short_name": "FLEXI",
+    "full_name": "FLEXIDYNAMIC HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "HEXCARE": {
+    "code": "7803",
+    "short_name": "HEXCARE",
+    "full_name": "HEXTAR HEALTHCARE BERHAD",
+    "shariah": true
+  },
+  "BPURI": {
+    "code": "5932",
+    "short_name": "BPURI",
+    "full_name": "BINA PURI HOLDINGS BHD",
+    "shariah": true
+  },
+  "ECOHLDS": {
+    "code": "0059",
+    "short_name": "ECOHLDS",
+    "full_name": "ECOBUILT HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "EIB": {
+    "code": "0255",
+    "short_name": "EIB",
+    "full_name": "ECOSCIENCE INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "THETA": {
+    "code": "9075",
+    "short_name": "THETA",
+    "full_name": "THETA EDGE BERHAD",
+    "shariah": true
+  },
+  "TECHBASE": {
+    "code": "8966",
+    "short_name": "TECHBASE",
+    "full_name": "TECHBASE INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "AEM": {
+    "code": "7146",
+    "short_name": "AEM",
+    "full_name": "AE MULTI HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "AHB": {
+    "code": "7315",
+    "short_name": "AHB",
+    "full_name": "AHB HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MTOUCHE": {
+    "code": "0092",
+    "short_name": "MTOUCHE",
+    "full_name": "MTOUCHE TECHNOLOGY BERHAD",
+    "shariah": false
+  },
+  "TDEX": {
+    "code": "0132",
+    "short_name": "TDEX",
+    "full_name": "TECHNODEX BHD",
+    "shariah": true
+  },
+  "YLI": {
+    "code": "7014",
+    "short_name": "YLI",
+    "full_name": "YLI HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MUIIND": {
+    "code": "3891",
+    "short_name": "MUIIND",
+    "full_name": "MALAYAN UNITED INDUSTRIES BERHAD",
+    "shariah": true
+  },
+  "CABNET": {
+    "code": "0191",
+    "short_name": "CABNET",
+    "full_name": "CABNET HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "AIMAX": {
+    "code": "0041",
+    "short_name": "AIMAX",
+    "full_name": "AIMAX BERHAD",
+    "shariah": false
+  },
+  "SCNWOLF": {
+    "code": "7239",
+    "short_name": "SCNWOLF",
+    "full_name": "SCANWOLF CORPORATION BHD",
+    "shariah": true
+  },
+  "PMCORP": {
+    "code": "4081",
+    "short_name": "PMCORP",
+    "full_name": "PAN MALAYSIA CORPORATION BERHAD",
+    "shariah": true
+  },
+  "PESTEC": {
+    "code": "5219",
+    "short_name": "PESTEC",
+    "full_name": "PESTEC INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "VINVEST": {
+    "code": "0069",
+    "short_name": "VINVEST",
+    "full_name": "VINVEST CAPITAL HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "AIM": {
+    "code": "0122",
+    "short_name": "AIM",
+    "full_name": "ADVANCE INFORMATION MARKETING BERHAD",
+    "shariah": true
+  },
+  "AZRB": {
+    "code": "7078",
+    "short_name": "AZRB",
+    "full_name": "AHMAD ZAKI RESOURCES BHD",
+    "shariah": true
+  },
+  "MAA": {
+    "code": "1198",
+    "short_name": "MAA",
+    "full_name": "MAA GROUP BERHAD",
+    "shariah": false
+  },
+  "TAWIN": {
+    "code": "7097",
+    "short_name": "TAWIN",
+    "full_name": "TA WIN HOLDINGS BERHAD",
+    "shariah": false
+  },
+  "SNOWFIT": {
+    "code": "03054",
+    "short_name": "SNOWFIT",
+    "full_name": "SNOWFIT GROUP BERHAD",
+    "shariah": false
+  },
+  "SALUTE": {
+    "code": "0183",
+    "short_name": "SALUTE",
+    "full_name": "SALUTICA BERHAD",
+    "shariah": true
+  },
+  "STRAITS": {
+    "code": "0080",
+    "short_name": "STRAITS",
+    "full_name": "STRAITS ENERGY RESOURCES BERHAD",
+    "shariah": true
+  },
+  "PINEAPP": {
+    "code": "0006",
+    "short_name": "PINEAPP",
+    "full_name": "PINEAPPLE RESOURCES BHD",
+    "shariah": false
+  },
+  "TOMYPAK": {
+    "code": "7285",
+    "short_name": "TOMYPAK",
+    "full_name": "TOMYPAK HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "ZENTECH": {
+    "code": "0094",
+    "short_name": "ZENTECH",
+    "full_name": "ZEN TECH INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "GIIB": {
+    "code": "7192",
+    "short_name": "GIIB",
+    "full_name": "GIIB HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "FAST": {
+    "code": "0084",
+    "short_name": "FAST",
+    "full_name": "FAST ENERGY HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "SEERS": {
+    "code": "03009",
+    "short_name": "SEERS",
+    "full_name": "SEERS BERHAD",
+    "shariah": true
+  },
+  "EWICAP": {
+    "code": "5283",
+    "short_name": "EWICAP",
+    "full_name": "EWI CAPITAL BERHAD",
+    "shariah": false
+  },
+  "POS": {
+    "code": "4634",
+    "short_name": "POS",
+    "full_name": "POS MALAYSIA BHD",
+    "shariah": true
+  },
+  "PMBTECH": {
+    "code": "7172",
+    "short_name": "PMBTECH",
+    "full_name": "PMB TECHNOLOGY BERHAD",
+    "shariah": true
+  },
+  "GPACKET": {
+    "code": "0082",
+    "short_name": "GPACKET",
+    "full_name": "GREEN PACKET BERHAD",
+    "shariah": true
+  },
+  "HEXTECH": {
+    "code": "5136",
+    "short_name": "HEXTECH",
+    "full_name": "HEXTAR TECHNOLOGIES SOLUTIONS BERHAD",
+    "shariah": true
+  },
+  "KRONO": {
+    "code": "0176",
+    "short_name": "KRONO",
+    "full_name": "KRONOLOGI ASIA BERHAD",
+    "shariah": true
+  },
+  "ITRONIC": {
+    "code": "9393",
+    "short_name": "ITRONIC",
+    "full_name": "INDUSTRONICS BERHAD",
+    "shariah": true
+  },
+  "WIDAD": {
+    "code": "0162",
+    "short_name": "WIDAD",
+    "full_name": "WIDAD GROUP BERHAD",
+    "shariah": true
+  },
+  "KANGER": {
+    "code": "0170",
+    "short_name": "KANGER",
+    "full_name": "KANGER INTERNATIONAL BERHAD",
+    "shariah": true
+  },
+  "VIZIONE": {
+    "code": "7070",
+    "short_name": "VIZIONE",
+    "full_name": "VIZIONE HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "PRG": {
+    "code": "7168",
+    "short_name": "PRG",
+    "full_name": "PRG HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "MMAG": {
+    "code": "0034",
+    "short_name": "MMAG",
+    "full_name": "MMAG HOLDINGS BERHAD",
+    "shariah": true
+  },
+  "BJFOOD": {
+    "code": "5196",
+    "short_name": "BJFOOD",
+    "full_name": "BERJAYA FOOD BERHAD",
+    "shariah": true
+  },
+  "RL": {
+    "code": "0219",
+    "short_name": "RL",
+    "full_name": "RESERVOIR LINK ENERGY BHD",
+    "shariah": true
+  },
+  "DATAPRP": {
+    "code": "8338",
+    "short_name": "DATAPRP",
+    "full_name": "DATAPREP HOLDINGS BHD",
+    "shariah": true
+  },
+  "LYC": {
+    "code": "0075",
+    "short_name": "LYC",
+    "full_name": "LYC HEALTHCARE BERHAD",
+    "shariah": false
+  },
+  "OASIS": {
+    "code": "5265",
+    "short_name": "OASIS",
+    "full_name": "OASIS HARVEST CORPORATION BERHAD",
+    "shariah": false
+  },
+  "HANDAL": {
+    "code": "7253",
+    "short_name": "HANDAL",
+    "full_name": "HANDAL ENERGY BERHAD",
+    "shariah": true
+  },
+  "TEGRA": {
+    "code": "9008",
+    "short_name": "TEGRA",
+    "full_name": "TEGRA BERHAD",
+    "shariah": true
+  },
+  "AAGB": {
+    "code": "5238",
+    "short_name": "AAGB",
+    "full_name": "AIRASIA GROUP BERHAD",
+    "shariah": true
+  }
+}

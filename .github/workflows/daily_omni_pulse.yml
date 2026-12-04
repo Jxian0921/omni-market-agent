@@ -1,0 +1,39 @@
+name: Omni-Market 24/7 Autonomous Cloud Sentinel (Never Hibernates)
+
+on:
+  schedule:
+    # Runs automatically every 15 minutes 24/7/365 on GitHub Cloud (zero PC / zero chat window needed!)
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: omni-market-sentinel
+  cancel-in-progress: false
+
+jobs:
+  sentinel-24-7:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Restore Persistent Sentinel State (Deduplication & Watchlist)
+        uses: actions/cache@v4
+        with:
+          path: outputs/sentinel_state.json
+          key: sentinel-state-${{ github.run_id }}
+          restore-keys: |
+            sentinel-state-
+
+      - name: Install Pillow & Noto CJK Fonts for TradingView Candlestick Charts
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
+          pip install -q pillow
+
+      - name: Execute Autonomous News-First Sentinel Scan & Push to Telegram
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3-flash-preview
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 -u agent.py --sentinel-once
