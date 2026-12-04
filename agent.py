@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Omni-Market 24/7 Autonomous Push Sentinel + Interactive Telegram Analyst (@AmuroStockAgent_bot)
+Omni-Market 24/7 Autonomous Push Sentinel + Interactive Telegram Analyst
 
 Architecture:
   1. AUTONOMOUS 24/7 PUSH SENTINEL (Thread A — zero user prompting needed!):
@@ -716,6 +716,10 @@ def _handle_single_telegram_update(u: dict[str, Any]) -> None:
     else:
         return
     if not txt:
+        return
+
+    allowed_owner = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if allowed_owner and chat_id != allowed_owner:
         return
 
     os.environ["TELEGRAM_CHAT_ID"] = chat_id
