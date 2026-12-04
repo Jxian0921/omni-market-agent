@@ -713,6 +713,17 @@ def _handle_single_telegram_update(u: dict[str, Any]) -> None:
         cq = u["callback_query"]
         chat_id = str(cq["message"]["chat"]["id"])
         txt = (cq.get("data") or "").strip()
+        tok = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+        if tok and cq.get("id"):
+            try:
+                ack_req = urllib.request.Request(
+                    f"https://api.telegram.org/bot{tok}/answerCallbackQuery",
+                    data=json.dumps({"callback_query_id": cq["id"]}).encode("utf-8"),
+                    headers={"Content-Type": "application/json"},
+                )
+                urllib.request.urlopen(ack_req, timeout=5).read()
+            except Exception:
+                pass
     else:
         return
     if not txt:
@@ -845,6 +856,11 @@ def drain_telegram_updates_once() -> None:
         for u in updates:
             offset = u["update_id"] + 1
             _handle_single_telegram_update(u)
+        if updates:
+            try:
+                urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getUpdates?timeout=0&offset={offset}", timeout=5).read()
+            except Exception:
+                pass
         with STATE_LOCK:
             st = load_state()
             st["telegram_offset"] = offset
