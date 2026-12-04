@@ -719,6 +719,11 @@ def _handle_single_telegram_update(u: dict[str, Any]) -> None:
         return
 
     os.environ["TELEGRAM_CHAT_ID"] = chat_id
+    with STATE_LOCK:
+        st_bind = load_state()
+        if st_bind.get("bound_chat_id") != chat_id:
+            st_bind["bound_chat_id"] = chat_id
+            save_state(st_bind)
     low = txt.lower().strip()
 
     if low in ("/start", "start", "/help", "help"):
@@ -895,6 +900,10 @@ def _start_optional_healthcheck_server() -> None:
 
 def main() -> None:
     load_dotenv(ROOT_DIR / ".env")
+    if not os.environ.get("TELEGRAM_CHAT_ID", "").strip():
+        cached_cid = str(load_state().get("bound_chat_id") or "").strip()
+        if cached_cid:
+            os.environ["TELEGRAM_CHAT_ID"] = cached_cid
     parser = argparse.ArgumentParser(description="Omni-Market 24/7 Autonomous Sentinel & Telegram Bot")
     parser.add_argument("--mode", choices=["ticker", "pulse"], default="ticker")
     parser.add_argument("--symbol", default="MYX:INARI")
