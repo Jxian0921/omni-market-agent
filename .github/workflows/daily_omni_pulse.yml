@@ -2,9 +2,13 @@ name: Omni-Market 24/7 Autonomous Cloud Sentinel (Never Hibernates)
 
 on:
   schedule:
-    # Runs automatically every 15 minutes 24/7/365 on GitHub Cloud (zero PC / zero chat window needed!)
-    - cron: '*/15 * * * *'
+    # Off-peak minutes avoid GitHub's :00/:15/:30/:45 cron stampede and act as a 24/7 watchdog
+    - cron: '11,41 * * * *'
   workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
 
 concurrency:
   group: omni-market-sentinel
@@ -13,12 +17,12 @@ concurrency:
 jobs:
   sentinel-24-7:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
 
       - name: Restore Persistent Sentinel State (Deduplication & Watchlist)
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: outputs/sentinel_state.json
           key: sentinel-state-${{ github.run_id }}
@@ -30,10 +34,27 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
           pip install -q pillow
 
-      - name: Execute Autonomous News-First Sentinel Scan & Push to Telegram
+      - name: Run 24/7 Live Sentinel + Real-Time Telegram Bot (5-Hour Continuous Shift)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3-flash-preview
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python3 -u agent.py --sentinel-once
+        run: python3 -u agent.py --listen-telegram --max-runtime 18000
+
+      - name: Save Persistent Sentinel State Before Relay
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: outputs/sentinel_state.json
+          key: sentinel-state-${{ github.run_id }}
+
+      - name: Relay Next 5-Hour Cloud Shift Seamlessly
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          QUEUED=$(gh run list --repo "${{ github.repository }}" --workflow daily_omni_pulse.yml --json status --jq '[.[] | select(.status=="queued" or .status=="waiting" or .status=="pending")] | length' || echo "0")
+          if [ "$QUEUED" = "0" ]; then
+            gh workflow run daily_omni_pulse.yml --repo "${{ github.repository }}" --ref main || true
+          fi

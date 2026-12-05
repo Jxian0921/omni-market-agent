@@ -668,10 +668,10 @@ def run_single_sentinel_cycle(cycle: int = 3) -> int:
     now_myt = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=8)
     day_str = now_myt.strftime("%Y-%m-%d")
     slot = ""
-    if now_myt.hour == 8 and 20 <= now_myt.minute <= 50:
+    if (now_myt.hour == 8 and now_myt.minute >= 20) or (now_myt.hour == 9) or (now_myt.hour == 10 and now_myt.minute <= 30):
         slot = f"{day_str}_morning_us_close"
         banner = "🌅 【每日 08:30 早盘自动简报 · 美股收盘与开盘前瞻】"
-    elif now_myt.hour == 17 and 5 <= now_myt.minute <= 35:
+    elif (now_myt.hour == 17 and now_myt.minute >= 10) or (now_myt.hour == 18):
         slot = f"{day_str}_evening_bursa_close"
         banner = "🌇 【每日 17:15 马股收盘自动复盘 · 全市场异动汇总】"
 
@@ -691,9 +691,13 @@ def run_single_sentinel_cycle(cycle: int = 3) -> int:
     return alerts_this_cycle
 
 
-def autonomous_sentinel_worker() -> None:
+def autonomous_sentinel_worker(push_boot_demo: bool = True) -> None:
     print("🛰️ 24/7 Autonomous Push Sentinel Thread STARTED (interval=300s)...", flush=True)
-    _seed_initial_state_if_needed(push_demo=True)
+    _seed_initial_state_if_needed(push_demo=push_boot_demo)
+    try:
+        run_single_sentinel_cycle(cycle=3)
+    except Exception as init_err:
+        print(f"[Sentinel initial cycle warn] {init_err}", file=sys.stderr, flush=True)
     cycle = 0
     while True:
         try:
@@ -869,18 +873,25 @@ def drain_telegram_updates_once() -> None:
         print(f"[drain tg warn] {exc}", file=sys.stderr)
 
 
-def listen_telegram_bot() -> None:
+def listen_telegram_bot(max_runtime_sec: int = 0) -> None:
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not token:
         print("Error: TELEGRAM_BOT_TOKEN missing in .env", file=sys.stderr)
         sys.exit(1)
 
-    print("🤖 Interactive Telegram Listener READY...", flush=True)
+    deadline = (time.monotonic() + max_runtime_sec) if max_runtime_sec > 0 else 0.0
+    print(f"🤖 Interactive Telegram Listener READY (max_runtime={max_runtime_sec or 'infinite'}s)...", flush=True)
     with STATE_LOCK:
         offset = int(load_state().get("telegram_offset", 0))
     while True:
+        if deadline and time.monotonic() >= deadline:
+            print("🔄 Cloud shift max-runtime reached; exiting cleanly to save state & relay next shift.", flush=True)
+            break
+        poll_timeout = 25
+        if deadline:
+            poll_timeout = max(1, min(25, int(deadline - time.monotonic())))
         try:
-            with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getUpdates?timeout=25&offset={offset}", timeout=32) as r:
+            with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getUpdates?timeout={poll_timeout}&offset={offset}", timeout=poll_timeout + 8) as r:
                 updates = json.loads(r.read().decode("utf-8")).get("result", [])
             for u in updates:
                 offset = u["update_id"] + 1
@@ -889,6 +900,11 @@ def listen_telegram_bot() -> None:
                     st["telegram_offset"] = offset
                     save_state(st)
                 _handle_single_telegram_update(u)
+            if updates:
+                try:
+                    urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getUpdates?timeout=0&offset={offset}", timeout=5).read()
+                except Exception:
+                    pass
         except KeyboardInterrupt:
             break
         except Exception as exc:
@@ -930,7 +946,8 @@ def main() -> None:
     parser.add_argument("--keyword", default="")
     parser.add_argument("--bars", type=int, default=105)
     parser.add_argument("--listen-telegram", action="store_true", help="Run persistent 24/7 Autonomous Push Sentinel + Interactive Bot")
-    parser.add_argument("--sentinel-once", action="store_true", help="Run 1 stateless cloud Sentinel pass + drain Telegram queue (for GitHub Actions 24/7 cron)")
+    parser.add_argument("--max-runtime", type=int, default=0, help="Graceful max runtime in seconds for continuous cloud shifts (0 = infinite)")
+    parser.add_argument("--sentinel-once", action="store_true", help="Run 1 stateless cloud Sentinel pass + drain Telegram queue")
     args = parser.parse_args()
 
     if args.sentinel_once:
@@ -942,9 +959,13 @@ def main() -> None:
 
     if args.listen_telegram:
         _start_optional_healthcheck_server()
-        t_sentinel = threading.Thread(target=autonomous_sentinel_worker, daemon=True)
+        t_sentinel = threading.Thread(
+            target=autonomous_sentinel_worker,
+            kwargs={"push_boot_demo": args.max_runtime == 0},
+            daemon=True,
+        )
         t_sentinel.start()
-        listen_telegram_bot()
+        listen_telegram_bot(max_runtime_sec=args.max_runtime)
         return
 
     data, imgs = run_analysis_pipeline(args.mode, symbol=args.symbol, keyword=args.keyword, bars=args.bars)
