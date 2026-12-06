@@ -253,9 +253,15 @@ def enrich_indicators(candles: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return candles
 
 
-def _fmt_px(v: float) -> str:
+def _fmt_px(v: float, is_fx: bool = False) -> str:
     if abs(v) >= 1000:
         return f"{v:,.2f}"
+    if is_fx:
+        if abs(v) >= 20:
+            return f"{v:.3f}"
+        if abs(v) < 0.1:
+            return f"{v:.5f}"
+        return f"{v:.4f}"
     if abs(v) >= 10:
         return f"{v:.2f}"
     return f"{v:.3f}"
@@ -334,7 +340,8 @@ def render_tradingview_chart(symbol: str, all_candles: list[dict[str, Any]], vis
                 highs.append(val)
     p_min = min(lows)
     p_max = max(highs)
-    pad = max((p_max - p_min) * 0.06, p_max * 0.01)
+    is_fx = symbol.upper().startswith(("FX:", "FX_IDC:", "OANDA:"))
+    pad = max((p_max - p_min) * 0.07, p_max * (0.0015 if is_fx else 0.01))
     p_lo, p_hi = p_min - pad, p_max + pad
 
     def price_to_y(p: float) -> int:
@@ -345,7 +352,7 @@ def render_tradingview_chart(symbol: str, all_candles: list[dict[str, Any]], vis
         pv = p_lo + (p_hi - p_lo) * (step_i / 6.0)
         py = price_to_y(pv)
         draw.line((LEFT, py, RIGHT, py), fill=TV_GRID, width=1)
-        draw.text((RIGHT + 8, py - 7), _fmt_px(pv), font=f_axis, fill=TV_MUTED)
+        draw.text((RIGHT + 8, py - 7), _fmt_px(pv, is_fx), font=f_axis, fill=TV_MUTED)
 
     # Key Swing Support & Resistance dashed lines (60-bar swing high & low)
     recent_window = bars[-60:] if len(bars) >= 60 else bars
@@ -355,8 +362,8 @@ def render_tradingview_chart(symbol: str, all_candles: list[dict[str, Any]], vis
     y_sup = price_to_y(swing_lo)
     _draw_dashed_hline(draw, LEFT, RIGHT, y_res, (239, 83, 80))
     _draw_dashed_hline(draw, LEFT, RIGHT, y_sup, (38, 166, 154))
-    draw.text((RIGHT - 165, max(P1_TOP + 6, y_res - 18)), f"Resist: {_fmt_px(swing_hi)}", font=f_axis, fill=TV_DOWN)
-    draw.text((RIGHT - 165, min(P1_BOT - 18, y_sup + 4)), f"Support: {_fmt_px(swing_lo)}", font=f_axis, fill=TV_UP)
+    draw.text((RIGHT - 165, max(P1_TOP + 6, y_res - 18)), f"Resist: {_fmt_px(swing_hi, is_fx)}", font=f_axis, fill=TV_DOWN)
+    draw.text((RIGHT - 165, min(P1_BOT - 18, y_sup + 4)), f"Support: {_fmt_px(swing_lo, is_fx)}", font=f_axis, fill=TV_UP)
 
     # Draw Candlesticks (Wicks + Bodies)
     half_w = max(1, candle_w // 2)
@@ -400,7 +407,7 @@ def render_tradingview_chart(symbol: str, all_candles: list[dict[str, Any]], vis
             return
         py = max(P1_TOP + 10, min(P1_BOT - 10, price_to_y(val)))
         draw.rounded_rectangle((RIGHT + 2, py - 10, W - 6, py + 10), radius=4, fill=bg_col)
-        draw.text((RIGHT + 7, py - 7), _fmt_px(val), font=f_tag, fill=(255, 255, 255))
+        draw.text((RIGHT + 7, py - 7), _fmt_px(val, is_fx), font=f_tag, fill=(255, 255, 255))
 
     _draw_axis_pill(last.get("sma200"), TV_SMA200)
     _draw_axis_pill(last.get("ema50"), TV_EMA50)
@@ -472,16 +479,17 @@ def render_tradingview_chart(symbol: str, all_candles: list[dict[str, Any]], vis
 
     # --- TOP TRADINGVIEW HEADER & INDICATOR LEGEND ---
     draw.text((LEFT, 16), f"{symbol}  •  {interval}  •  TradingView Chart", font=f_title, fill=TV_TEXT)
+    chg_abs_str = f"{chg_abs:+.4f}" if (is_fx and abs(last["c"]) < 20) else (f"{chg_abs:+.3f}" if is_fx else f"{chg_abs:+.2f}")
     ohlc_str = (
-        f"O {_fmt_px(last['o'])}   H {_fmt_px(last['h'])}   L {_fmt_px(last['l'])}   "
-        f"C {_fmt_px(last['c'])}   ({chg_abs:+.2f} / {chg_pct:+.2f}%)"
+        f"O {_fmt_px(last['o'], is_fx)}   H {_fmt_px(last['h'], is_fx)}   L {_fmt_px(last['l'], is_fx)}   "
+        f"C {_fmt_px(last['c'], is_fx)}   ({chg_abs_str} / {chg_pct:+.2f}%)"
     )
     draw.text((470, 20), ohlc_str, font=f_legend, fill=last_col)
 
     # Overlay MA Legend inside top-left of Pane 1 (just like TradingView!)
-    e20_s = _fmt_px(last["ema20"]) if isinstance(last.get("ema20"), (int, float)) else "N/A"
-    e50_s = _fmt_px(last["ema50"]) if isinstance(last.get("ema50"), (int, float)) else "N/A"
-    s200_s = _fmt_px(last["sma200"]) if isinstance(last.get("sma200"), (int, float)) else "N/A"
+    e20_s = _fmt_px(last["ema20"], is_fx) if isinstance(last.get("ema20"), (int, float)) else "N/A"
+    e50_s = _fmt_px(last["ema50"], is_fx) if isinstance(last.get("ema50"), (int, float)) else "N/A"
+    s200_s = _fmt_px(last["sma200"], is_fx) if isinstance(last.get("sma200"), (int, float)) else "N/A"
     draw.text((LEFT + 10, P1_TOP + 8), f"EMA 20: {e20_s}", font=f_legend, fill=TV_EMA20)
     draw.text((LEFT + 175, P1_TOP + 8), f"EMA 50: {e50_s}", font=f_legend, fill=TV_EMA50)
     draw.text((LEFT + 340, P1_TOP + 8), f"SMA 200: {s200_s}", font=f_legend, fill=TV_SMA200)

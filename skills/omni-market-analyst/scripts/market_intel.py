@@ -102,8 +102,14 @@ MACRO_RADAR_BASKET = {
         "TVC:DXY",
         "TVC:US10Y",
         "FX_IDC:USDMYR",
+        "FX_IDC:SGDMYR",
+        "FX_IDC:USDSGD",
         "FX:USDJPY",
+        "FX:EURUSD",
+        "FX:GBPUSD",
         "FX_IDC:USDCNH",
+        "FX:USDCHF",
+        "FX:AUDUSD",
         "TVC:GOLD",
         "TVC:SILVER",
         "TVC:UKOIL",
@@ -165,9 +171,14 @@ THEME_BASKETS: dict[str, list[str]] = {
         "MYX:DIALOG",
     ],
     "fx_crypto": [
-        "FX_IDC:USDMYR",
         "TVC:DXY",
+        "FX_IDC:USDMYR",
+        "FX_IDC:SGDMYR",
+        "FX_IDC:USDSGD",
         "FX:USDJPY",
+        "FX:EURUSD",
+        "FX:GBPUSD",
+        "FX_IDC:USDCNH",
         "BINANCE:BTCUSDT",
         "BINANCE:ETHUSDT",
         "BINANCE:SOLUSDT",
@@ -410,6 +421,27 @@ def fetch_macro_radar() -> dict[str, Any]:
             ),
         }
 
+    fx_matrix: dict[str, Any] = {}
+    for fx_sym, fx_label in (
+        ("TVC:DXY", "DXY (美元权重指数)"),
+        ("FX_IDC:USDMYR", "USD/MYR (美元/马币)"),
+        ("FX_IDC:SGDMYR", "SGD/MYR (新币/马币)"),
+        ("FX_IDC:USDSGD", "USD/SGD (美元/新币)"),
+        ("FX:USDJPY", "USD/JPY (美元/日元)"),
+        ("FX:EURUSD", "EUR/USD (欧元/美元)"),
+        ("FX:GBPUSD", "GBP/USD (英镑/美元)"),
+        ("FX_IDC:USDCNH", "USD/CNH (美元/离岸人民币)"),
+    ):
+        fx_row = all_rows.get(fx_sym, {})
+        if fx_row.get("close") is not None:
+            fx_matrix[fx_label] = {
+                "spot": fx_row.get("close"),
+                "change_pct": round(fx_row.get("change") or 0.0, 3),
+                "RSI": fx_row.get("RSI"),
+            }
+    if fx_matrix:
+        cross_diagnostics["weighted_major_fx_matrix"] = fx_matrix
+
     return {
         "timestamp_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
         "cross_asset_diagnostics": cross_diagnostics,
@@ -438,8 +470,17 @@ SMART_NEWS_KEYWORDS: dict[str, tuple[str, str]] = {
     "UKOIL": ("Brent Crude Oil OPEC", "布伦特原油 油价"),
     "COPPER": ("Copper price", "铜价"),
     "USDMYR": ("Malaysia Ringgit MYR BNM", "马币 令吉 汇率"),
+    "SGDMYR": ("Singapore Dollar SGD Malaysia Ringgit MAS", "新币 马币 汇率 新加坡金管局"),
+    "USDSGD": ("Singapore Dollar SGD MAS", "新币 美元 新加坡金管局"),
     "DXY": ("US Dollar Fed interest rate", "美元指数 美联储"),
-    "USDJPY": ("Japanese Yen BOJ", "日元 日本央行"),
+    "USDJPY": ("Japanese Yen BOJ", "日元 日本央行 汇率"),
+    "EURUSD": ("Euro ECB interest rate", "欧元 欧洲央行 汇率"),
+    "GBPUSD": ("British Pound Bank of England", "英镑 英国央行"),
+    "USDCNH": ("Chinese Yuan PBOC", "人民币 离岸人民币 汇率"),
+    "USDCHF": ("Swiss Franc SNB", "瑞士法郎 瑞士央行"),
+    "AUDUSD": ("Australian Dollar RBA", "澳元 澳洲联储"),
+    "EURMYR": ("Euro Malaysia Ringgit ECB BNM", "欧元 马币 汇率"),
+    "JPYMYR": ("Japanese Yen Malaysia Ringgit BOJ", "日元 马币 汇率"),
     "NVDA": ("NVIDIA", "英伟达"),
     "AMD": ("AMD", "AMD 超威"),
     "INTC": ("Intel", "英特尔"),

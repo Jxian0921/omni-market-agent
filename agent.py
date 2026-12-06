@@ -53,9 +53,27 @@ import market_intel as mi  # type: ignore
 SCAN_INTERVAL_SEC = 300        # Check markets, breaking news & filings every 5 minutes (24/7)
 MOVE_COOLDOWN_SEC = 6 * 3600   # 6h cooldown per symbol for price/RSI alerts (prevents duplicate spam)
 
+# Strictly high-weight global reserve + regional anchor currencies only (excludes unweighted minor/exotic currencies)
+ALLOWED_WEIGHTED_CURRENCIES = {"USD", "EUR", "JPY", "GBP", "SGD", "MYR", "CNH", "CNY", "CHF", "AUD", "CAD", "DXY"}
+
+WEIGHTED_FX_BOARD = [
+    ("TVC:DXY", "🇺🇸 DXY 美元权重指数"),
+    ("FX_IDC:SGDMYR", "🇸🇬🇲🇾 SGD/MYR 新币/马币"),
+    ("FX_IDC:USDMYR", "🇺🇸🇲🇾 USD/MYR 美元/马币"),
+    ("FX_IDC:USDSGD", "🇺🇸🇸🇬 USD/SGD 美元/新币"),
+    ("FX:USDJPY", "🇺🇸🇯🇵 USD/JPY 美元/日元"),
+    ("FX:EURUSD", "🇪🇺🇺🇸 EUR/USD 欧元/美元"),
+    ("FX:GBPUSD", "🇬🇧🇺🇸 GBP/USD 英镑/美元"),
+    ("FX_IDC:USDCNH", "🇺🇸🇨🇳 USD/CNH 美元/离岸人民币"),
+    ("FX:USDCHF", "🇺🇸🇨🇭 USD/CHF 美元/瑞郎"),
+    ("FX:AUDUSD", "🇦🇺🇺🇸 AUD/USD 澳元/美元"),
+]
+
 CORE_WATCH_SYMBOLS = [
-    # Macro, Metals, Oil, FX & Crypto (24/7)
-    "TVC:GOLD", "TVC:SILVER", "TVC:USOIL", "FX_IDC:USDMYR", "TVC:DXY", "BINANCE:BTCUSDT", "BINANCE:ETHUSDT",
+    # Macro, Metals, Oil, Weighted Major FX (USD/SGD/MYR/JPY/EUR/GBP/CNH) & Crypto (24/7)
+    "TVC:GOLD", "TVC:SILVER", "TVC:USOIL",
+    "TVC:DXY", "FX_IDC:SGDMYR", "FX_IDC:USDMYR", "FX_IDC:USDSGD", "FX:USDJPY", "FX:EURUSD", "FX:GBPUSD", "FX_IDC:USDCNH",
+    "BINANCE:BTCUSDT", "BINANCE:ETHUSDT",
     # US Semiconductors, Elon/SpaceX Ecosystem & MedTech
     "NASDAQ:NVDA", "NASDAQ:AMD", "NASDAQ:INTC", "NASDAQ:AVGO", "NYSE:TSM",
     "NASDAQ:TSLA", "NASDAQ:RKLB", "NYSE:DXYZ", "NASDAQ:GOOGL", "NASDAQ:ISRG", "NYSE:ABT",
@@ -68,7 +86,11 @@ NEWS_WATCH_TARGETS = [
     ("Ethereum", "BINANCE:ETHUSDT", "CRYPTO"),
     ("Gold price XAU", "TVC:GOLD", "MACRO"),
     ("Crude Oil WTI", "TVC:USOIL", "MACRO"),
-    ("Malaysia Ringgit MYR", "FX_IDC:USDMYR", "MACRO"),
+    ("Malaysia Ringgit MYR BNM", "FX_IDC:USDMYR", "MACRO"),
+    ("Singapore Dollar SGD MAS", "FX_IDC:SGDMYR", "MACRO"),
+    ("Japanese Yen BOJ", "FX:USDJPY", "MACRO"),
+    ("Euro ECB EURUSD", "FX:EURUSD", "MACRO"),
+    ("US Dollar Fed DXY", "TVC:DXY", "MACRO"),
     ("Inari", "MYX:INARI", "MY"),
     ("UWC", "MYX:UWC", "MY"),
     ("Vitrox", "MYX:VITROX", "MY"),
@@ -84,8 +106,10 @@ MATERIAL_KEYWORDS = (
     "ban", "tariff", "spacex", "starlink", "optimus", "provident fund", "epf", "kwap",
     "upgrade", "downgrade", "price target", "buyback", "acquire", "merger", "surge", "plunge",
     "crash", "slid", "selloff", "warning", "quantum", "cryptography", "etf", "lender", "loan",
-    "fed", "rate hike", "rate cut", "opec", "sanction", "hack", "liquidation",
-    "季报", "业绩", "财报", "股息", "除权", "配售", "红股", "合约", "中标", "突破", "暴涨", "暴跌", "跳水", "警告", "抛售", "公积金", "目标价", "美联储",
+    "fed", "fomc", "boj", "ecb", "mas", "bnm", "cpi", "nonfarm", "intervention", "carry trade",
+    "rate hike", "rate cut", "opec", "sanction", "hack", "liquidation",
+    "季报", "业绩", "财报", "股息", "除权", "配售", "红股", "合约", "中标", "突破", "暴涨", "暴跌", "跳水",
+    "警告", "抛售", "公积金", "目标价", "美联储", "央行", "加息", "降息", "干预", "非农", "新币", "日元", "欧元", "汇率",
 )
 
 MACRO_ALIASES: dict[str, str] = {
@@ -93,8 +117,20 @@ MACRO_ALIASES: dict[str, str] = {
     "SILVER": "TVC:SILVER", "XAG": "TVC:SILVER", "XAGUSD": "TVC:SILVER", "白银": "TVC:SILVER",
     "OIL": "TVC:USOIL", "USOIL": "TVC:USOIL", "WTI": "TVC:USOIL", "原油": "TVC:USOIL",
     "BRENT": "TVC:UKOIL", "UKOIL": "TVC:UKOIL",
-    "USDMYR": "FX_IDC:USDMYR", "MYR": "FX_IDC:USDMYR", "马币": "FX_IDC:USDMYR",
-    "DXY": "TVC:DXY", "USDJPY": "FX:USDJPY",
+    # Weighted Major Currencies (USD, SGD, MYR, JPY, EUR, GBP, CNH, CHF, AUD)
+    "USD": "TVC:DXY", "DXY": "TVC:DXY", "美元": "TVC:DXY", "美元指数": "TVC:DXY",
+    "SGD": "FX_IDC:SGDMYR", "SGDMYR": "FX_IDC:SGDMYR", "新币": "FX_IDC:SGDMYR", "新加坡元": "FX_IDC:SGDMYR",
+    "MYRSGD": "FX_IDC:SGDMYR",
+    "USDSGD": "FX_IDC:USDSGD", "SGDUSD": "FX_IDC:USDSGD",
+    "USDMYR": "FX_IDC:USDMYR", "MYR": "FX_IDC:USDMYR", "马币": "FX_IDC:USDMYR", "令吉": "FX_IDC:USDMYR",
+    "JPY": "FX:USDJPY", "USDJPY": "FX:USDJPY", "日元": "FX:USDJPY",
+    "JPYMYR": "FX_IDC:JPYMYR",
+    "EUR": "FX:EURUSD", "EURUSD": "FX:EURUSD", "欧元": "FX:EURUSD",
+    "EURMYR": "FX_IDC:EURMYR",
+    "GBP": "FX:GBPUSD", "GBPUSD": "FX:GBPUSD", "英镑": "FX:GBPUSD",
+    "CNH": "FX_IDC:USDCNH", "CNY": "FX_IDC:USDCNH", "USDCNH": "FX_IDC:USDCNH", "人民币": "FX_IDC:USDCNH",
+    "CHF": "FX:USDCHF", "USDCHF": "FX:USDCHF", "瑞郎": "FX:USDCHF",
+    "AUD": "FX:AUDUSD", "AUDUSD": "FX:AUDUSD", "澳元": "FX:AUDUSD",
     "BTC": "BINANCE:BTCUSDT", "BTCUSD": "BINANCE:BTCUSDT", "BTCUSDT": "BINANCE:BTCUSDT", "比特币": "BINANCE:BTCUSDT",
     "ETH": "BINANCE:ETHUSDT", "ETHUSD": "BINANCE:ETHUSDT", "ETHUSDT": "BINANCE:ETHUSDT",
     "SOL": "BINANCE:SOLUSDT", "SOLUSD": "BINANCE:SOLUSDT",
@@ -190,10 +226,30 @@ def fetch_live_bursa_exchange_feed() -> list[dict[str, str]]:
     return out
 
 
+def _is_allowed_weighted_fx(sym: str) -> bool:
+    """Returns True if non-FX or if both legs of an FX pair belong to ALLOWED_WEIGHTED_CURRENCIES."""
+    u = sym.upper()
+    if u == "TVC:DXY":
+        return True
+    if not u.startswith(("FX:", "FX_IDC:", "OANDA:")):
+        return True
+    pair = u.split(":", 1)[1]
+    if len(pair) == 6:
+        base, quote = pair[:3], pair[3:]
+        return base in ALLOWED_WEIGHTED_CURRENCIES and quote in ALLOWED_WEIGHTED_CURRENCIES
+    return False
+
+
 def resolve_smart_symbol(raw_input: str) -> str:
     q = raw_input.strip().upper().lstrip("/").replace(".KL", "")
+    q_compact = q.replace("/", "").replace("-", "").replace(" ", "")
     if q in MACRO_ALIASES:
         return MACRO_ALIASES[q]
+    if q_compact in MACRO_ALIASES:
+        return MACRO_ALIASES[q_compact]
+    if len(q_compact) == 6 and q_compact[:3] in ALLOWED_WEIGHTED_CURRENCIES and q_compact[3:] in ALLOWED_WEIGHTED_CURRENCIES:
+        fx_idc_set = {"USDMYR", "SGDMYR", "USDSGD", "USDCNH", "EURMYR", "JPYMYR", "GBPMYR", "AUDMYR"}
+        return f"FX_IDC:{q_compact}" if q_compact in fx_idc_set else f"FX:{q_compact}"
     if ":" in q:
         prefix, code = q.split(":", 1)
         if prefix == "MYX" and BURSA_CODES_FILE.exists():
@@ -409,9 +465,15 @@ def generate_bilingual_report(data: dict[str, Any], image_path: str | None = Non
 TG_MENU = {
     "inline_keyboard": [
         [{"text": "₿ BTC (新闻归因+K线)", "callback_data": "BINANCE:BTCUSDT"}, {"text": "🥇 GOLD 黄金", "callback_data": "TVC:GOLD"}],
+        [
+            {"text": "🇸🇬🇲🇾 SGD/MYR", "callback_data": "FX_IDC:SGDMYR"},
+            {"text": "🇺🇸🇲🇾 USD/MYR", "callback_data": "FX_IDC:USDMYR"},
+            {"text": "🇯🇵 USD/JPY", "callback_data": "FX:USDJPY"},
+            {"text": "🇪🇺 EUR/USD", "callback_data": "FX:EURUSD"},
+        ],
         [{"text": "🇲🇾 INARI (深度季报)", "callback_data": "MYX:INARI"}, {"text": "🇲🇾 UWC (芯片×医疗)", "callback_data": "MYX:UWC"}],
         [{"text": "🇺🇸 NVDA", "callback_data": "NASDAQ:NVDA"}, {"text": "🚀 TSLA", "callback_data": "NASDAQ:TSLA"}, {"text": "🇲🇾 MAYBANK", "callback_data": "MYX:MAYBANK"}],
-        [{"text": "🔥 全市场异动扫描", "callback_data": "PULSE"}, {"text": "🛰️ 24/7 哨兵状态", "callback_data": "SENTINEL_STATUS"}],
+        [{"text": "💱 主流汇率看板", "callback_data": "FX_OVERVIEW"}, {"text": "🔥 全市场扫描", "callback_data": "PULSE"}, {"text": "🛰️ 哨兵状态", "callback_data": "SENTINEL_STATUS"}],
     ]
 }
 
@@ -612,6 +674,8 @@ def run_single_sentinel_cycle(cycle: int = 3) -> int:
         rvol = q.get("relative_volume_10d_calc")
         if not sym or not isinstance(chg, (int, float)):
             continue
+        if not _is_allowed_weighted_fx(sym):
+            continue
 
         with STATE_LOCK:
             st = load_state()
@@ -619,16 +683,24 @@ def run_single_sentinel_cycle(cycle: int = 3) -> int:
         if now_ts - last_alert < MOVE_COOLDOWN_SEC:
             continue
 
-        is_macro = sym.startswith(("TVC:", "FX_IDC:", "FX:"))
+        is_fx = sym == "TVC:DXY" or sym.startswith(("FX_IDC:", "FX:", "OANDA:"))
+        is_commodity = sym.startswith("TVC:") and not is_fx
+        low_vol_fx = sym in ("TVC:DXY", "FX_IDC:USDMYR", "FX_IDC:SGDMYR", "FX_IDC:USDSGD", "FX:EURUSD", "FX_IDC:USDCNH")
+        fx_move_thresh = 0.55 if low_vol_fx else 0.75
+
         trigger_reason = ""
-        if (is_macro and abs(chg) >= 2.2) or (not is_macro and abs(chg) >= 4.2):
+        if is_fx and abs(chg) >= fx_move_thresh:
+            direction = "显著走强 🚀" if chg > 0 else "急挫异动 ⚠️"
+            trigger_reason = f"💱 【主流权重汇率异动预警】{sym} 日内{direction} ({chg:+.2f}%)"
+        elif (is_commodity and abs(chg) >= 2.2) or (not is_fx and not is_commodity and abs(chg) >= 4.2):
             direction = "大幅拉升 🚀" if chg > 0 else "急跌异动 ⚠️"
             trigger_reason = f"⚡ 【盘中价格异动自动预警】{sym} 日内{direction} ({chg:+.2f}%)"
-        elif isinstance(rvol, (int, float)) and rvol >= 2.3 and abs(chg) >= 2.5:
+        elif not is_fx and isinstance(rvol, (int, float)) and rvol >= 2.3 and abs(chg) >= 2.5:
             trigger_reason = f"🔥 【异常放量异动预警】{sym} 成交量暴增至 10日均量 {rvol:.1f}x ({chg:+.2f}%)"
-        elif isinstance(rsi, (int, float)) and (rsi <= 27.5 or rsi >= 77.0):
-            zone = "极度超卖区 (RSI<=27.5)" if rsi <= 27.5 else "极度超买区 (RSI>=77)"
-            trigger_reason = f"📊 【RSI 极值信号自动推送】{sym} 进入{zone} (当前 RSI {rsi:.1f})"
+        elif isinstance(rsi, (int, float)) and (rsi <= (28.0 if is_fx else 27.5) or rsi >= (76.0 if is_fx else 77.0)):
+            zone = "极度超卖区" if rsi <= 28.0 else "极度超买区"
+            prefix_lbl = "💱 【主流汇率 RSI 极值信号】" if is_fx else "📊 【RSI 极值信号自动推送】"
+            trigger_reason = f"{prefix_lbl}{sym} 进入{zone} (当前 RSI {rsi:.1f})"
 
         if trigger_reason:
             with STATE_LOCK:
@@ -765,6 +837,13 @@ def _handle_single_telegram_update(u: dict[str, Any]) -> None:
     if low.startswith("/watch ") or low.startswith("watch "):
         arg = txt.split(None, 1)[1].strip()
         resolved = resolve_smart_symbol(arg)
+        if not _is_allowed_weighted_fx(resolved):
+            send_telegram_text(
+                chat_id,
+                f"🚫 已自动过滤非权重小币种 `{resolved}`（系统仅覆盖 USD/EUR/JPY/GBP/SGD/MYR/CNH/CHF/AUD/CAD 核心权重货币）。",
+                reply_markup=TG_MENU,
+            )
+            return
         with STATE_LOCK:
             st = load_state()
             cw = st.setdefault("custom_watchlist", [])
@@ -772,6 +851,28 @@ def _handle_single_telegram_update(u: dict[str, Any]) -> None:
                 cw.append(resolved)
                 save_state(st)
         send_telegram_text(chat_id, f"✅ 已将 `{resolved}` 加入 24/7 重点自动盯盘池！", reply_markup=TG_MENU)
+        return
+
+    if txt in ("/fx", "FX", "FX_OVERVIEW", "汇率"):
+        fx_syms = [s for s, _ in WEIGHTED_FX_BOARD]
+        fx_rows = {r.get("symbol"): r for r in mi.fetch_tv_quotes(fx_syms, is_equity=False)}
+        board_lines = [
+            "💱 【全球核心权重货币实时汇率看板】",
+            "（仅保留 USD/SGD/MYR/JPY/EUR/GBP/CNH/CHF/AUD 主流权重币种，已剔除无权重小国货币）\n",
+        ]
+        for fsym, flbl in WEIGHTED_FX_BOARD:
+            r = fx_rows.get(fsym, {})
+            px = r.get("close")
+            chg = r.get("change") or 0.0
+            rsi = r.get("RSI")
+            tr = (r.get("derived_signals") or {}).get("trend_zh", "")
+            if isinstance(px, (int, float)):
+                px_s = f"{px:.3f}" if px >= 20 else f"{px:.4f}"
+                rsi_s = f"RSI {rsi:.0f}" if isinstance(rsi, (int, float)) else ""
+                arrow = "🟢" if chg > 0 else ("🔴" if chg < 0 else "⚪")
+                board_lines.append(f"{arrow} {flbl}: `{px_s}` ({chg:+.2f}%) · {rsi_s} {tr}")
+        board_lines.append("\n👇 点击下方货币按钮或直接发 `SGD` / `USDSGD` / `JPY` / `EUR` / `GBP` / `CNH` 即可生成三副图 K 线与央行逻辑深度拆解：")
+        send_telegram_text(chat_id, "\n".join(board_lines), reply_markup=TG_MENU)
         return
 
     if low.startswith("/unwatch "):
