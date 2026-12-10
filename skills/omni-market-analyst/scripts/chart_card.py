@@ -323,12 +323,18 @@ def render_tradingview_chart(symbol: str, all_candles: list[dict[str, Any]], vis
         return int(LEFT + 14 + (i + 0.5) * step_x)
 
     # Vertical date gridlines & bottom X-axis labels
-    tick_every = max(1, n // 8)
+    is_intraday = str(interval).isdigit()
+    tick_every = max(1, n // (7 if is_intraday else 8))
     for i in range(0, n, tick_every):
         cx = idx_to_x(i)
         draw.line((cx, P1_TOP, cx, P3_BOT), fill=TV_GRID, width=1)
-        d_lbl = bars[i]["date"][2:]  # YY-MM-DD
-        draw.text((cx - 28, TIME_Y), d_lbl, font=f_axis, fill=TV_MUTED)
+        if is_intraday and "ts" in bars[i]:
+            myt_dt = dt.datetime.fromtimestamp(int(bars[i]["ts"]), tz=dt.timezone.utc) + dt.timedelta(hours=8)
+            d_lbl = myt_dt.strftime("%m-%d %H:%M")
+            draw.text((cx - 38, TIME_Y), d_lbl, font=f_axis, fill=TV_MUTED)
+        else:
+            d_lbl = bars[i]["date"][2:]  # YY-MM-DD
+            draw.text((cx - 28, TIME_Y), d_lbl, font=f_axis, fill=TV_MUTED)
 
     # --- PANE 1: Price Range (include EMAs & SMA200 if reasonably close so lines stay visible) ---
     lows = [b["l"] for b in bars]

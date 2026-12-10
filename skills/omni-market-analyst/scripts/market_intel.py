@@ -462,10 +462,10 @@ SMART_NEWS_KEYWORDS: dict[str, tuple[str, str]] = {
     "SOLUSDT": ("Solana", "Solana 索拉纳"),
     "SOLUSD": ("Solana", "Solana 索拉纳"),
     "SOL": ("Solana", "Solana 索拉纳"),
-    "GOLD": ("Gold price XAU", "黄金 金价"),
-    "XAUUSD": ("Gold price XAU", "黄金 金价"),
-    "SILVER": ("Silver price XAG", "白银 银价"),
-    "XAGUSD": ("Silver price XAG", "白银 银价"),
+    "GOLD": ("spot gold XAUUSD Fed CPI", "现货黄金 金价 美联储"),
+    "XAUUSD": ("spot gold XAUUSD Fed CPI", "现货黄金 金价 美联储"),
+    "SILVER": ("spot silver XAGUSD precious metals", "现货白银 银价"),
+    "XAGUSD": ("spot silver XAGUSD precious metals", "现货白银 银价"),
     "USOIL": ("Crude Oil WTI OPEC", "原油 油价"),
     "UKOIL": ("Brent Crude Oil OPEC", "布伦特原油 油价"),
     "COPPER": ("Copper price", "铜价"),
@@ -599,6 +599,63 @@ def fetch_media_rss(keyword: str, market: str = "US", limit: int = 8) -> list[di
         return [{"error": str(exc)}]
 
 
+_MACRO_NOISE_WORDS = (
+    "drill", "assay", "intersection", "mineralization", "mineral", "exploration",
+    "shareholders' meeting", "暂停申购", "lof", "mining corp", "gold mines", "patagonia gold", "aya gold",
+)
+
+
+def fetch_macro_live_wire(limit: int = 14) -> list[dict[str, str]]:
+    """Fetches ultra-fresh (<2h) real-time Gold (XAUUSD), US CPI/NFP/Fed, and Major FX breaking wire headlines."""
+    feeds = (
+        (
+            "BreakingWire-ZH",
+            "https://news.google.com/rss/search?q=%E7%8E%B0%E8%B4%A7%E9%BB%84%E9%87%91+OR+%E9%87%91%E4%BB%B7+OR+%E7%BE%8E%E5%9B%BDCPI+OR+%E9%9D%9E%E5%86%9C+OR+%E7%BE%8E%E8%81%94%E5%82%A8+OR+%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0+when:2h&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        ),
+        (
+            "BreakingWire-EN",
+            "https://news.google.com/rss/search?q=%22gold+price%22+OR+XAUUSD+OR+%22U.S.+CPI%22+OR+%22Federal+Reserve%22+OR+%22nonfarm+payrolls%22+when:2h&hl=en-US&gl=US&ceid=US:en",
+        ),
+        (
+            "CNBC-Macro",
+            "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
+        ),
+        (
+            "Investing-FX",
+            "https://www.investing.com/rss/news_1.rss",
+        ),
+        (
+            "Investing-Commodities",
+            "https://www.investing.com/rss/news_11.rss",
+        ),
+    )
+    out: list[dict[str, str]] = []
+    seen_t: set[str] = set()
+    for src_tag, furl in feeds:
+        try:
+            req = urllib.request.Request(furl, headers={"User-Agent": USER_AGENT})
+            raw = urllib.request.urlopen(req, timeout=7).read()
+            root = ET.fromstring(raw)
+            for node in root.findall(".//item")[:5]:
+                title = _clean_html(node.findtext("title") or "")
+                desc = _clean_html(node.findtext("description") or "")[:240]
+                pub = (node.findtext("pubDate") or "")[:25]
+                src = node.findtext("source") or src_tag
+                t_low = title.lower()
+                if not title or any(nw in t_low for nw in _MACRO_NOISE_WORDS):
+                    continue
+                key = t_low[:48]
+                if key in seen_t:
+                    continue
+                seen_t.add(key)
+                out.append({"source": src, "published": pub, "title": title, "summary": desc})
+                if len(out) >= limit:
+                    return out
+        except Exception:
+            pass
+    return out
+
+
 def fetch_sec_filings(ticker: str, limit: int = 6) -> dict[str, Any]:
     try:
         tickers_map = _http_json("https://www.sec.gov/files/company_tickers.json", headers={"User-Agent": SEC_USER_AGENT})
@@ -689,6 +746,8 @@ def main() -> None:
             futures["moomoo_news_zh"] = pool.submit(fetch_moomoo_feed, kw_zh, 1, "zh-CN", 10)
             futures["exchange_notices"] = pool.submit(fetch_moomoo_feed, kw_en, 2, "en", 6)
             futures["media_rss"] = pool.submit(fetch_media_rss, kw_en, args.market, 10)
+            if args.market == "MACRO" or primary_sym.startswith(("TVC:", "FX:", "FX_IDC:", "OANDA:", "NYMEX:")):
+                futures["macro_breaking_wire"] = pool.submit(fetch_macro_live_wire, 14)
             if args.market == "CRYPTO" or primary_sym.startswith("BINANCE:") or any(c in primary_sym for c in ("BTC", "ETH", "SOL")):
                 futures["crypto_deep_news"] = pool.submit(fetch_crypto_deep_rss, kw_en, 8)
         if args.sec_ticker:
