@@ -49,6 +49,7 @@ STATE_FILE = OUTPUT_DIR / "sentinel_state.json"
 # Add skill scripts dir to sys.path so Sentinel can call fast Python functions directly
 sys.path.insert(0, str(SKILL_SCRIPTS))
 import chart_card as cc  # type: ignore
+import impact_brain as ib  # type: ignore
 import market_intel as mi  # type: ignore
 
 FAST_FLASH_INTERVAL_SEC = 60   # High-speed 60-second intraday 5m whip-saw & macro wire radar (Gold/FX/CPI/Fed/BTC)
@@ -499,6 +500,7 @@ TG_MENU = {
         [{"text": "🇲🇾 INARI (深度季报)", "callback_data": "MYX:INARI"}, {"text": "🇲🇾 UWC (芯片×医疗)", "callback_data": "MYX:UWC"}],
         [{"text": "🇺🇸 NVDA", "callback_data": "NASDAQ:NVDA"}, {"text": "🚀 TSLA", "callback_data": "NASDAQ:TSLA"}, {"text": "🇲🇾 MAYBANK", "callback_data": "MYX:MAYBANK"}],
         [{"text": "💱 主流汇率看板", "callback_data": "FX_OVERVIEW"}, {"text": "🔥 全市场扫描", "callback_data": "PULSE"}, {"text": "🛰️ 哨兵状态", "callback_data": "SENTINEL_STATUS"}],
+        [{"text": "👍 精准", "callback_data": "FB_GOOD"}, {"text": "🔇 太吵(自学习降权)", "callback_data": "FB_NOISY"}, {"text": "🧠 自学习大脑", "callback_data": "BRAIN_STATUS"}],
     ]
 }
 
@@ -615,10 +617,12 @@ _MINING_NOISE = (
 
 def run_fast_intraday_flash_check() -> int:
     """
-    High-efficiency 60-second radar:
-      1. Detects sudden 5-minute intraday whip-saws & spikes (e.g. 21:30 MYT US CPI / NFP $65 Gold candle!)
-         even when net 24h daily % change looks small, and pushes a 5-minute intraday TradingView chart!
-      2. Polls <2h real-time Gold / US CPI / Fed / FX macro breaking wires every 60 seconds.
+    High-efficiency 60-second radar gated by 3-Loop Self-Learning ImpactBrain:
+      1. Updates learned 5m ATR% baseline per asset (Loop 2) and ONLY triggers on >= 3.1-Sigma outliers
+         scoring >= adaptive threshold (e.g. 21:30 $65 Gold CPI candle = 7.1x Sigma -> 95/100!).
+      2. Scores <2h macro breaking wire against real live intraday sigma BEFORE spending any Gemini quota,
+         and locks each (symbol, topic) cluster for 3h so 10 outlets repeating the same news never spam!
+      3. Pushes at most the #1 highest-impact event per cycle (respecting MAX_ALERTS_PER_HOUR = 2).
     """
     chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     with STATE_LOCK:
@@ -629,20 +633,26 @@ def run_fast_intraday_flash_check() -> int:
         return 0
 
     now_ts = time.time()
-    pushed = 0
+    live_sigmas: dict[str, float] = {}
+    live_closes: dict[str, float] = {}
+    candidates: list[tuple[int, str, str, str, str, str, float]] = []
+    # candidate tuple: (score, sym, kw, banner, interval, topic, price_now)
 
-    # --- A. 5-Minute Intraday Candle Whip-Saw & Velocity Detector (60s cadence) ---
-    for sym, label_zh, rng_thresh_pct, body_thresh_pct, move15_thresh_pct in FAST_FLASH_TARGETS:
-        if pushed >= 2:
-            break
+    # --- A. 5-Minute Intraday Candle Adaptive Sigma Detector (Loop 2 Online Volatility Learning) ---
+    for sym, label_zh, _, _, _ in FAST_FLASH_TARGETS:
         try:
-            bars5 = cc.fetch_tv_ohlcv(sym, "5", 5)
+            bars5 = cc.fetch_tv_ohlcv(sym, "5", 7)
         except Exception:
             continue
-        if len(bars5) < 2:
+        if len(bars5) < 3:
             continue
 
-        # Check live forming 5m bar and just-closed 5m bar (only bars within last 12 minutes)
+        live_closes[sym] = float(bars5[-1]["c"])
+        with STATE_LOCK:
+            st = load_state()
+            base_atr = ib.update_learned_5m_atr(st, sym, bars5)
+            save_state(st)
+
         recent_bars = [b for b in bars5[-2:] if 0 <= (now_ts - b["ts"]) <= 780]
         if not recent_bars:
             continue
@@ -656,45 +666,34 @@ def run_fast_intraday_flash_check() -> int:
         rng_pct = (rng_abs / o) * 100.0
         body_pct = (abs(body_abs) / o) * 100.0
 
-        ref_open_15m = bars5[-3]["o"] if len(bars5) >= 3 else bars5[0]["o"]
+        ref_open_15m = bars5[-3]["o"]
         move15_abs = bars5[-1]["c"] - ref_open_15m
         move15_pct = (abs(move15_abs) / max(ref_open_15m, 1e-9)) * 100.0
 
-        is_whipsaw = rng_pct >= rng_thresh_pct
-        is_body_spike = body_pct >= body_thresh_pct
-        is_15m_surge = move15_pct >= move15_thresh_pct
-        if not (is_whipsaw or is_body_spike or is_15m_surge):
-            continue
+        live_sigmas[sym] = round(max(rng_pct / max(base_atr, 0.04), move15_pct / max(base_atr * 1.6, 0.06)), 2)
 
         with STATE_LOCK:
             st = load_state()
-            fc = st.get("flash_cooldowns", {}).get(sym, {})
-        last_flash_ts = float(fc.get("ts", 0)) if isinstance(fc, dict) else 0.0
-        last_flash_rng = float(fc.get("rng_pct", 0)) if isinstance(fc, dict) else 0.0
-        # Allow immediate re-alert if range expands >= 1.6x bigger than initial trigger (e.g. $20 -> $65!)
-        if (now_ts - last_flash_ts < FLASH_COOLDOWN_SEC) and (rng_pct < max(last_flash_rng * 1.6, rng_thresh_pct * 2.0)):
+            approved, score, sigma, _ = ib.evaluate_intraday_shock(st, sym, rng_pct, body_pct, move15_pct, base_atr, now_ts)
+            save_state(st)
+        if not approved:
             continue
 
         bar_myt = (dt.datetime.fromtimestamp(best_bar["ts"], tz=dt.timezone.utc) + dt.timedelta(hours=8)).strftime("%H:%M")
         is_fx = sym.startswith(("FX:", "FX_IDC:", "OANDA:"))
         px_fmt = (lambda v: f"{v:.4f}" if (is_fx and abs(v) < 20) else (f"{v:.3f}" if is_fx else f"{v:,.2f}"))
-        if is_whipsaw and abs(body_abs) < rng_abs * 0.55:
-            action_desc = f"冲高回落/双向巨震！5分钟振幅高达 {px_fmt(rng_abs)} ({rng_pct:.2f}%，高 {px_fmt(h)} → 低 {px_fmt(l)}，现报 {px_fmt(c)})"
+        if abs(body_abs) < rng_abs * 0.55:
+            action_desc = f"冲高回落/双向巨震 ({sigma:.1f}σ)！5m振幅 {px_fmt(rng_abs)} ({rng_pct:.2f}%，高 {px_fmt(h)} → 低 {px_fmt(l)}，现报 {px_fmt(c)})"
         else:
-            dir_lbl = "短线急拉 🚀" if (body_abs if is_body_spike else move15_abs) > 0 else "短线急杀 ⚠️"
-            delta_v = body_abs if is_body_spike else move15_abs
+            dir_lbl = "短线急拉 🚀" if (body_abs if body_pct >= move15_pct else move15_abs) > 0 else "短线急杀 ⚠️"
+            delta_v = body_abs if body_pct >= move15_pct else move15_abs
             delta_p = (delta_v / o) * 100.0
-            action_desc = f"{dir_lbl} ({delta_p:+.2f}% / 振幅 {px_fmt(rng_abs)}，高 {px_fmt(h)} / 低 {px_fmt(l)}，现报 {px_fmt(c)})"
+            action_desc = f"{dir_lbl} ({sigma:.1f}σ · {delta_p:+.2f}% / 振幅 {px_fmt(rng_abs)}，现报 {px_fmt(c)})"
 
-        flash_banner = f"⚡ 【60秒极速盯盘 · {label_zh} ({bar_myt}) 短线剧烈波动快讯】\n🔥 {action_desc}"
-        if _push_proactive_alert(sym, sym.split(":")[-1], flash_banner, interval="5", bars=84):
-            with STATE_LOCK:
-                st = load_state()
-                st.setdefault("flash_cooldowns", {})[sym] = {"ts": now_ts, "rng_pct": round(rng_pct, 4)}
-                save_state(st)
-            pushed += 1
+        flash_banner = f"⚡ 【自学习影响力 {score}/100 · {label_zh} ({bar_myt}) 异常巨震预警】\n🔥 {action_desc}"
+        candidates.append((score, sym, sym.split(":")[-1], flash_banner, "5", "INTRADAY_SIGMA_SHOCK", c))
 
-    # --- B. 60-Second Real-Time Macro / Gold / CPI / Fed Breaking Wire ---
+    # --- B. 60-Second Real-Time Macro Wire (MUST pass ImpactBrain + real market reaction check!) ---
     wire_items = mi.fetch_macro_live_wire(limit=10)
     if not wire_seeded:
         with STATE_LOCK:
@@ -702,47 +701,65 @@ def run_fast_intraday_flash_check() -> int:
             st["seen_hashes"] = list(set(st.get("seen_hashes", []) + [_hash_item(w["title"]) for w in wire_items if w.get("title")]))
             st["macro_wire_seeded"] = True
             save_state(st)
-        return pushed
-
-    for w in wire_items:
-        if pushed >= 2:
-            break
-        title = (w.get("title") or "").strip()
-        if not title:
-            continue
-        t_low = title.lower()
-        if any(nw in t_low for nw in _MINING_NOISE):
-            continue
-        if not any(tr in t_low for tr in _FAST_WIRE_TRIGGERS):
-            continue
-        hw = _hash_item(title)
-        with STATE_LOCK:
-            st = load_state()
-            if hw in st.get("seen_hashes", []):
+    else:
+        for w in wire_items:
+            title = (w.get("title") or "").strip()
+            if not title:
                 continue
-        # Route macro headline to the primary affected instrument
-        if any(g in t_low for g in ("gold", "xau", "黄金", "金价")):
-            target_sym, target_kw, tf = "TVC:GOLD", "spot gold XAUUSD Fed CPI", "5"
-        elif any(j in t_low for j in ("yen", "boj", "jpy", "日元", "日本央行")):
-            target_sym, target_kw, tf = "FX:USDJPY", "Japanese Yen BOJ", "15"
-        elif any(e in t_low for e in ("euro", "ecb", "欧元", "欧洲央行")):
-            target_sym, target_kw, tf = "FX:EURUSD", "Euro ECB", "15"
-        elif any(s in t_low for s in ("singapore dollar", "mas", "新币")):
-            target_sym, target_kw, tf = "FX_IDC:SGDMYR", "Singapore Dollar MAS", "15"
-        elif any(m in t_low for m in ("ringgit", "bnm", "马币", "令吉")):
-            target_sym, target_kw, tf = "FX_IDC:USDMYR", "Malaysia Ringgit BNM", "15"
-        else:
-            target_sym, target_kw, tf = "TVC:GOLD", "spot gold XAUUSD Fed CPI", "5"
-
-        wire_banner = f"🚨 【全球宏观/黄金实时快讯 ({w.get('source', 'LiveWire')})】\n📰 {title}"
-        if _push_proactive_alert(target_sym, target_kw, wire_banner, interval=tf, bars=84):
+            hw = _hash_item(title)
             with STATE_LOCK:
                 st = load_state()
+                if hw in st.get("seen_hashes", []):
+                    continue
                 st.setdefault("seen_hashes", []).append(hw)
                 save_state(st)
-            pushed += 1
 
-    return pushed
+            t_low = title.lower()
+            if any(nw in t_low for nw in _MINING_NOISE) or not any(tr in t_low for tr in _FAST_WIRE_TRIGGERS):
+                continue
+
+            if any(j in t_low for j in ("yen", "boj", "jpy", "日元", "日本央行")):
+                target_sym, target_kw, tf = "FX:USDJPY", "Japanese Yen BOJ", "15"
+            elif any(e in t_low for e in ("euro", "ecb", "欧元", "欧洲央行")):
+                target_sym, target_kw, tf = "FX:EURUSD", "Euro ECB", "15"
+            elif any(s in t_low for s in ("singapore dollar", "mas", "新币")):
+                target_sym, target_kw, tf = "FX_IDC:SGDMYR", "Singapore Dollar MAS", "15"
+            elif any(m in t_low for m in ("ringgit", "bnm", "马币", "令吉")):
+                target_sym, target_kw, tf = "FX_IDC:USDMYR", "Malaysia Ringgit BNM", "15"
+            else:
+                target_sym, target_kw, tf = "TVC:GOLD", "spot gold XAUUSD Fed CPI", "5"
+
+            src_name = w.get("source", "LiveWire")
+            with STATE_LOCK:
+                st = load_state()
+                approved, score, topic, _ = ib.evaluate_news_impact(
+                    st,
+                    title=title,
+                    symbol=target_sym,
+                    keyword=target_kw,
+                    source=src_name,
+                    is_official_filing=False,
+                    intraday_sigma=live_sigmas.get(target_sym, 0.0),
+                    now_ts=now_ts,
+                )
+                save_state(st)
+            if approved:
+                wire_banner = f"🚨 【自学习影响力 {score}/100 · 重磅宏观快讯 ({src_name})】\n📰 {title}"
+                candidates.append((score, target_sym, target_kw, wire_banner, tf, topic, live_closes.get(target_sym, 0.0)))
+
+    if not candidates:
+        return 0
+
+    # Push ONLY the single highest-scoring candidate to avoid bursts and save Gemini quota!
+    candidates.sort(key=lambda x: x[0], reverse=True)
+    best_score, best_sym, best_kw, best_banner, best_tf, best_topic, best_px = candidates[0]
+    if _push_proactive_alert(best_sym, best_kw, best_banner, interval=best_tf, bars=84):
+        with STATE_LOCK:
+            st = load_state()
+            ib.record_approved_push(st, best_sym, best_topic, "FlashRadar", best_score, best_px, now_ts)
+            save_state(st)
+        return 1
+    return 0
 
 
 def _seed_initial_state_if_needed(push_demo: bool = True) -> None:
@@ -768,6 +785,7 @@ def _seed_initial_state_if_needed(push_demo: bool = True) -> None:
         st["seen_hashes"] = list(set(st.get("seen_hashes", []) + seed_hashes))
         st["boot_demo_pushed"] = True
         st["macro_wire_seeded"] = True
+        ib.ensure_brain(st)
         save_state(st)
 
     if push_demo:
@@ -779,7 +797,12 @@ def _seed_initial_state_if_needed(push_demo: bool = True) -> None:
 
 
 def run_single_sentinel_cycle(cycle: int = 3) -> int:
-    """Executes one complete market-wide Bursa/News/Price/Discovery/Briefing scan pass."""
+    """
+    Executes market-wide Bursa/News/Price/Discovery/Briefing scan gated by ImpactBrain:
+      • First fetches live batch quotes & runs Loop 1 autonomous 40m post-alert follow-through audits!
+      • Scores every filing, news article, and breakout (0-100) using real price/volume confirmation.
+      • Rejects low-impact chatter BEFORE calling Gemini (0 wasted quota), pushing at most 1 top event per cycle.
+    """
     chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     with STATE_LOCK:
         st = load_state()
@@ -787,162 +810,196 @@ def run_single_sentinel_cycle(cycle: int = 3) -> int:
         st["last_scan_utc"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
         paused = st.get("paused", False)
         custom_syms: list[str] = list(st.get("custom_watchlist", []))
+        ib.ensure_brain(st)
         save_state(st)
 
     if not chat_id or paused:
         return 0
 
     now_ts = time.time()
-    alerts_this_cycle = 0
     active_watch_symbols = list(dict.fromkeys(CORE_WATCH_SYMBOLS + custom_syms))
-    watch_short_set = {s.split(":")[-1] for s in active_watch_symbols if s.startswith("MYX:")}
+
+    # Fetch live quotes FIRST so news impact scoring can verify real price/volume reaction & run Loop 1 audits!
+    quotes = mi.fetch_tv_quotes(active_watch_symbols, is_equity=True)
+    quote_map: dict[str, dict[str, Any]] = {q["symbol"]: q for q in quotes if q.get("symbol")}
+    live_price_map: dict[str, float] = {
+        s: float(q["close"]) for s, q in quote_map.items() if isinstance(q.get("close"), (int, float))
+    }
+
+    with STATE_LOCK:
+        st = load_state()
+        audited_n = ib.run_autonomous_post_alert_audits(st, live_price_map, now_ts)
+        if audited_n > 0:
+            save_state(st)
+            print(f"[ImpactBrain Loop-1] Audited {audited_n} past alerts against realized market follow-through.", flush=True)
+
+    candidates: list[tuple[int, str, str, str, str, str, float]] = []
+    # (score, symbol, keyword, banner, topic, source, current_price)
 
     # --- 0. Live Market-Wide Bursa Malaysia Official Announcements (ALL 1,147 Stocks) ---
     for bann in fetch_live_bursa_exchange_feed():
-        if alerts_this_cycle >= 3:
-            break
         h_b = _hash_item(bann["id"])
         with STATE_LOCK:
             st = load_state()
-            seen_b = h_b in st.get("seen_hashes", [])
-        if seen_b or not bann.get("short_name"):
-            continue
-        short_b = bann["short_name"]
-        cat_l = bann["category"].lower()
-        tit_l = bann["title"].lower()
-        is_high_signal = (
-            "financial results" in cat_l
-            or "entitlement" in cat_l
-            or "employees provident fund" in tit_l
-            or "kumpulan wang persaraan" in tit_l
-            or any(w in tit_l for w in ("award", "contract", "memorandum", "private placement", "bonus issue", "take-over", "practice note 17"))
-            or (short_b in watch_short_set and "dealings outside" not in tit_l)
-        )
-        with STATE_LOCK:
-            st = load_state()
+            if h_b in st.get("seen_hashes", []):
+                continue
             st.setdefault("seen_hashes", []).append(h_b)
             save_state(st)
-        if is_high_signal:
-            banner_b = f"🏛️ 【Bursa 马股实时官方公告推送 ({bann['time']})】\n📌 {bann['company']} ({short_b}) · [{bann['category']}]\n📄 {bann['title']}"
-            if _push_proactive_alert(f"MYX:{short_b}", short_b, banner_b):
-                alerts_this_cycle += 1
+        if not bann.get("short_name"):
+            continue
+        short_b = bann["short_name"]
+        sym_b = f"MYX:{short_b}"
+        full_title = f"{bann['category']}: {bann['title']}"
+        qb = quote_map.get(sym_b, {})
+        with STATE_LOCK:
+            st = load_state()
+            approved, score, topic, _ = ib.evaluate_news_impact(
+                st,
+                title=full_title,
+                symbol=sym_b,
+                keyword=short_b,
+                source="BursaFiling",
+                is_official_filing=True,
+                daily_change_pct=qb.get("change"),
+                rel_vol=qb.get("relative_volume_10d_calc"),
+                now_ts=now_ts,
+            )
+            save_state(st)
+        if approved:
+            banner_b = (
+                f"🏛️ 【自学习影响力 {score}/100 · Bursa 马股重大官方公告 ({bann['time']})】\n"
+                f"📌 {bann['company']} ({short_b}) · [{bann['category']}]\n📄 {bann['title']}"
+            )
+            candidates.append((score, sym_b, short_b, banner_b, topic, "BursaFiling", float(qb.get("close") or 0.0)))
 
-    # --- 1. Check Breaking News & Official US SEC / Global Notices (EN + ZH for Macro/Gold) ---
+    # --- 1. Breaking News & Official Notices (Verified Against Actual Stock/Asset Price & Volume Reaction!) ---
     for kw, sym, mkt_tag in NEWS_WATCH_TARGETS:
-        if alerts_this_cycle >= 3:
-            break
-        items = mi.fetch_moomoo_feed(kw, 1, "en", 4)
+        items = mi.fetch_moomoo_feed(kw, 1, "en", 3)
         if mkt_tag == "MACRO":
             _, kw_zh = mi.resolve_news_keywords(kw, sym)
-            items = mi.fetch_moomoo_feed(kw_zh, 1, "zh-CN", 4) + items
+            items = mi.fetch_moomoo_feed(kw_zh, 1, "zh-CN", 3) + items
         else:
-            items = mi.fetch_moomoo_feed(kw, 2, "en", 4) + items
+            items = mi.fetch_moomoo_feed(kw, 2, "en", 3) + items
+
+        q_asset = quote_map.get(sym, {})
         for it in items:
             title = (it.get("title") or "").strip()
             if not title or "error" in it:
                 continue
-            t_low = title.lower()
-            if any(nw in t_low for nw in _MINING_NOISE):
-                continue
             h = _hash_item(title)
             with STATE_LOCK:
                 st = load_state()
-                already = h in st.get("seen_hashes", [])
-            if already:
-                continue
-            if any(k in t_low for k in MATERIAL_KEYWORDS):
-                if _push_proactive_alert(sym, kw, f"🚨 【突发公告/新闻自动推送】\n📰 {title}"):
-                    with STATE_LOCK:
-                        st = load_state()
-                        st.setdefault("seen_hashes", []).append(h)
-                        save_state(st)
-                    alerts_this_cycle += 1
-                    break
-            else:
-                with STATE_LOCK:
-                    st = load_state()
-                    st.setdefault("seen_hashes", []).append(h)
-                    save_state(st)
+                if h in st.get("seen_hashes", []):
+                    continue
+                st.setdefault("seen_hashes", []).append(h)
+                approved, score, topic, _ = ib.evaluate_news_impact(
+                    st,
+                    title=title,
+                    symbol=sym,
+                    keyword=kw,
+                    source="MoomooWire",
+                    is_official_filing=False,
+                    daily_change_pct=q_asset.get("change"),
+                    rel_vol=q_asset.get("relative_volume_10d_calc"),
+                    now_ts=now_ts,
+                )
+                save_state(st)
+            if approved:
+                banner_n = f"🚨 【自学习影响力 {score}/100 · 市场验证高影响新闻】\n📰 {title}"
+                candidates.append((score, sym, kw, banner_n, topic, "MoomooWire", float(q_asset.get("close") or 0.0)))
+                break
 
-    # --- 2. Check Real-Time Daily Price Moves, Volume Surges & Extreme RSI ---
-    quotes = mi.fetch_tv_quotes(active_watch_symbols, is_equity=True)
+    # --- 2. High-Conviction Daily Price / Volume Breakouts (Strict ImpactBrain Thresholds) ---
     for q in quotes:
-        if alerts_this_cycle >= 3:
-            break
         sym = q.get("symbol", "")
         chg = q.get("change")
         rsi = q.get("RSI")
         rvol = q.get("relative_volume_10d_calc")
-        if not sym or not isinstance(chg, (int, float)):
-            continue
-        if not _is_allowed_weighted_fx(sym):
-            continue
-
-        with STATE_LOCK:
-            st = load_state()
-            last_alert = st.get("symbol_cooldowns", {}).get(sym, 0)
-        if now_ts - last_alert < MOVE_COOLDOWN_SEC:
+        px_now = float(q.get("close") or 0.0)
+        if not sym or not isinstance(chg, (int, float)) or not _is_allowed_weighted_fx(sym):
             continue
 
         is_fx = sym == "TVC:DXY" or sym.startswith(("FX_IDC:", "FX:", "OANDA:"))
         is_gold_silver = sym in ("TVC:GOLD", "TVC:SILVER")
         is_commodity = sym.startswith("TVC:") and not is_fx
         low_vol_fx = sym in ("TVC:DXY", "FX_IDC:USDMYR", "FX_IDC:SGDMYR", "FX_IDC:USDSGD", "FX:EURUSD", "FX_IDC:USDCNH")
-        fx_move_thresh = 0.55 if low_vol_fx else 0.75
+        fx_move_thresh = 0.65 if low_vol_fx else 0.90
 
+        raw_score = 0
         trigger_reason = ""
         if is_fx and abs(chg) >= fx_move_thresh:
+            raw_score = min(94, int(76 + (abs(chg) - fx_move_thresh) * 18))
             direction = "显著走强 🚀" if chg > 0 else "急挫异动 ⚠️"
-            trigger_reason = f"💱 【主流权重汇率异动预警】{sym} 日内{direction} ({chg:+.2f}%)"
-        elif is_gold_silver and abs(chg) >= 1.15:
+            trigger_reason = f"💱 【自学习影响力 {raw_score}/100 · 主流权重汇率大级别异动】{sym} 日内{direction} ({chg:+.2f}%)"
+        elif is_gold_silver and abs(chg) >= 1.50:
+            raw_score = min(95, int(77 + (abs(chg) - 1.50) * 8))
             direction = "强势拉升 🚀" if chg > 0 else "显著回落 ⚠️"
-            trigger_reason = f"🥇 【贵金属日内异动预警】{sym} 日内{direction} ({chg:+.2f}%)"
-        elif (is_commodity and abs(chg) >= 2.0) or (not is_fx and not is_commodity and abs(chg) >= 4.0):
+            trigger_reason = f"🥇 【自学习影响力 {raw_score}/100 · 贵金属大级别趋势异动】{sym} 日内{direction} ({chg:+.2f}%)"
+        elif (is_commodity and abs(chg) >= 2.5) or (not is_fx and not is_commodity and abs(chg) >= 5.0):
+            raw_score = min(94, int(77 + abs(chg) * 1.5))
             direction = "大幅拉升 🚀" if chg > 0 else "急跌异动 ⚠️"
-            trigger_reason = f"⚡ 【盘中价格异动自动预警】{sym} 日内{direction} ({chg:+.2f}%)"
-        elif not is_fx and isinstance(rvol, (int, float)) and rvol >= 2.3 and abs(chg) >= 2.5:
-            trigger_reason = f"🔥 【异常放量异动预警】{sym} 成交量暴增至 10日均量 {rvol:.1f}x ({chg:+.2f}%)"
-        elif isinstance(rsi, (int, float)) and (rsi <= (28.0 if is_fx else 27.5) or rsi >= (76.0 if is_fx else 77.0)):
-            zone = "极度超卖区" if rsi <= 28.0 else "极度超买区"
-            prefix_lbl = "💱 【主流汇率 RSI 极值信号】" if is_fx else "📊 【RSI 极值信号自动推送】"
-            trigger_reason = f"{prefix_lbl}{sym} 进入{zone} (当前 RSI {rsi:.1f})"
+            trigger_reason = f"⚡ 【自学习影响力 {raw_score}/100 · 大级别价格异动】{sym} 日内{direction} ({chg:+.2f}%)"
+        elif not is_fx and isinstance(rvol, (int, float)) and rvol >= 2.8 and abs(chg) >= 3.5:
+            raw_score = min(92, int(76 + rvol * 3))
+            trigger_reason = f"🔥 【自学习影响力 {raw_score}/100 · 机构异常爆量异动】{sym} 量比达 10日均量 {rvol:.1f}x ({chg:+.2f}%)"
+        elif isinstance(rsi, (int, float)) and (rsi <= 23.0 or rsi >= 80.0):
+            raw_score = 78
+            zone = "极端超卖区 (RSI<=23)" if rsi <= 23.0 else "极端超买区 (RSI>=80)"
+            trigger_reason = f"📊 【自学习影响力 {raw_score}/100 · RSI 极端失衡信号】{sym} 进入{zone} (RSI {rsi:.1f})"
 
-        if trigger_reason:
-            if _push_proactive_alert(sym, sym.split(":")[-1], trigger_reason):
-                with STATE_LOCK:
-                    st = load_state()
-                    st.setdefault("symbol_cooldowns", {})[sym] = now_ts
+        if raw_score > 0:
+            with STATE_LOCK:
+                st = load_state()
+                ok_gov, _ = ib.check_rate_governors(st, sym, "DAILY_PRICE_REGIME", raw_score, now_ts)
+                if not ok_gov:
+                    ib.ensure_brain(st)["stats"]["noise_intercepted"] += 1
                     save_state(st)
-                alerts_this_cycle += 1
+            if ok_gov:
+                candidates.append((raw_score, sym, sym.split(":")[-1], trigger_reason, "DAILY_PRICE_REGIME", "PriceAction", px_now))
 
-    # --- 3. Open-Universe Market-Wide Alpha Discovery ---
-    if cycle % 3 == 0 and alerts_this_cycle < 3:
-        disc = mi.discover_opportunities("ALL", limit_per_bucket=3)
-        candidates = (disc.get("my_bursa_breakout_momentum") or []) + (disc.get("us_breakout_momentum") or [])
-        for cand in candidates:
+    # --- 3. Open-Universe Alpha Discovery (Only Top Institutional Volume Breakouts) ---
+    if cycle % 4 == 0:
+        disc = mi.discover_opportunities("ALL", limit_per_bucket=2)
+        disc_cands = (disc.get("my_bursa_breakout_momentum") or []) + (disc.get("us_breakout_momentum") or [])
+        for cand in disc_cands:
             csym = cand.get("symbol", "")
             crvol = cand.get("relative_volume_10d_calc") or 0
             cchg = cand.get("change") or 0
-            if csym and crvol >= 2.8 and cchg >= 5.0:
+            if csym and crvol >= 3.5 and cchg >= 6.5:
                 day_key = f"disc_{csym}_{dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d')}"
                 h_disc = _hash_item(day_key)
+                d_score = min(90, int(76 + crvol * 2))
                 with STATE_LOCK:
                     st = load_state()
                     seen_d = h_disc in st.get("seen_hashes", [])
-                if not seen_d:
-                    if _push_proactive_alert(
+                    ok_gov, _ = ib.check_rate_governors(st, csym, "ALPHA_BREAKOUT", d_score, now_ts)
+                    if not seen_d and ok_gov:
+                        st.setdefault("seen_hashes", []).append(h_disc)
+                        save_state(st)
+                if not seen_d and ok_gov:
+                    candidates.append((
+                        d_score,
                         csym,
                         csym.split(":")[-1],
-                        f"💎 【全市场自动掘金发现黑马】{csym} 今日爆量 {crvol:.1f}x 大涨 {cchg:+.2f}%！",
-                    ):
-                        with STATE_LOCK:
-                            st = load_state()
-                            st.setdefault("seen_hashes", []).append(h_disc)
-                            save_state(st)
-                        alerts_this_cycle += 1
+                        f"💎 【自学习影响力 {d_score}/100 · 全市场爆量黑马】{csym} 今日放量 {crvol:.1f}x 大涨 {cchg:+.2f}%！",
+                        "ALPHA_BREAKOUT",
+                        "Discovery",
+                        float(cand.get("close") or 0.0),
+                    ))
                     break
 
-    # --- 4. Scheduled Daily Briefings (08:30 MYT = 00:30 UTC; 17:15 MYT = 09:15 UTC) ---
+    alerts_this_cycle = 0
+    if candidates:
+        candidates.sort(key=lambda x: x[0], reverse=True)
+        top_score, top_sym, top_kw, top_banner, top_topic, top_src, top_px = candidates[0]
+        if _push_proactive_alert(top_sym, top_kw, top_banner):
+            with STATE_LOCK:
+                st = load_state()
+                ib.record_approved_push(st, top_sym, top_topic, top_src, top_score, top_px, now_ts)
+                save_state(st)
+            alerts_this_cycle += 1
+
+    # --- 4. Scheduled Daily Briefings (08:30 MYT & 17:15 MYT — Guaranteed Twice-Daily Anchors) ---
     now_myt = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=8)
     day_str = now_myt.strftime("%Y-%m-%d")
     slot = ""
@@ -1126,6 +1183,32 @@ def _handle_single_telegram_update(u: dict[str, Any]) -> None:
             f"指令：发 /watch 代码 加自选 | /pause 暂停 | /resume 恢复",
             reply_markup=TG_MENU,
         )
+        return
+
+    if txt in ("/brain", "BRAIN_STATUS", "大脑"):
+        with STATE_LOCK:
+            st = load_state()
+            msg_b = ib.format_brain_report(st)
+            save_state(st)
+        send_telegram_text(chat_id, msg_b, reply_markup=TG_MENU)
+        return
+
+    if txt in ("FB_GOOD", "FB_NOISY"):
+        with STATE_LOCK:
+            st = load_state()
+            fb_reply = ib.apply_user_feedback(st, is_positive=(txt == "FB_GOOD"))
+            save_state(st)
+        send_telegram_text(chat_id, fb_reply, reply_markup=TG_MENU)
+        return
+
+    if low in ("/strict", "/normal"):
+        new_th = 82 if low == "/strict" else 76
+        with STATE_LOCK:
+            st = load_state()
+            ib.ensure_brain(st)["global_min_score"] = new_th
+            save_state(st)
+        mode_lbl = "极致精选模式 (≥82/100 分重磅才推)" if new_th == 82 else "标准精选模式 (≥76/100 分高影响才推)"
+        send_telegram_text(chat_id, f"🎯 已切换为 **{mode_lbl}**！低影响杂音将直接本地拦截，0 额度消耗。", reply_markup=TG_MENU)
         return
 
     if low == "/pause":
