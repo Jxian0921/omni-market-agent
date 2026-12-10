@@ -177,7 +177,8 @@ def _fetch_tv_ohlcv_once(symbol: str, interval: str = "1D", bars: int = 260) -> 
     candles = []
     for row in raw_bars:
         ts, o, h, l, c = row[0], row[1], row[2], row[3], row[4]
-        vol = row[5] if len(row) > 5 else 0.0
+        raw_v = row[5] if len(row) > 5 else 0.0
+        vol = float(raw_v) if isinstance(raw_v, (int, float)) and raw_v > 0 else 0.0
         date_str = dt.datetime.fromtimestamp(int(ts), tz=dt.timezone.utc).strftime("%Y-%m-%d")
         candles.append({"ts": int(ts), "date": date_str, "o": o, "h": h, "l": l, "c": c, "v": vol})
     return candles
@@ -417,21 +418,40 @@ def render_tradingview_chart(symbol: str, all_candles: list[dict[str, Any]], vis
     _draw_dashed_hline(draw, LEFT, RIGHT, y_last, last_col, dash=3, gap=3)
     _draw_axis_pill(last["c"], last_col)
 
-    # --- PANE 2: Volume Histogram + Vol MA(20) ---
-    max_vol = max((b["v"] for b in bars), default=1.0) or 1.0
+    # --- PANE 2: Volume Histogram + Vol MA(20) (or Daily Range Volatility for OTC Spot Gold/FX) ---
+    raw_max_vol = max((b["v"] for b in bars), default=0.0)
+    has_real_vol = raw_max_vol > 0
+    if has_real_vol:
+        p2_series = [max(0.0, b["v"]) for b in bars]
+        p2_ma = [b.get("vol_ma20") for b in bars]
+    else:
+        p2_series = [max(0.0, float(b["h"] - b["l"])) for b in bars]
+        p2_ma = [
+            (sum(p2_series[max(0, idx - 19) : idx + 1]) / len(p2_series[max(0, idx - 19) : idx + 1]))
+            for idx in range(len(p2_series))
+        ]
+    max_vol = max(p2_series, default=1.0) or 1.0
 
     def vol_to_y(v: float) -> int:
-        return int(P2_BOT - (v / (max_vol * 1.12)) * (P2_BOT - P2_TOP))
+        raw_y = int(P2_BOT - (max(0.0, v) / (max_vol * 1.12)) * (P2_BOT - P2_TOP))
+        return min(P2_BOT - 1, max(P2_TOP + 2, raw_y))
 
-    draw.text((LEFT + 10, P2_TOP + 6), f"Volume: {_fmt_vol(last['v'])}   MA(20): {_fmt_vol(last.get('vol_ma20') or 0)}", font=f_legend, fill=TV_TEXT)
-    draw.text((RIGHT + 8, P2_TOP + 8), _fmt_vol(max_vol), font=f_axis, fill=TV_MUTED)
+    if has_real_vol:
+        p2_hdr = f"Volume: {_fmt_vol(last['v'])}   MA(20): {_fmt_vol(last.get('vol_ma20') or 0)}"
+        p2_max_lbl = _fmt_vol(max_vol)
+    else:
+        p2_hdr = f"Daily Range Volatility (H-L): {_fmt_px(p2_series[-1], is_fx)}   ATR/MA(20): {_fmt_px(p2_ma[-1] or 0.0, is_fx)}"
+        p2_max_lbl = _fmt_px(max_vol, is_fx)
+
+    draw.text((LEFT + 10, P2_TOP + 6), p2_hdr, font=f_legend, fill=TV_TEXT)
+    draw.text((RIGHT + 8, P2_TOP + 8), p2_max_lbl, font=f_axis, fill=TV_MUTED)
     for i, b in enumerate(bars):
         cx = idx_to_x(i)
-        vy = vol_to_y(b["v"])
+        vy = vol_to_y(p2_series[i])
         vcol = (26, 110, 102) if b["c"] >= b["o"] else (150, 52, 50)
-        draw.rectangle((cx - half_w, vy, cx + half_w, P2_BOT - 1), fill=vcol)
+        draw.rectangle((cx - half_w, min(vy, P2_BOT - 1), cx + half_w, P2_BOT - 1), fill=vcol)
 
-    vma_pts = [(idx_to_x(i), vol_to_y(b["vol_ma20"])) for i, b in enumerate(bars) if isinstance(b.get("vol_ma20"), (int, float))]
+    vma_pts = [(idx_to_x(i), vol_to_y(mv)) for i, mv in enumerate(p2_ma) if isinstance(mv, (int, float))]
     if len(vma_pts) >= 2:
         draw.line(vma_pts, fill=(255, 193, 7), width=2)
 
